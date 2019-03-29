@@ -1,5 +1,5 @@
 #### Go Crypto Libraries
-* [blake2](https://wiki.polkadot.network/en/latest/)
+* [blake2s](https://godoc.org/golang.org/x/crypto/blake2s) used for hashing
 * [ed25519 (signing)](https://godoc.org/golang.org/x/crypto/ed25519)
 * [ed25519 (curve)](https://godoc.org/golang.org/x/crypto/ed25519/internal/edwards25519)
 
