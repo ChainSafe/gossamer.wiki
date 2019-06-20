@@ -7,10 +7,11 @@
 * [Polkadot Consensus Wiki](https://wiki.polkadot.network/en/latest/polkadot/learn/consensus/)
 * [Polkadot Wiki](https://github.com/paritytech/polkadot/wiki)
 
-**Medium Articles**
+**Blog Posts**
 * [GRANDPA Block Finality in Polkadot: An Introduction (Part 1)](https://medium.com/polkadot-network/grandpa-block-finality-in-polkadot-an-introduction-part-1-d08a24a021b5)
 * [Polkadot Proof-of-Concept 3: A Better Consensus Algorithm
 ](https://medium.com/polkadot-network/polkadot-proof-of-concept-3-a-better-consensus-algorithm-e81c380a2372)
+* [The State of Crypto Interoperability Explained in Pictures](https://tokeneconomy.co/the-state-of-crypto-interoperability-explained-in-pictures-654cfe4cc167)
 
 **Github Repo**
 * [GRANDPA implementation in Rust (Parity)](https://github.com/paritytech/finality-grandpa)
