@@ -1,0 +1,22 @@
+
+**Specifications**
+* [Official Specification](https://github.com/w3f/consensus/blob/master/pdf/grandpa.pdf)
+* [Polkadot Runtime Environment Spec (Section 8.2)](https://github.com/w3f/polkadot-re-spec/blob/master/polkadot_re_spec.pdf)
+
+**Wikis**
+* [Polkadot Consensus Wiki](https://wiki.polkadot.network/en/latest/polkadot/learn/consensus/)
+* [Polkadot Wiki](https://github.com/paritytech/polkadot/wiki)
+
+**Medium Articles**
+* [GRANDPA Block Finality in Polkadot: An Introduction (Part 1)](https://medium.com/polkadot-network/grandpa-block-finality-in-polkadot-an-introduction-part-1-d08a24a021b5)
+* [Polkadot Proof-of-Concept 3: A Better Consensus Algorithm
+](https://medium.com/polkadot-network/polkadot-proof-of-concept-3-a-better-consensus-algorithm-e81c380a2372)
+
+**Github Repos**
+* [GRANDPA implementation in Rust (Parity)](https://github.com/paritytech/finality-grandpa)
+
+**Video Walkthrough of GRANDPA**
+* [Part 1](https://www.youtube.com/watch?v=dDe-q2YeVwQ)
+* [Part 2](https://www.youtube.com/watch?v=Lutv9i-seAU)
+* [Part 3](https://www.youtube.com/watch?v=wOR6SsNNZdY)
+
