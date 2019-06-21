@@ -10,7 +10,7 @@
 * [See our wiki page](https://github.com/ChainSafe/gossamer/wiki/GRANDPA-Consensus-Resources)
 
 #### BABE (block production)
-* [Research Home Page](https://research.web3.foundation/en/latest/polkadot/BABE/Babe/)
+* [W3F BABE research](https://research.web3.foundation/en/latest/polkadot/BABE/Babe/)
 
 #### libp2p
 * [libp2p Specs](https://ipfs.io/ipfs/QmVqNrDfr2dxzQUo4VN3zhG4NV78uYFmRpgSktWDc2eeh2/specs/)
