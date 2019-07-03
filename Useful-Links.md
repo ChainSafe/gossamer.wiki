@@ -4,6 +4,7 @@
 * [ed25519 (curve)](https://godoc.org/golang.org/x/crypto/ed25519/internal/edwards25519)
 
 #### WASM
+* [WASM Specification](https://webassembly.github.io/spec/core/index.html)
 * [Wasm on the Blockchain: The Lesser Evil [blog post]](https://medium.com/polkadot-network/wasm-on-the-blockchain-the-lesser-evil-da8d7c6ef6bd)
 
 #### GRANDPA (consensus)
