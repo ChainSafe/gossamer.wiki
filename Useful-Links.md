@@ -15,5 +15,6 @@
 #### libp2p
 * [libp2p Specs](https://ipfs.io/ipfs/QmVqNrDfr2dxzQUo4VN3zhG4NV78uYFmRpgSktWDc2eeh2/specs/)
 * [Kademlia (DHT) White Paper](https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf)
+* [Kademlia Wiki Page](https://en.wikipedia.org/wiki/Kademlia)
 
 
