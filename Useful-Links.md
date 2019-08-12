@@ -16,7 +16,8 @@
 #### BABE (block production)
 * [W3F BABE research](https://research.web3.foundation/en/latest/polkadot/BABE/Babe/)
 
-#### libp2p
+#### Networking & libp2p
+* [W3F Networking research](https://research.web3.foundation/en/latest/polkadot/networking/1-overview/)
 * [libp2p Specs](https://ipfs.io/ipfs/QmVqNrDfr2dxzQUo4VN3zhG4NV78uYFmRpgSktWDc2eeh2/specs/)
 * [Kademlia (DHT) White Paper](https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf)
 * [Kademlia Wiki Page](https://en.wikipedia.org/wiki/Kademlia)
