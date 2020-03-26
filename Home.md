@@ -4,6 +4,8 @@ Gossamer is an implementation of the [Polkadot Host](https://github.com/w3f/polk
 
 The Gossamer Wiki includes an evolving set of resources to help you understand Gossamer and the Polkadot ecosystem as well as documentation on how to build and run nodes with Gossamer.
 
+## Table of Contents
+
 - [Resources](Resources)
 
     - [Useful Links](Useful-Links)
