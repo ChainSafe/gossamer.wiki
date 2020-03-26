@@ -2,4 +2,4 @@
 
 - [Services and Channels](Services-and-Channels)
 
-- [Packages](Packages)
+- [Gossamer Packages](Gossamer-Packages)
