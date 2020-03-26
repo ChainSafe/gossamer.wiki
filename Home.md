@@ -10,7 +10,13 @@ Gossamer is a blockchain framework built from the specification for the Polkadot
 
 Here you will find an evolving set of resources to help understand Gossamer and the Polkadot ecosystem. Let us know if there's anything you'd like to see added.
 
+If you're just getting started, here's a [great article](https://medium.com/polkadot-network/a-brief-summary-of-everything-substrate-and-polkadot-f1f21071499d) about Polkadot and Substrate.
+
+For more in-depth resources, the [Web3](https://wiki.web3.foundation/en/latest), [Polkadot](https://wiki.polkadot.network/docs/en), & [PRE](https://wiki.polkadot.network/docs/en/learn-PRE) wikis are great sources of knowledge.
+
 ## Table of Contents
+
+- [Resources](Resources)
 
 - [Run Nodes](Run-Nodes)
 
