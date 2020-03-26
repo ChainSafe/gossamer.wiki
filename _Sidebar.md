@@ -2,9 +2,9 @@
 
 - [Overview](Overview)
 
-- [Gossamer Nodes](Gossamer-Nodes)
+- [Clients](Clients)
 
-- [Gossamer Framework](Gossamer-Framework)
+- [Framework](Framework)
 
 - [Resources](Resources)
 
