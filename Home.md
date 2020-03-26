@@ -18,7 +18,11 @@ The wiki includes an evolving set of resources to help you understand Gossamer a
 
 - [Run Nodes](Run-Nodes)
 
-    - ...
+    - [Get Started](Get-Started)
+
+    - [Gossamer Node](Gossamer-Node)
+
+    - [Kusama Node](Kusama-Node)
 
 - [Build Nodes](Build-Nodes)
 
