@@ -2,7 +2,11 @@
   <img alt="Gossamer logo" src="https://github.com/ChainSafe/gossamer/blob/development/.github/gossamer_logo.png" width="700" />
 </div>
 
-## Introduction
+## Welcome
+
+Welcome to the Gossamer Wiki! Here you will find an evolving set of resources to help understand Gossamer and the Polkadot ecosystem. Let us know if there's anything you'd like to see added.
+
+## What is Gossamer?
 
 Gossamer is a blockchain framework built from the specification for the Polkadot Host, previously known as the Polkadot Runtime Environment. The primary use of Gossamer is to build and run different node implementations for blockchain protocols within the Polkadot ecosystem.
 
@@ -19,8 +23,6 @@ Gossamer is a blockchain framework built from the specification for the Polkadot
 - [Appendix](Appendix)
 
 ## Resources
-
-Here you will find an evolving set of resources to help understand the Polkadot Host & our implementation of it, gossamer. Let us know if there's anything you'd like to see added.
 
 If you're just getting started, here's a [great article](https://medium.com/polkadot-network/a-brief-summary-of-everything-substrate-and-polkadot-f1f21071499d) about Polkadot and Substrate.
 
