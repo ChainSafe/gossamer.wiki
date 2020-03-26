@@ -1,4 +1,4 @@
-- [Getting Started](Getting-Started)
+- [Get Started](Get-Started)
 
 - [Run Gossamer Node](Run-Gossamer-Node)
 
