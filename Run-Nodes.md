@@ -1,33 +1,43 @@
 Gossamer is a blockchain framework that includes a node implementation for the Gossamer Testnet and node implementations _in development_ for Kusama and Polkadot.
 
-## Run Gossamer Node
-
-### Prerequisites
+## Prerequisites
 
 install go version `1.13.7`
 
-### Installation
+## Installation
 
 get the [ChainSafe/gossamer](https://github.com/ChainSafe/gossamer) repository:
 ```
 go get -u github.com/ChainSafe/gossamer
 ```
 
-### Build Gossamer
+## Build Gossamer
 
 build gossamer node:
 ```
 make gossamer
 ```
 
-## Run Node
+## Run Gossamer Node
 
 initialize gossamer node:
 ```
-./build/bin/gossamer init --key alice
+./build/bin/gossamer --key alice init
 ```
 
 start gossamer node:
 ```
 ./build/bin/gossamer --key alice
+```
+
+## Run Kusama Node
+
+initialize kusama node:
+```
+./build/bin/gossamer --node ksmcc --key alice init
+```
+
+start kusama node:
+```
+./build/bin/gossamer --node ksmcc  --key alice
 ```
