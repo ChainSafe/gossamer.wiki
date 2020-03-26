@@ -6,6 +6,6 @@
 
 - [Building Nodes](Building-Nodes)
 
-- [Resources](Resources)
+- [More Resources](More Resources)
 
 - [Appendix](Appendix)
