@@ -2,7 +2,7 @@
 
 - [Overview](Overview)
 
-- [Gossamer Client](Gossamer-Client)
+- [Gossamer Node Clients](Gossamer-Node-Clients)
 
 - [Gossamer Framework](Gossamer-Framework)
 
