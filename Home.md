@@ -1,9 +1,6 @@
-![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/fe152061-c379-4309-9d7d-a22a7ebd71e1/Gossamer_Black_Name.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAT73L2G45DR2EE7GH%2F20200326%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200326T215000Z&X-Amz-Expires=86400&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEJr%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJIMEYCIQCH%2FgPBzYbhrLeNBSSBfw%2BxnHNzNjIx3HJhoH86%2FChoCwIhAMULYp5nvosuXRx0TSUewxehzCYtcQzqQ077D8SQuSI2Kr0DCJP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQABoMMjc0NTY3MTQ5MzcwIgxmZbojj%2BkUldnH4PoqkQNRQ8NISjmxsX4wNjAJ4aSMckMEcuQppyWuZCrNcAyD5bh8LXNqJX3NbprpPT50B4JTwCd1HMFnPkPRk4zlTmkFdcQI6uIprd18%2FmhbxZko8ksT2KuKdeEPVaRvqt9kaOQihQuVzxJdtf%2BU5rc7oFwAitCmI3Fbe57hKD1bMbFbmcncIDRwYLxu1jRPEhn%2FKy6Z3VDltC0adkjXEU09rB%2Fi8khqUjKCy2PmeI%2FMve53Ah8oEN8Re1VergS0%2FsuAryn8JzMTc2tkMlPvPTLRLePT7UkzKTNdkW%2FB2z4CToCVdOuKaUJVcQ24diDIBZzII75EYMRl5c8oRkzI%2FfD9x7YndPLEqmvTHCY2s0co5JrF4iLZUGJFSsGQM%2F9Uc6PZn%2FOF85MYUs%2BMgmyV2KfP9x9QCJ7mBj5SD0RV4c6VFT%2B6dWduvGOpVQbrX8EGJKA6MEnG1niex%2FHog4zS7SL%2BqdqA27ahHGn0OsBdNaNpyfIxiyljlMqKwfXQ3IjCTVFYbDefZEl9dAqsM00NYiUaod7h8zDO2vPzBTrqAUL0f7vLaMQofilSN%2FW7b2g4ojr1%2BARHwLtxWxoGFHE2RhnY5Sn9r5vhMD%2Bio6mR1Gto0Fg%2FZY5I4ZJ3t4c2j0Mi2YokyZO3Xve%2BprdMNxupW2QlIWN0XPkr0swNz3cK7n8vWrPpZVvOONc01drNhTD2sxKVJyf3PwSBbo6VojYayFb%2FL7kBuGN9yIDD3o0T2UidXHE2xw7RbAu2%2F4%2B9%2BgR0Tnb3zdsJE41VoAOBhgqKBWeyIuahBuzLav9SifVaM2xpbSTRIGL1l614YL2uWhHy89H4KC0dRUFMtslWfcxfu7OTueG5RsjPQw%3D%3D&X-Amz-Signature=84e495f21e3c6c0110a833335f80b4c68f3c363017b88d24de52c344bfa82fe6&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Gossamer_Black_Name.svg%22)
+<div align="center">
+  <img alt="Gossamer logo" src="https://github.com/ChainSafe/gossamer/blob/development/.github/gossamer_logo.png" width="700" />
+</div>
 
-## Gossamer Wiki Overview
 
-Here you will find an evolving set of resources to help understand the Polkadot Runtime Environment & our implementation of it, gossamer. Let us know if there's anything you'd like to see added.
-
-If you're just getting started, here's a [great article](https://medium.com/polkadot-network/a-brief-summary-of-everything-substrate-and-polkadot-f1f21071499d) about Polkadot and Substrate.
-
-For more in-depth resources, the [Web3](https://wiki.web3.foundation/en/latest), [Polkadot](https://wiki.polkadot.network/docs/en), & [PRE](https://wiki.polkadot.network/docs/en/learn-PRE) wikis are great sources of knowledge.
+Gossamer is a blockchain framework built from the specification for the Polkadot Host, previously known as the Polkadot Runtime Environment. The primary use of Gossamer is to build and run different node implementations for blockchain protocols within the Polkadot ecosystem.
