@@ -1,5 +1,5 @@
 - [Home](Home)
 
-- [Gossamer Architecture](Gossamer-Architecture)
+- [Architecture](Architecture)
 
-- [Gossamer Resources](Gossamer-Resources)
+- [Resources](Resources)
