@@ -22,7 +22,7 @@
 
 * [W3F BABE research](https://research.web3.foundation/en/latest/polkadot/BABE/Babe/)
 
-#### GRANDPA
+#### GRANDPA (block finalization)
 
 * [GRANDPA Consensus](Resources:-GRANDPA-Consensus)
 
