@@ -1,7 +1,9 @@
 - [Home](Home)
 
-- [Architecture](Architecture)
-
 - [Resources](Resources)
+
+- [Running Nodes](Running-Nodes)
+
+- [Building Nodes](Building-Nodes)
 
 - [Appendix](Appendix)
