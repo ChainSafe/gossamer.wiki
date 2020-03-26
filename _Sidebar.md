@@ -2,9 +2,9 @@
 
 - [Overview](Overview)
 
-- [Run Nodes](Run-Nodes)
+- [Gossamer Client](Gossamer-Client)
 
-- [Build Nodes](Build-Nodes)
+- [Gossamer Framework](Gossamer-Framework)
 
 - [Resources](Resources)
 
