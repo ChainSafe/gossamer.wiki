@@ -17,3 +17,16 @@ build gossamer node:
 ```
 make gossamer
 ```
+
+## Run Node
+
+initialize default node:
+```
+./bin/gossamer --key alice init
+```
+
+start default node:
+```
+./bin/gossamer --key alice
+```
+
