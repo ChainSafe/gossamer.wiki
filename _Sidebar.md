@@ -1,4 +1,4 @@
-- [Home](Home)
+- [Home](Gossamer-Wiki)
 
 - [Architecture](Architecture)
 
