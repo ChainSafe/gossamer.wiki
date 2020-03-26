@@ -1,6 +1,6 @@
-- [Get Started](Get-Started)
+- [Get Started](Running-Nodes:-Get-Started)
 
-- [Gossamer Node](Gossamer-Node)
+- [Gossamer Node](Running-Nodes:-Gossamer-Node)
 
-- [Kusama Node](Kusama-Node)
+- [Kusama Node](Running-Nodes:-Kusama-Node)
 
