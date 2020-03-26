@@ -8,7 +8,15 @@ Gossamer is a blockchain framework built from the specification for the Polkadot
 
 ## Table of Contents
 
-- 
+- [Run Nodes](Run-Nodes)
+
+    - ...
+
+- [Build Nodes](Build-Nodes)
+
+    - ...
+
+- [Appendix](Appendix)
 
 ## Resources
 
