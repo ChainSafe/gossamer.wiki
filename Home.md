@@ -30,4 +30,6 @@ The wiki includes an evolving set of resources to help you understand Gossamer a
 
 - [Appendix](Appendix)
 
-    - ...
+    - [Scale Codec Examples](Scale-Codec-Examples)
+
+    - [Go modules change control document](GoMOD)
