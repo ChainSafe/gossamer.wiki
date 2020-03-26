@@ -16,7 +16,7 @@ The wiki includes an evolving set of resources to help you understand Gossamer a
 
     - ...
 
-- [Run Nodes](Run-Nodes)
+- [Running Nodes](Running-Nodes)
 
     - [Get Started](Get-Started)
 
@@ -24,9 +24,13 @@ The wiki includes an evolving set of resources to help you understand Gossamer a
 
     - [Kusama Node](Kusama-Node)
 
-- [Build Nodes](Build-Nodes)
+- [Building Nodes](Building-Nodes)
 
-    - ...
+    - [Gossamer Packages](Gossamer-Packages)
+
+    - [Gossamer Framework](Gossamer-Framework)
+
+    - [Services and Channels](Services-and-Channels)
 
 - [Resources](Resources)
 
