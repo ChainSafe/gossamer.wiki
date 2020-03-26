@@ -10,7 +10,7 @@ The Gossamer Wiki includes an evolving set of resources to help you understand G
 
     - [Gossamer Updates](Gossamer-Updates)
 
-    - [GRANDPA Consensus Resources](Resources:-GRANDPA-Consensus)
+    - [GRANDPA Consensus](Resources:-GRANDPA-Consensus)
 
 - [Running Nodes](Running-Nodes)
 
