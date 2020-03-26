@@ -2,8 +2,8 @@
 
 - [Resources](Resources)
 
-- [Running Nodes](Running-Nodes)
+- [Run Nodes](Run-Nodes)
 
-- [Building Nodes](Building-Nodes)
+- [Build Nodes](Build-Nodes)
 
 - [Appendix](Appendix)
