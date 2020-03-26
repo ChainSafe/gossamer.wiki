@@ -12,9 +12,13 @@ The wiki includes an evolving set of resources to help you understand Gossamer a
 
 ## Table of Contents
 
-- [Overview](Overview)
+- [Resources](Resources)
 
-    - ...
+    - [Useful Links](Useful-Links)
+
+    - [Gossamer Updates](Gossamer-Updates)
+
+    - [GRANDPA Consensus Resources](GRANDPA-Consensus-Resources)
 
 - [Running Nodes](Running-Nodes)
 
@@ -31,14 +35,6 @@ The wiki includes an evolving set of resources to help you understand Gossamer a
     - [Gossamer Framework](Gossamer-Framework)
 
     - [Services and Channels](Services-and-Channels)
-
-- [Resources](Resources)
-
-    - [Useful Links](Useful-Links)
-
-    - [Gossamer Updates](Gossamer-Updates)
-
-    - [GRANDPA Consensus Resources](GRANDPA-Consensus-Resources)
 
 - [Appendix](Appendix)
 
