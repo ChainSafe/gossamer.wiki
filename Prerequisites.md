@@ -11,7 +11,7 @@ get the [ChainSafe/gossamer](https://github.com/ChainSafe/gossamer) repository:
 go get -u github.com/ChainSafe/gossamer
 ```
 
-## Build Gossamer Command
+## Build Command
 
 build gossamer node:
 ```
