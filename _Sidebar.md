@@ -4,7 +4,7 @@
 
 - [Running Nodes](Running-Nodes)
 
-- [Framework](Framework)
+- [Building Nodes](Building-Nodes)
 
 - [Resources](Resources)
 
