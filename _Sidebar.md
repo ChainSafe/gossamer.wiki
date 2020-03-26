@@ -2,10 +2,10 @@
 
 - [Overview](Overview)
 
-- [Resources](Resources)
-
 - [Run Nodes](Run-Nodes)
 
 - [Build Nodes](Build-Nodes)
+
+- [Resources](Resources)
 
 - [Appendix](Appendix)
