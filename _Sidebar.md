@@ -1,12 +1,14 @@
 - [Home](Home)
 
-- [Development Updates & Blog Posts](./Development-Updates-&-Blog-Posts)
+- [Gossamer Architecture](Gossamer-Architecture)
 
-- [GRANDPA Consensus Resources](GRANDPA-Consensus-Resources)
+- [Gossamer Resources](Gossamer-Resources)
 
-- [Scale Codec Examples](Scale-Codec-Examples)
+    - [GRANDPA Consensus Resources](GRANDPA-Consensus-Resources)
 
-- [Useful Links](Useful-Links)
+    - [Scale Codec Examples](Scale-Codec-Examples)
+
+    - [Useful Links](Useful-Links)
 
 - [Go modules change control document](GoMOD)
 
