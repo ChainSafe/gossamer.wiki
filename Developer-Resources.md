@@ -19,14 +19,10 @@
 ### Consensus
 
 - [BABE Specification](https://research.web3.foundation/en/latest/polkadot/BABE/Babe/)
-
 - [GRANDPA Specification](https://github.com/w3f/consensus/blob/master/pdf/grandpa.pdf)
 - [Polkadot Runtime Environment Specification (Section 8.2)](https://github.com/w3f/polkadot-re-spec/blob/master/polkadot_re_spec.pdf)
-
 - [Rust Docs: finality_grandpa](https://docs.rs/finality-grandpa/0.1.0/finality_grandpa/)
-
 - [paritytech/finality_grandpa](https://github.com/paritytech/finality-grandpa)
-
 - [GRANDPA Video Part 1](https://www.youtube.com/watch?v=dDe-q2YeVwQ)
 - [GRANDPA Video Part 2](https://www.youtube.com/watch?v=Lutv9i-seAU)
 - [GRANDPA Video Part 3](https://www.youtube.com/watch?v=wOR6SsNNZdY)
