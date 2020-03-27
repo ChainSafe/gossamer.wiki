@@ -10,4 +10,4 @@ Gossamer includes a node implementation for the Gossamer Testnet and node implem
 
 - [Gossamer Node](Gossamer-Node)
 
-- [Ksmcc Node](Ksmcc-Node)
+- [Kusama Node](Kusama-Node)
