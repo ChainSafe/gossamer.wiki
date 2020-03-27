@@ -42,7 +42,7 @@ Please let us know if if there are any resources you would like to see added her
 
 - **[Building Nodes](Building-Nodes)**
 
-    - [Gossamer Architecture](Gossamer-Architecture)
+    - [Gossamer Framework](Gossamer-Framework)
 
 - **[Appendix](Appendix)**
 
