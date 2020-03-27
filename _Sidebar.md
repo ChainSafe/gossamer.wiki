@@ -19,3 +19,5 @@
     - [Gossamer Architecture](Gossamer-Architecture)
 
 - [Appendix](Appendix)
+
+    - [Scale Codec Examples](Scale-Codec-Examples)
