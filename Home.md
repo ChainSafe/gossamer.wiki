@@ -10,6 +10,10 @@ The Gossamer Wiki includes an evolving set of resources to help you understand G
 
     - [Gossamer Updates](Gossamer-Updates)
 
+    - [Polkadot Resources](Polkadot-Resources)
+
+    - [Developer Resources](Developer-Resources)
+
 - [Running Nodes](Running-Nodes)
 
     - [Get Started](Get-Started)
