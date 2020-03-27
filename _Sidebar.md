@@ -1,6 +1,6 @@
 - **[Home](Home)**
 
-- **[Running Nodes](Running-Nodes)**
+- **[Run Nodes](Run-Nodes)**
 
     - [Getting Started](Getting-Started)
 
@@ -8,7 +8,7 @@
 
     - [Kusama Node](Kusama-Node)
 
-- **[Building Nodes](Building-Nodes)**
+- **[Build Nodes](Build-Nodes)**
 
     - [Gossamer Architecture](Gossamer-Architecture)
 
