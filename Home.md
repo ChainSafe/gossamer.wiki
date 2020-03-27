@@ -36,7 +36,7 @@ Please let us know if if there are any resources you would like to see added her
 
     - [Get Started](Get-Started)
 
-    - [Gossamer Node](Gossamer-Node)
+    - [Testnet Node](Testnet-Node)
 
     - [Kusama Node](Kusama-Node)
 
