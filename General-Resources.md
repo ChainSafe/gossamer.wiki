@@ -1,4 +1,8 @@
+Wiki Pages:
+
 - [Gossamer Updates](Gossamer-Updates)
+
+External Links:
 
 - [Polkadot Wiki](https://github.com/paritytech/polkadot/wiki)
 
