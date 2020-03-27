@@ -16,7 +16,7 @@ The Gossamer Wiki includes an evolving set of resources to help you understand G
 
 - [Running Nodes](Running-Nodes)
 
-    - [Get Started](Get-Started)
+    - [Getting Started](Getting-Started)
 
     - [Gossamer Node](Gossamer-Node)
 
