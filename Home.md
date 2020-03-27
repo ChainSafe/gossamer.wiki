@@ -8,8 +8,6 @@ The **Gossamer Wiki** includes an evolving set of resources to help you understa
 
 - [Resources](Resources)
 
-    - [Gossamer Updates](Gossamer-Updates)
-
     - [General Resources](General-Resources)
 
     - [Developer Resources](Developer-Resources)
