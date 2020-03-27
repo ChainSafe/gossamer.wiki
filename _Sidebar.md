@@ -3,7 +3,7 @@
 - **[Resources](Resources)**
 
     - [General Resources](General-Resources)
-    - [Developer Resources](Developer-Resources)
+    - [Technical Resources](Technical-Resources)
 
 - **[Running Nodes](Running-Nodes)**
 
