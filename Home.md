@@ -18,7 +18,7 @@ The **Gossamer Wiki** is an evolving set of resources to help you understand the
 
 - If you are new to the Polkadot ecosystem and/or Gossamer, we recommend starting with [Gossamer Updates](Gossamer-Updates) and other [General Resources](General-Resources).
 
-- If you are already familiar with the Polkadot ecosystem and Gossamer or you just want to dive in, check out [Getting Started](Getting-Started) to run your first node using Gossamer.
+- If you are already familiar with the Polkadot ecosystem and Gossamer or you just want to dive in, check out [Get Started](Get-Started) to run your first node using Gossamer.
 
 - If you are looking to build a node with Gossamer, check out [Gossamer Framework](Gossamer-Framework) to learn how Gossamer can be used to build and run custom node implementations.
 
