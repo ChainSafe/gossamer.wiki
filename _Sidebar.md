@@ -12,7 +12,7 @@
 
     - [Gossamer Node](Gossamer-Node)
 
-    - [Ksmcc Node](Ksmcc-Node)
+    - [Kusama Node](Kusama-Node)
 
 - **[Building Nodes](Building-Nodes)**
 
