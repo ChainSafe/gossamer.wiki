@@ -28,9 +28,9 @@ The Gossamer Wiki includes an evolving set of resources to help you understand G
 
     - [Gossamer Framework](Gossamer-Framework)
 
-    - [Node Channels](Node-Channels)
+    - [Node Services](Node-Services)
 
-    - [Service Channels](Service-Channels)
+    - [Node Channels](Node-Channels)
 
 - [Appendix](Appendix)
 
