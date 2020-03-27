@@ -42,13 +42,7 @@ Please let us know if if there are any resources you would like to see added her
 
 - [Building Nodes](Building-Nodes)
 
-    - [Gossamer Framework](Gossamer-Framework)
-
-    - [Gossamer Packages](Gossamer-Packages)
-
-    - [Node Services](Node-Services)
-
-    - [Node Channels](Node-Channels)
+    - [Gossamer Architecture](Gossamer-Architecture)
 
 - [Appendix](Appendix)
 
