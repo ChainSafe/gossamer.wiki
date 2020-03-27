@@ -40,7 +40,7 @@ Please let us know if if there are any resources you would like to see added her
 
     - [Kusama Node](Kusama-Node)
 
-- [Developers Guide](Developers-Guide)
+- [Building Nodes](Building-Nodes)
 
     - [Gossamer Architecture](Gossamer-Architecture)
 
