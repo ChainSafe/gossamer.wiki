@@ -1,20 +1,20 @@
-- [Home](Home)
+- **[Home](Home)**
 
-- [Resources](Resources)
+- **[Resources](Resources)**
 
     - [General Resources](General-Resources)
     - [Developer Resources](Developer-Resources)
 
-- [Running Nodes](Running-Nodes)
+- **[Running Nodes](Running-Nodes)**
 
     - [Getting Started](Getting-Started)
     - [Gossamer Node](Gossamer-Node)
     - [Kusama Node](Kusama-Node)
 
-- [Building Nodes](Building-Nodes)
+- **[Building Nodes](Building-Nodes)**
 
     - [Gossamer Architecture](Gossamer-Architecture)
 
-- [Appendix](Appendix)
+- **[Appendix](Appendix)**
 
     - [Scale Codec Examples](Scale-Codec-Examples)
