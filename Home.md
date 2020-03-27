@@ -16,9 +16,9 @@ Gossamer includes official node implementations for major networks within the Po
 
 The **Gossamer Wiki** is an evolving set of resources to help you understand the Polkadot ecosystem and Gossamer as an implementation of the Polkadot Host and documentation to help you build and run nodes using Gossamer. 
 
-- If you are new to Polkadot and/or Gossamer, we recommend starting with [Gossamer Updates](Gossamer-Updates) and other [General Resources](General-Resources).
+- If you are new to the Polkadot ecosystem and/or Gossamer, we recommend starting with [Gossamer Updates](Gossamer-Updates) and other [General Resources](General-Resources).
 
-- If you are already familiar with Polkadot and Gossamer and/or you just want to dive in, check out [Getting Started](Getting-Started) to run your first node using Gossamer.
+- If you are already familiar with the Polkadot ecosystem and Gossamer or you just want to dive in, check out [Getting Started](Getting-Started) to run your first node using Gossamer.
 
 Please let us know if if there are any resources you would like to see added here or if you have any feedback on how we can improve our documentation. Also, contributions to the **Gossamer Wiki** are welcome! If you would like to contribute, please follow our [Wiki Guidelines](Wiki-Guidelines).
 
