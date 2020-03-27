@@ -10,7 +10,7 @@
 
     - [Get Started](Get-Started)
 
-    - [Gssmr Node](Gssmr-Node)
+    - [Gossamer Node](Gossamer-Node)
 
     - [Ksmcc Node](Ksmcc-Node)
 
