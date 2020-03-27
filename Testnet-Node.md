@@ -1,9 +1,9 @@
-initialize gossamer node:
+initialize gossamer testnet node:
 ```
 ./bin/gossamer --key alice init
 ```
 
-start gossamer node:
+start gossamer testnet node:
 ```
 ./bin/gossamer --key alice
 ```
