@@ -8,6 +8,12 @@
 
 - [Running Nodes](Running-Nodes)
 
+    - [Getting Started](Getting-Started)
+
+    - [Gossamer Node](Gossamer-Node)
+
+    - [Kusama Node](Kusama-Node)
+
 - [Building Nodes](Building-Nodes)
 
 - [Appendix](Appendix)
