@@ -8,4 +8,4 @@
 
 - [Gossamer Update #1: Merkle-Patricia Trie](https://medium.com/chainsafe-systems/gossamer-update-1-merkle-patricia-trie-6320588efedd) - June 5th 2019
 
-- [Gossamer Update #0 Introducing Gossamer](https://medium.com/chainsafe-systems/gossamer0-2ccf51ad0c91) - March 20th 2019
+- [Gossamer Update #0: Introducing Gossamer](https://medium.com/chainsafe-systems/gossamer0-2ccf51ad0c91) - March 20th 2019
