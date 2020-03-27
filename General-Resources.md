@@ -1,5 +1,3 @@
-#### Wiki Pages
-
 - [Gossamer Updates](Gossamer-Updates)
 
 #### External Links
