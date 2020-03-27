@@ -24,7 +24,7 @@ The **Gossamer Wiki** is an evolving set of resources and documentation to help 
 
 Please let us know if if there are any resources you would like to see added here or if you have any feedback on how we can improve our documentation. Also, contributions to the **Gossamer Wiki** are welcome! If you would like to contribute, please follow our [Wiki Guidelines](Wiki-Guidelines).
 
-### Table of Contents
+## Table of Contents
 
 - **[Resources](Resources)**
 
