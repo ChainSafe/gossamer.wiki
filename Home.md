@@ -26,13 +26,13 @@ Please let us know if if there are any resources you would like to see added her
 
 ### Table of Contents
 
-- [Resources](Resources)
+- **[Resources](Resources)**
 
     - [General Resources](General-Resources)
 
     - [Developer Resources](Developer-Resources)
 
-- [Running Nodes](Running-Nodes)
+- **[Running Nodes](Running-Nodes)**
 
     - [Getting Started](Getting-Started)
 
@@ -40,10 +40,10 @@ Please let us know if if there are any resources you would like to see added her
 
     - [Kusama Node](Kusama-Node)
 
-- [Building Nodes](Building-Nodes)
+- **[Building Nodes](Building-Nodes)**
 
     - [Gossamer Architecture](Gossamer-Architecture)
 
-- [Appendix](Appendix)
+- **[Appendix](Appendix)**
 
     - [Scale Codec Examples](Scale-Codec-Examples)
