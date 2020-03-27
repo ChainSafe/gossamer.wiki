@@ -8,7 +8,7 @@
 
 - [Building the Future with Gossamer](https://medium.com/chainsafe-systems/building-the-future-with-gossamer-ccb8c4530299) - October 23rd 2019
 
-- [ChainSafe Releases Go-Schnorrkel](https://medium.com/chainsafe-systems/chainsafe-releases-go-schnorrkel-487b6b5e3b87) - January 23d 2020
+- [ChainSafe Releases Go-Schnorrkel](https://medium.com/chainsafe-systems/chainsafe-releases-go-schnorrkel-487b6b5e3b87) - January 23rd 2020
 
 - [The Future of Polkadot in Golang: Gossamer](https://medium.com/chainsafe-systems/the-future-of-polkadot-in-golang-gossamer-3345f0d6143d) - February 24th 2020
 
