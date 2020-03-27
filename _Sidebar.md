@@ -8,7 +8,7 @@
 
 - **[Running Nodes](Running-Nodes)**
 
-    - [Getting Started](Getting-Started)
+    - [Get Started](Get-Started)
 
     - [Gssmr Node](Gssmr-Node)
 
