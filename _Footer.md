@@ -4,4 +4,4 @@
 </div>
 <br/>
 
-_If you are contributing to the wiki, please read [Wiki Contribute](Wiki-Contribute) before getting started._
+If you are contributing to the wiki, please read [Wiki Contribute](Wiki-Contribute) before getting started.
