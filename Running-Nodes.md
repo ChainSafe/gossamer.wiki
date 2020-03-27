@@ -4,7 +4,7 @@ Gossamer includes a node implementation for the Gossamer Testnet and node implem
 
 #### Learn how to run your first node using Gossamer:
 
-- [Getting Started](Getting-Started)
+- [Get Started](Get-Started)
 
 #### Learn about each node implementation and how to run it using Gossamer:
 
