@@ -4,4 +4,4 @@
 
 - [Node Services](Node-Services)
 
-- [Service Channels](Service-Channels)
+- [Node Channels](Node-Channels)
