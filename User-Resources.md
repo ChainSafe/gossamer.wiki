@@ -1,3 +1,3 @@
-- [Polkadot Wiki](https://github.com/paritytech/polkadot/wiki)https://github.com/ChainSafe/gossamer/wiki/_new)
+- [Polkadot Wiki](https://github.com/paritytech/polkadot/wiki)
 
 - [Polkascan](https://polkascan.io/) - Polkadot block explorer
