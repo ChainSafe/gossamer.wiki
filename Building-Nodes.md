@@ -2,4 +2,6 @@
 
 - [Gossamer Framework](Gossamer-Framework)
 
-- [Services and Channels](Services-and-Channels)
+- [Node Services](Node-Services)
+
+- [Service Channels](Service-Channels)
