@@ -10,7 +10,7 @@
 
     - [Get Started](Get-Started)
 
-    - [Gossamer Node](Gossamer-Node)
+    - [Testnet Node](Testnet-Node)
 
     - [Kusama Node](Kusama-Node)
 
