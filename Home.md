@@ -34,7 +34,7 @@ Please let us know if if there are any resources you would like to see added her
 
 - [Running Nodes](Running-Nodes)
 
-    - [Getting Started](Getting-Started)
+    - [Get Started](Get-Started)
 
     - [Gossamer Node](Gossamer-Node)
 
