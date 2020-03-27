@@ -1,7 +1,6 @@
 ### WASM
 
 * [WASM Specification](https://webassembly.github.io/spec/core/index.html)
-
 * [Wasm on the Blockchain: The Lesser Evil [blog post]](https://medium.com/polkadot-network/wasm-on-the-blockchain-the-lesser-evil-da8d7c6ef6bd)
 
 ### Crypto
@@ -10,11 +9,11 @@
 * [ed25519 (signing)](https://godoc.org/golang.org/x/crypto/ed25519)
 * [ed25519 (curve)](https://godoc.org/golang.org/x/crypto/ed25519/internal/edwards25519)
 
-### BABE (block production)
+### Consensus
+
+**BABE Specification**
 
 * [W3F BABE research](https://research.web3.foundation/en/latest/polkadot/BABE/Babe/)
-
-### GRANDPA (block finalization)
 
 **GRANDPA Specification Docs**
 
@@ -29,7 +28,7 @@
 ](https://medium.com/polkadot-network/polkadot-proof-of-concept-3-a-better-consensus-algorithm-e81c380a2372)
 * [The State of Crypto Interoperability Explained in Pictures](https://tokeneconomy.co/the-state-of-crypto-interoperability-explained-in-pictures-654cfe4cc167)
 
-**GRANDPA GitHub Repository**
+**GRANDPA Repository**
 
 * [GRANDPA implementation in Rust (Parity)](https://github.com/paritytech/finality-grandpa)
 
