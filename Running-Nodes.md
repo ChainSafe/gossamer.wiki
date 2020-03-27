@@ -8,6 +8,6 @@ Gossamer includes a node implementation for the Gossamer Testnet and node implem
 
 #### Learn about each node implementation and how to run it using Gossamer:
 
-- [Gossamer Node](Gossamer-Node)
+- [Gssmr Node](Gssmr-Node)
 
-- [Kusama Node](Kusama-Node)
+- [Ksmcc Node](Ksmcc-Node)
