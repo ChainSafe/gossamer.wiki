@@ -16,4 +16,6 @@
 
 - [Building Nodes](Building-Nodes)
 
+    - [Gossamer Architecture](Gossamer-Architecture)
+
 - [Appendix](Appendix)
