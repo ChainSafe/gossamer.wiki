@@ -1,5 +1,3 @@
-Gossamer is a blockchain framework that includes a node implementation for the Gossamer Testnet and node implementations _in development_ for Kusama and Polkadot.
-
 ### Prerequisites
 
 install go version `1.13.7`
