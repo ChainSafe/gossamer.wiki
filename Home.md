@@ -8,7 +8,7 @@ The Gossamer Wiki includes an evolving set of resources to help you understand G
 
 - [Resources](Resources)
 
-    - [Gossamer Updates](https://github.com/ChainSafe/gossamer/wiki/Resources:-Gossamer-Updates)
+    - [Gossamer Updates](Gossamer-Updates)
 
 - [Running Nodes](Running-Nodes)
 
