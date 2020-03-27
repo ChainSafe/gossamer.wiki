@@ -4,7 +4,7 @@ Learn how to run your first node using Gossamer:
 
 - [Get Started](Get-Started)
 
-Learn more about each node implementation and how to run them using Gossamer:
+Learn about each node implementation and how to run them using Gossamer:
 
 - [Gossamer Node](Gossamer-Node)
 
