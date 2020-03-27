@@ -12,7 +12,7 @@ The **Gossamer Wiki** is an evolving set of resources to help you understand Gos
 
 Please let us know if if there are any resources you would like to see added here or if you have any feedback on how we can improve our documentation.
 
-Contributions welcome! If so, please follow our [Wiki Guidelines](Wiki-Guidelines).
+Contributions to the **Gossamer Wiki** are welcome! If so, please see [Wiki Guidelines](Wiki-Guidelines).
 
 ### Table of Contents
 
