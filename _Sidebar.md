@@ -3,15 +3,12 @@
 - [Resources](Resources)
 
     - [General Resources](General-Resources)
-
     - [Developer Resources](Developer-Resources)
 
 - [Running Nodes](Running-Nodes)
 
     - [Getting Started](Getting-Started)
-
     - [Gossamer Node](Gossamer-Node)
-
     - [Kusama Node](Kusama-Node)
 
 - [Building Nodes](Building-Nodes)
