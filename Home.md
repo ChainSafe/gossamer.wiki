@@ -4,8 +4,6 @@
 </div>
 <br/>
 
-*Welcome to the **Gossamer Wiki**!*
-
 ## What is Gossamer?
 
 Gossamer is an implementation of the [Polkadot Host](https://github.com/w3f/polkadot-spec) - a blockchain framework used to build and run node implementations for different blockchain protocols within the Polkadot ecosystem.
