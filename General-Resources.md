@@ -1,4 +1,4 @@
-#### Wiki Links
+#### Internal Links
 
 - [Gossamer Updates](Gossamer-Updates)
 
