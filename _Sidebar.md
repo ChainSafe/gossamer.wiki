@@ -1,11 +1,5 @@
 - **[Home](Home)**
 
-- **[Resources](Resources)**
-
-    - [General Resources](General-Resources)
-
-    - [Developer Resources](Developer-Resources)
-
 - **[Running Nodes](Running-Nodes)**
 
     - [Getting Started](Getting-Started)
@@ -17,6 +11,12 @@
 - **[Building Nodes](Building-Nodes)**
 
     - [Gossamer Architecture](Gossamer-Architecture)
+
+- **[Resources](Resources)**
+
+    - [General Resources](General-Resources)
+
+    - [Developer Resources](Developer-Resources)
 
 - **[Appendix](Appendix)**
 
