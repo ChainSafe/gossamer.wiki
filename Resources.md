@@ -1,6 +1,6 @@
 - [Gossamer Updates](Gossamer-Updates)
 
-- [Polkadot Resources](Polkadot-Resources)
+- [User Resources](User-Resources)
 
 - [Developer Resources](Developer-Resources)
 
