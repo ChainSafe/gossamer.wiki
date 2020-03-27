@@ -26,6 +26,8 @@ Please let us know if if there are any resources you would like to see added her
 
 ## Table of Contents
 
+- **[Home](Home)**
+
 - **[Resources](Resources)**
 
     - [General Resources](General-Resources)
