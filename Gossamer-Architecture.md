@@ -1,4 +1,4 @@
-## Framework Overview
+## Framework
 
 The modules within the `lib` directory can be used to build services that define each node implementation. Each node implementation built with Gossamer is built using "services" (ie, `node/core`, `node/network`, `node/state`, and `node/rpc`). Each of these node "services" are built using a common interface defined by the `lib/services` module.
 
@@ -23,7 +23,7 @@ Each service uses packages within the `lib` directory. For example, the `dot/cor
 - `lib/transaction`
 - `lib/trie`
 
-## Package Overview
+## Packages
 
 - **1** package in **cmd** directory
 
