@@ -35,3 +35,5 @@ The Gossamer Wiki includes an evolving set of resources to help you understand G
 - [Appendix](Appendix)
 
     - [Scale Codec Examples](Scale-Codec-Examples)
+
+_If you are contributing to Gossamer Wiki, please read [Wiki Format] before getting started._
