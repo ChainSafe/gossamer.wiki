@@ -2,9 +2,9 @@
 
 - [Resources](Resources)
 
-    - [General Resources](General-Resources)
+    - [General](General-Resources)
 
-    - [Developer Resources](Developer-Resources)
+    - [Developer](Developer-Resources)
 
 - [Running Nodes](Running-Nodes)
 
