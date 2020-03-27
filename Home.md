@@ -34,7 +34,7 @@ Please let us know if if there are any resources you would like to see added her
 
 - [Running Nodes](Running-Nodes)
 
-    - [Get Started](Get-Started)
+    - [Getting Started](Getting-Started)
 
     - [Testnet Node](Testnet-Node)
 
