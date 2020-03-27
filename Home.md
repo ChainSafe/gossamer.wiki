@@ -10,7 +10,7 @@ The **Gossamer Wiki** includes an evolving set of resources to help you understa
 
     - [Gossamer Updates](Gossamer-Updates)
 
-    - [Polkadot Resources](Polkadot-Resources)
+    - [User Resources](User-Resources)
 
     - [Developer Resources](Developer-Resources)
 
