@@ -18,7 +18,7 @@ The **Gossamer Wiki** is an evolving set of resources and documentation to help 
 
 - If you are new to the Polkadot ecosystem and Gossamer, start with [General Resources](General-Resources).
 
-- If you are already familiar with the Polkadot ecosystem and Gossamer or you just want to dive in, check out [Getting Started](Getting-Started) to run your first node using Gossamer.
+- If you are already familiar with the Polkadot ecosystem and Gossamer or you just want to dive in, check out [Get Started](Get-Started) to run your first node using Gossamer.
 
 - If you are looking to build a node with Gossamer, check out [Gossamer Architecture](Gossamer-Architecture) to learn how Gossamer can be used to build and run custom node implementations.
 
@@ -34,7 +34,7 @@ Please let us know if if there are any resources you would like to see added her
 
 - **[Running Nodes](Running-Nodes)**
 
-    - [Getting Started](Getting-Started)
+    - [Get Started](Get-Started)
 
     - [Gssmr Node](Gssmr-Node)
 
