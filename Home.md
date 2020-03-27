@@ -36,9 +36,9 @@ Please let us know if if there are any resources you would like to see added her
 
     - [Getting Started](Getting-Started)
 
-    - [Gossamer Node](Gossamer-Node)
+    - [Gssmr Node](Gssmr-Node)
 
-    - [Kusama Node](Kusama-Node)
+    - [Ksmcc Node](Ksmcc-Node)
 
 - **[Building Nodes](Building-Nodes)**
 
