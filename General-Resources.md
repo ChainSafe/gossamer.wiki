@@ -1,5 +1,3 @@
-Internal Links:
-
 - [Gossamer Updates](Gossamer-Updates)
 
 External Links:
