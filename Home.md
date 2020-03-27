@@ -23,3 +23,24 @@ The **Gossamer Wiki** is an evolving set of resources and documentation to help 
 - If you are looking to build a node with Gossamer, check out [Gossamer Framework](Gossamer-Framework) to learn how Gossamer can be used to build and run custom node implementations.
 
 Please let us know if if there are any resources you would like to see added here or if you have any feedback on how we can improve our documentation. Also, contributions to the **Gossamer Wiki** are welcome! If you would like to contribute, please follow our [Wiki Guidelines](Wiki-Guidelines).
+
+### Table of Contents
+
+- **[Resources](Resources)**
+
+    - [General Resources](General-Resources)
+    - [Developer Resources](Developer-Resources)
+
+- **[Running Nodes](Running-Nodes)**
+
+    - [Get Started](Get-Started)
+    - [Gossamer Node](Gossamer-Node)
+    - [Kusama Node](Kusama-Node)
+
+- **[Building Nodes](Building-Nodes)**
+
+    - [Gossamer Framework](Gossamer-Framework)
+
+- **[Appendix](Appendix)**
+
+    - [Scale Codec Examples](Scale-Codec-Examples)
