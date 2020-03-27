@@ -32,7 +32,7 @@ Please let us know if if there are any resources you would like to see added her
 
     - [Developer Resources](Developer-Resources)
 
-- [User Guide](User-Guide)
+- [Running Nodes](Running-Nodes)
 
     - [Getting Started](Getting-Started)
 
@@ -40,7 +40,7 @@ Please let us know if if there are any resources you would like to see added her
 
     - [Kusama Node](Kusama-Node)
 
-- [Developer Guide](Developer-Guide)
+- [Developers Guide](Developers-Guide)
 
     - [Gossamer Architecture](Gossamer-Architecture)
 
