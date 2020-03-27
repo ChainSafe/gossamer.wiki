@@ -14,7 +14,7 @@ Gossamer includes official node implementations for major networks within the Po
 
 ### What is Gossamer Wiki?
 
-The **Gossamer Wiki** is a set of resources to help you understand Gossamer and the Polkadot ecosystem as well as documentation to help you build and run nodes using Gossamer. 
+The **Gossamer Wiki** is an evolving set of resources to help you understand Gossamer and the Polkadot ecosystem as well as documentation to help you build and run nodes using Gossamer. 
 
 - If you are new to the Polkadot ecosystem and Gossamer, start with [General Resources](General-Resources).
 
