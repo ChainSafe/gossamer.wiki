@@ -2,8 +2,8 @@
 
 - [Resources](Resources)
 
-- [User Guide](User-Guide)
+- [Running Nodes](Running-Nodes)
 
-- [Developer Guide](Developer-Guide)
+- [Building Nodes](Building-Nodes)
 
 - [Appendix](Appendix)
