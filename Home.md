@@ -35,7 +35,3 @@ The **Gossamer Wiki** includes an evolving set of resources to help you understa
 - [Appendix](Appendix)
 
     - [Scale Codec Examples](Scale-Codec-Examples)
-
-### Contribute
-
-_If you are contributing to the wiki, please read [Wiki Contribute](Wiki-Contribute) before getting started._
