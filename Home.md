@@ -18,7 +18,7 @@ The **Gossamer Wiki** is an evolving set of resources to help you understand the
 
 If you are new to Polkadot and/or Gossamer, we recommend starting with [Gossamer Updates](Gossamer-Updates) and other [General Resources](General-Resources). If you are already familiar with Polkadot and Gossamer and/or you just want to dive in, check out [Getting Started](Getting-Started) to run your first node using Gossamer.
 
-Please let us know if if there are any resources you would like to see added here or if you have any feedback on how we can improve the wiki. Also, contributions to the **Gossamer Wiki** are welcome! If you would like to contribute, please follow our [Wiki Guidelines](Wiki-Guidelines).
+Please let us know if if there are any resources you would like to see added here or if you have any feedback on how we can improve our documentation. Also, contributions to the **Gossamer Wiki** are welcome! If you would like to contribute, please follow our [Wiki Guidelines](Wiki-Guidelines).
 
 ### Table of Contents
 
