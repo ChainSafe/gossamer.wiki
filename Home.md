@@ -10,8 +10,6 @@ The Gossamer Wiki includes an evolving set of resources to help you understand G
 
     - [Gossamer Updates](https://github.com/ChainSafe/gossamer/wiki/Resources:-Gossamer-Updates)
 
-    - [GRANDPA Consensus](https://github.com/ChainSafe/gossamer/wiki/Resources:-GRANDPA-Consensus)
-
 - [Running Nodes](Running-Nodes)
 
     - [Get Started](Get-Started)
