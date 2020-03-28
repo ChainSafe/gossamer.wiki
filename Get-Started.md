@@ -16,7 +16,7 @@ build gossamer node:
 make gossamer
 ```
 
-### Run Node
+### Run Default Node
 
 initialize default node:
 ```
@@ -28,3 +28,26 @@ start default node:
 ./bin/gossamer --key alice
 ```
 
+### Run Gossamer Node
+
+initialize gossamer node:
+```
+./bin/gossamer --node gssmr --key alice init
+```
+
+start gossamer node:
+```
+./bin/gossamer --node gssmr --key alice
+```
+
+### Run Kusama Node
+
+initialize kusama node:
+```
+./bin/gossamer --node ksmcc --key alice init
+```
+
+start kusama node:
+```
+./bin/gossamer --node lsmcc --key alice
+```
