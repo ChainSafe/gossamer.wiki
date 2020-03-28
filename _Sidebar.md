@@ -1,12 +1,12 @@
 - **[Home](Home)**
 
-- **[Running Nodes](Running-Nodes)**
+- **[Run Nodes](Run-Nodes)**
 
     - [Get Started](Get-Started)
     - [Gossamer Node](Gossamer-Node)
     - [Kusama Node](Kusama-Node)
 
-- **[Building Nodes](Building-Nodes)**
+- **[Build Nodes](Build-Nodes)**
 
     - [Gossamer Framework](Gossamer-Framework)
 
