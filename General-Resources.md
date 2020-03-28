@@ -16,7 +16,7 @@
 
 - [Polkadot Website](https://polkadot.network/)
 
-- [Polkadot Specification](https://polkadot.network/PolkaDotPaper.pdf)
+- [Polkadot White Paper](https://polkadot.network/PolkaDotPaper.pdf)
 
 - [Polkadot Wiki](https://wiki.polkadot.network/docs/en/)
 
