@@ -1,6 +1,6 @@
 Gossamer packages can be divided into 5 types:
 
-- [Command Package](#Command-Package) - the `cmd/gossamer` package used to run node implementations
+- [Command Package](#Command-Package) - the `cmd/gossamer` package is used to run node implementations
 
 - [Dot Package](#Dot-Package) - the `dot` package defines shared node logic for node implementations built with Gossamer (ie, `node/gssmr`, `node/ksmcc`, *your custom node*)
 
