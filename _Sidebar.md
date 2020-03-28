@@ -5,12 +5,12 @@
     - [Get Started](Get-Started)
     - [Gssmr Node](Gssmr-Node)
     - [Ksmcc Node](Ksmcc-Node)
-    - [New Node](New-Node)
 
 - **[Build Nodes](Build-Nodes)**
 
     - [Gossamer Framework](Gossamer-Framework)
     - [Importing Runtimes](Importing-Runtimes)
+    - [Node-Configuration](Node-Configuration)
 
 - **[Resources](Resources)**
 
