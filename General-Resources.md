@@ -18,6 +18,8 @@
 
 - [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
 
-- [Polkadot Wiki](https://github.com/paritytech/polkadot/wiki)
+- [Polkadot Wiki](https://wiki.polkadot.network/docs/en/)
+
+#### More Resources
 
 - [Polkascan](https://polkascan.io/) - Polkadot block explorer
