@@ -1,5 +1,7 @@
 - **[Home](Home)**
 
+    - [Gossamer 101](Gossamer-101)
+
 - **[Run Nodes](Run-Nodes)**
 
     - [Get Started](Get-Started)
@@ -21,7 +23,6 @@
 
 - **[Appendix](Appendix)**
 
-    - [Gossamer 101](Gossamer-101)
     - [Scale Codec](Scale-Codec)
     - [Integration Tests](Integration-Tests)
 
