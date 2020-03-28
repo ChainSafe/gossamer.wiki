@@ -1,10 +1,12 @@
-### Gossamer Nodes
-
-Gossamer includes a node implementation for the Gossamer Testnet and node implementations _in development_ for Kusama and Polkadot.
-
 #### Learn how to run your first node using Gossamer:
 
 - [Get Started](Get-Started)
+
+#### Learn more about the configuration and command options:
+
+- [Configuration](Configuration)
+
+- [Commands](Commands)
 
 #### Learn about each node implementation and how to run it using Gossamer:
 
