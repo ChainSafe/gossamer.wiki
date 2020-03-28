@@ -3,6 +3,7 @@
 - **[Run Nodes](Run-Nodes)**
 
     - [Get Started](Get-Started)
+    - [Custom Node](Custom-Node)
     - [Gssmr Node](Gssmr-Node)
     - [Ksmcc Node](Ksmcc-Node)
 
