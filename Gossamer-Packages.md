@@ -10,15 +10,15 @@ Gossamer packages can be divided into 5 types:
 
 - [Node Packages](#Node-Packages) - packages containing the default configuration parameters for each node implementation (`node/gssmr`, `node/ksmcc`)
 
-## Command Package
+### Command Package
 
 - The **cmd** package (`cmd/gossamer`) is used to run node implementations.
 
-## Dot Package
+### Dot Package
 
 - The **dot** package (`dot`) defines the shared node logic for all node implementations built with Gossamer.
 
-## Service Packages
+### Service Packages
 
 - The **core** package (`dot/core`) handles consensus and message processing.
 
@@ -28,7 +28,7 @@ Gossamer packages can be divided into 5 types:
 
 - The **state** package (`dot/state`) handles chain storage and node state.
 
-## Modular Packages
+### Modular Packages
 
 | package                   | description |
 |-                          |-            |
@@ -46,7 +46,7 @@ Gossamer packages can be divided into 5 types:
 | `lib/trie`                | modified merkle-patricia trie implementation |
 | `lib/utils`               | utilities for managing directories |
 
-## Node Packages
+### Node Packages
 
 | package           | description |
 |-                  |-            |
