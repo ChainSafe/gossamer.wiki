@@ -47,6 +47,4 @@ Please let us know if if there are any resources you would like to see added her
     - [Scale Examples](Scale-Examples)
     - [Integration Tests](Integration-Tests)
 
-- [Wiki Guidelines](Wiki-Guidelines)
-
 <br/>
