@@ -3,7 +3,7 @@
 - **[Run Nodes](Run-Nodes)**
 
     - [Get Started](Get-Started)
-    - [Node Configuration](Node-Configuration)
+    - [Configuration and Genesis](Configuration-and-Genesis)
     - [Gossamer Commands](Gossamer-Commands)
     - [Gssmr Node](Gssmr-Node)
     - [Ksmcc Node](Ksmcc-Node)
