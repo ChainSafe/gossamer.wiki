@@ -48,8 +48,8 @@ Please let us know if if there are any resources you would like to see added her
 
 - **[Appendix](Appendix)**
 
-    - [Gossamer 101](Gossamer-101)
-    - [Scale Codec](Scale-Codec)
+    - [Wiki Guidelines](Wiki Guidelines)
+    - [Scale Examples](Scale-Examples)
     - [Integration Tests](Integration-Tests)
 
 <br/>
