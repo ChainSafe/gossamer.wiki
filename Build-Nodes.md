@@ -1,3 +1,3 @@
-- [Gossamer Framework](Gossamer-Framework)
+- [Gossamer Architecture](Gossamer-Architecture)
 
-- [Importing Runtimes](Importing-Runtimes)
+- [Runtime Configuration](Runtime-Configuration)
