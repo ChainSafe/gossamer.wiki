@@ -1,3 +1,5 @@
+### Gossamer Resources
+
 #### Gossamer Blog Posts
 
 - [Gossamer Update: Introducing Gossamer](https://medium.com/chainsafe-systems/gossamer0-2ccf51ad0c91) - March 20th 2019
@@ -16,7 +18,7 @@
 
 - [Amer Ameen presents Gossamer at DOTCon](https://www.youtube.com/watch?v=nYkbYhM5Yfk)
 
-#### Polkadot Resources
+### Polkadot Resources
 
 - [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
 
@@ -36,6 +38,6 @@
 
 - [Rob Habermeier presents Parity Substrate](https://www.youtube.com/watch?v=q1zLHO7Lkuk&feature=youtu.be)
 
-#### More Resources
+### Additional Resources
 
 - [Polkascan](https://polkascan.io/) - Polkadot block explorer
