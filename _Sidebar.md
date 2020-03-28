@@ -4,7 +4,7 @@
 
     - [Get Started](Get-Started)
     - [Configuration](Configuration)
-    - [Command-Line](Command-Line)
+    - [Commands and Flags](Commands-and-Flags)
     - [Gssmr Node](Gssmr-Node)
     - [Ksmcc Node](Ksmcc-Node)
 
