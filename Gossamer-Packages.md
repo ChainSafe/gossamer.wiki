@@ -18,9 +18,9 @@ The `cmd/gossamer` is used to run node implementations.
 
 ### Dot Package
 
-| package           | description |
-|-                  |-            |
-| `dot`             | defines shared node logic for node implementations built with Gossamer |
+### `dot`
+
+The `dot` defines shared node logic for node implementations built with Gossamer.
 
 ### Service Packages
 
