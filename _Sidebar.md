@@ -18,7 +18,7 @@
 
 - **[Appendix](Appendix)**
 
-    - [Integration Testing](Integration-Testing)
+    - [Integration Tests(Integration-Tests)
     - [SCALE Examples](SCALE-Examples)
 
 <br/>
