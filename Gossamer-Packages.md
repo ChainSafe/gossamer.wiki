@@ -6,7 +6,7 @@ Gossamer packages can be divided into 5 types:
 
 - [Node Packages](#Node-Packages) - packages containing the default configuration parameters for each node implementation (`node/gssmr`, `node/ksmcc`)
 
-- [Dot Package](#Dot-Package) - the `dot` package defines the shared node implementation logic and protocol for node implementations operating within the Polkadot ecosystem
+- [Dot Package](#Dot-Package) - the `dot` package defines the shared node implementation logic for all official node implementations within this repository
 
 - [Service Packages](#Service-PAckages) - packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)
 
