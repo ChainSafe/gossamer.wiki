@@ -45,6 +45,6 @@ Please let us know if if there are any resources you would like to see added her
 - **[Appendix](Appendix)**
 
     - [Integration Tests](Integration-Tests)
-    - [SCALE Codec Examples](SCALE-Codec-Examples)
+    - [SCALE Examples](SCALE-Examples)
 
 <br/>
