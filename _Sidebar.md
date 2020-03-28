@@ -23,3 +23,5 @@
 
     - [Scale Examples](Scale-Codec-Examples)
     - [Integration Tests](Integration-Tests)
+
+<br/>
