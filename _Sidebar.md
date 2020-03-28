@@ -3,8 +3,8 @@
 - **[Run Nodes](Run-Nodes)**
 
     - [Get Started](Get-Started)
-    - [Node Configuration](Node-Configuration)
-    - [Command-Options](Command-Options)
+    - [Configuration](Configuration)
+    - [Commands](Commands)
 
 - **[Build Nodes](Build-Nodes)**
 
