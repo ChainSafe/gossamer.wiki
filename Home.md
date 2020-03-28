@@ -21,7 +21,7 @@ Gossamer includes official node implementations for major networks within the Po
 
 - If you are already familiar with the Polkadot ecosystem and Gossamer or you just want to dive in, head over to [Get Started](Get-Started) to run your first node using Gossamer.
 
-- If you are looking to build a node with Gossamer, check out [Gossamer Architecture](Gossamer-Architecture) to learn how Gossamer can be used to build and run custom node implementations.
+- If you are looking to build a node with Gossamer, check out [Gossamer Framework](Gossamer-Framework) to learn how Gossamer can be used to build and run custom node implementations.
 
 Please let us know if if there are any resources you would like to see added here or if you have any feedback on how we can improve our documentation. Also, contributions are welcome! If you would like to contribute, please follow our [Wiki Guidelines](Wiki-Guidelines).
 
@@ -35,7 +35,7 @@ Please let us know if if there are any resources you would like to see added her
 
 - **[Build Nodes](Build-Nodes)**
 
-    - [Gossamer Architecture](Gossamer-Architecture)
+    - [Gossamer Framework](Gossamer-Framework)
     - [Importing a Runtime](Importing-a-Runtime)
 
 - **[Resources](Resources)**
