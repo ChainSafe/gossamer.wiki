@@ -9,7 +9,7 @@
 - **[Build Nodes](Build-Nodes)**
 
     - [Framework Architecture](Framework-Architecture)
-    - [Package-Library](Package-Library)
+    - [Gossamer Packages](Gossamer-Packages)
     - [Importing-Runtimes](Importing-Runtimes)
 
 - **[Resources](Resources)**
