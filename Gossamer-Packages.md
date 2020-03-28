@@ -4,15 +4,13 @@ Gossamer can be divided into 5 types of packages:
 
 - [Command Package](#Command-Package) - the `cmd/gossamer` package used to run node implementations
 
-- [Node Packages](#Node-Packages) - node configuration packages for each node implementation
+- [Config Packages](#Config-Packages) - packages containing the default configuration parameters for each node implementation (this may be removed or expanded upon in the future)
 
-- [Dot Package](#Dot-Package) is a packages that provides the the node implementation shared among all nodes within this repository
+- [Node Package](#Node-Package) - the `dot` package that defines the shared node implementation logic for all official node implementations within the Gossamer repository
 
-- [Service Packages](#Service-Packages) are packages that define the services of a dot node implementation
+- [Service Packages](#Service-Packages) - the packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)
 
-- [Modular Packages](#Modular-Packages) 
-
-[node implementations](#node-implementations) for major networks within the Polkadot ecosystem, [node services](#node-services) that can be used to build and run node implementations, and a collection of [modular packages](#modular-packages) that can be used to build and run node services and other supporting tools.
+- [Modular Packages](#Modular-Packages) - all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), runtime logic (`lib/runtime`), etc.
 
 ### CLI Packages
 
