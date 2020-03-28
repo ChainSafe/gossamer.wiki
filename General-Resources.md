@@ -12,6 +12,11 @@
 
 - [The Future of Polkadot in Golang: Gossamer](https://medium.com/chainsafe-systems/the-future-of-polkadot-in-golang-gossamer-3345f0d6143d) - February 24th 2020
 
+#### Gossamer Videos
+
+- 
+
+
 #### Polkadot Resources
 
 - [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
