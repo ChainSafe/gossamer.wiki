@@ -4,7 +4,7 @@ Gossamer packages can be divided into 5 types:
 
 - [Node Packages](#Node-Packages) - packages containing the default configuration parameters for each node implementation (`node/gssmr`, `node/ksmcc`)
 
-- [Dot Package](#Dot-Package) - the `dot` package defines the shared node implementation logic for all node implementations built with Gossamer (ie, `node/gssmr`, `node/ksmcc`, *a custom node*)
+- [Dot Package](#Dot-Package) - the `dot` package defines shared node logic for all node implementations built with Gossamer (ie, `node/gssmr`, `node/ksmcc`, *a custom node*)
 
 - [Service Packages](#Service-PAckages) - packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)
 
@@ -12,24 +12,22 @@ Gossamer packages can be divided into 5 types:
 
 ## Command Package
 
-### cmd
-
 | package           | description |
 |-                  |-            |
 | `cmd/gossamer`    | used to run node implementations |
 
 ## Node Packages
 
-packages containing the default configuration parameters for each node implementation (`node/gssmr`, `node/ksmcc`)...
+| package           | description |
+|-                  |-            |
+| `node/gssmr`      | default configuration parameters for gssmr node |
+| `node/ksmcc`      | default configuration parameters for ksmcc node |
 
-Gossamer includes node implementations in development for Gossamer Testnet and Kusama Network.
+## Dot Package
 
 | package           | description |
 |-                  |-            |
-| `node/gssmr`      | a full node implementation and rpc server for Gossamer Testnet |
-| `node/ksmcc`      | a full node implementation and rpc server for Kusama Network |
-
-## Dot Package
+| `cmd/gossamer`    | defines shared node logic for node implementations built with Gossamer |
 
 the `dot` package that defines the shared node implementation logic for all official node implementations within the Gossamer repository...
 
