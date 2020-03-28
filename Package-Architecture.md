@@ -1,6 +1,6 @@
 Gossamer includes [node implementations](#node-implementations) for major networks within the Polkadot ecosystem, [node services](#node-services) that can be used to build and run node implementations, and a collection of [modular packages](#modular-packages) that can be used to build and run node services and other supporting tools.
 
-### Node Implementations
+### Node Packages
 
 Gossamer includes node implementations in development for Gossamer Testnet and Kusama Network.
 
@@ -9,7 +9,7 @@ Gossamer includes node implementations in development for Gossamer Testnet and K
 | `node/gssmr`      | a full node implementation and rpc server for Gossamer Testnet |
 | `node/ksmcc`      | a full node implementation and rpc server for Kusama Network |
 
-### Node Services
+### Node Service Packages
 
 Gossamer includes node services used to build and run node implementations with a shared base protocol (currently each node implementation uses a set of shared node services that make up the base implementation for the Polkadot Host).
 
