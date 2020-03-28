@@ -1,6 +1,6 @@
 ## Gossamer Resources
 
-#### Articles:
+### Articles:
 
 - [Gossamer Update: Introducing Gossamer](https://medium.com/chainsafe-systems/gossamer0-2ccf51ad0c91) - March 20th 2019
 
@@ -14,7 +14,7 @@
 
 - [The Future of Polkadot in Golang: Gossamer](https://medium.com/chainsafe-systems/the-future-of-polkadot-in-golang-gossamer-3345f0d6143d) - February 24th 2020
 
-***Videos***:
+### Videos:
 
 - [Amer Ameen presents Gossamer at DOTCon](https://www.youtube.com/watch?v=nYkbYhM5Yfk)
 
