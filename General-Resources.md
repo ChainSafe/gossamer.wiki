@@ -1,4 +1,4 @@
-### Gossamer Resources
+## Gossamer Resources
 
 ***Articles***:
 
@@ -18,7 +18,7 @@
 
 - [Amer Ameen presents Gossamer at DOTCon](https://www.youtube.com/watch?v=nYkbYhM5Yfk)
 
-### Polkadot Resources
+## Polkadot Resources
 
 - [Polkadot Website](https://polkadot.network/)
 
@@ -32,7 +32,7 @@
 
 - [How Polkadot tackles the biggest problems facing blockchain innovators](https://medium.com/polkadot-network/how-polkadot-tackles-the-biggest-problems-facing-blockchain-innovators-1affc1309b0f)
 
-### Substrate Resources
+## Substrate Resources
 
 ***Articles***:
 
@@ -46,6 +46,6 @@
 
 - [Rob Habermeier presents Parity Substrate](https://www.youtube.com/watch?v=q1zLHO7Lkuk&feature=youtu.be)
 
-### Additional Resources
+## Additional Resources
 
 - [Polkascan](https://polkascan.io/) - Polkadot block explorer
