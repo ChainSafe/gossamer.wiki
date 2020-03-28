@@ -43,11 +43,11 @@ Please let us know if if there are any resources you would like to see added her
 
 - **[Resources](Resources)**
 
+    - [Gossamer Introduction](Gossamer-Introduction)
     - [General Resources](General-Resources)
     - [Developer Resources](Developer-Resources)
 
 - **[Appendix](Appendix)**
 
-    - [Scale Examples](Scale-Codec-Examples)
+    - [Scale Codec](Scale-Codec)
     - [Integration Tests](Integration-Tests)
-
