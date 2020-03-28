@@ -16,13 +16,6 @@ Gossamer packages can be divided into 5 types:
 |-                  |-            |
 | `cmd/gossamer`    | used to run node implementations |
 
-### Node Packages
-
-| package           | description |
-|-                  |-            |
-| `node/gssmr`      | default configuration parameters for gssmr node |
-| `node/ksmcc`      | default configuration parameters for ksmcc node |
-
 ### Dot Package
 
 | package           | description |
@@ -60,3 +53,10 @@ Gossamer packages can be divided into 5 types:
 | `lib/transaction`         | library for transaction queue |
 | `lib/trie`                | modified merkle-patricia trie implementation |
 | `lib/utils`               | utilities for managing directories |
+
+### Node Packages
+
+| package           | description |
+|-                  |-            |
+| `node/gssmr`      | default configuration parameters for gssmr node |
+| `node/ksmcc`      | default configuration parameters for ksmcc node |
