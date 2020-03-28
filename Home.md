@@ -31,8 +31,8 @@ Please let us know if if there are any resources you would like to see added her
 - **[Run Nodes](Run-Nodes)**
 
     - [Get Started](Get-Started)
-    - [Gossamer Node](Gossamer-Node)
-    - [Kusama Node](Kusama-Node)
+    - [Gssmr Node](Gssmr-Node)
+    - [Ksmcc Node](Ksmcc-Node)
 
 - **[Build Nodes](Build-Nodes)**
 
