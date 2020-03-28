@@ -24,6 +24,12 @@
 
 - [What is Substrate?](https://medium.com/paritytech/what-is-substrate-29af4231d7e0)
 
+#### Substrate Videos
+
+- [Gavin Wood on Substrate at Event Horizon 2018](https://www.youtube.com/watch?v=iUMZyL5kTwc&feature=youtu.be)
+
+- [Rob Habermeier presents Parity Substrate](https://www.youtube.com/watch?v=q1zLHO7Lkuk&feature=youtu.be)
+
 #### More Resources
 
 - [Polkascan](https://polkascan.io/) - Polkadot block explorer
