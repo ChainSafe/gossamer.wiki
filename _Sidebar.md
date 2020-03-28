@@ -1,6 +1,6 @@
 - **[Home](Home)**
 
-    - [Gossamer 101](Gossamer-101)
+    - [Gossamer Introduction](Gossamer-Introduction)
 
 - **[Run Nodes](Run-Nodes)**
 
