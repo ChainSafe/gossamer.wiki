@@ -20,4 +20,4 @@
 - **[Appendix](Appendix)**
 
     - [Integration Tests](Integration-Tests)
-    - [Scale Codec Examples](Scale-Codec-Examples)
+    - [Scale Examples](Scale-Codec-Examples)
