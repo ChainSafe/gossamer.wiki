@@ -8,8 +8,7 @@
 
 - **[Build Nodes](Build-Nodes)**
 
-    - [Introduction](Introduction)
-    - [Architecture](Architecture)
+    - [Framework](Framework)
     - [Packages](Packages)
     - [Runtimes](Runtimes)
 
