@@ -17,7 +17,7 @@
 
 - **[Appendix](Appendix)**
 
-    - [Codec Examples](Codec-Examples)
+    - [SCALE Examples](SCALE-Examples)
     - [Integration Tests](Integration-Tests)
 
 <br/>
