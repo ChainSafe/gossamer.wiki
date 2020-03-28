@@ -1,7 +1,5 @@
 - **[Home](Home)**
 
-    - [Gossamer Introduction](Gossamer-Introduction)
-
 - **[Run Nodes](Run-Nodes)**
 
     - [Get Started](Get-Started)
