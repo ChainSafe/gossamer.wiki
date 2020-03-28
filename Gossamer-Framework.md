@@ -1,5 +1,3 @@
-## Introduction
-
 ## Package Architecture
 
 Gossamer includes [node implementations](#node-implementations) for major networks within the Polkadot ecosystem, [node services](#node-services) that can be used to build and run node implementations, and a collection of [modular packages](#modular-packages) that can be used to build and run node services and other supporting tools.
@@ -43,7 +41,13 @@ Gossamer includes a collection of modular packages used to build and run node se
 | `lib/transaction` | library for transaction queue |
 | `lib/trie`        | modified merkle-patricia trie implementation |
 
+<b/>
+
 ---
+
+<b/>
+
+## Introduction
 
 The modules within the `lib` directory can be used to build services that define each node implementation. Each node implementation built with Gossamer is built using "services" (ie, `node/core`, `node/network`, `node/state`, and `node/rpc`). Each of these node "services" are built using a common interface defined by the `lib/services` module.
 
