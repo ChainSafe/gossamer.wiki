@@ -22,7 +22,7 @@
 
 - **[Appendix](Appendix)**
 
-    - [Scale Examples](Scale-Codec-Examples)
+    - [Scale Codec](Scale-Codec)
     - [Integration Tests](Integration-Tests)
 
 <br/>
