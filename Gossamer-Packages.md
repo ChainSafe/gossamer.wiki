@@ -1,4 +1,4 @@
-### Introduction
+## Overview
 
 Gossamer can be divided into 5 types of packages:
 
@@ -12,11 +12,11 @@ Gossamer can be divided into 5 types of packages:
 
 - [Modular Packages](#Modular-Packages) - all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), codec logic (`lib/scale`), etc.
 
-### Command Package
+## Command Package
 
 the `cmd/gossamer` package used to run node implementations...
 
-### Node Packages
+## Node Packages
 
 packages containing the default configuration parameters for each node implementation (`node/gssmr`, `node/ksmcc`)...
 
@@ -27,11 +27,11 @@ Gossamer includes node implementations in development for Gossamer Testnet and K
 | `node/gssmr`      | a full node implementation and rpc server for Gossamer Testnet |
 | `node/ksmcc`      | a full node implementation and rpc server for Kusama Network |
 
-### Dot Package
+## Dot Package
 
 the `dot` package that defines the shared node implementation logic for all official node implementations within the Gossamer repository...
 
-### Service Packages
+## Service Packages
 
 packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)...
 
@@ -44,7 +44,7 @@ Gossamer includes node services used to build and run node implementations with 
 | `dot/rpc`         | optional service for RPC server |
 | `dot/state`       | storage service for chain state |
 
-### Modular Packages
+## Modular Packages
 
 all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), etc....
 
@@ -65,7 +65,7 @@ Gossamer includes a collection of modular packages used to build and run node se
 | `lib/transaction` | library for transaction queue |
 | `lib/trie`        | modified merkle-patricia trie implementation |
 
-## List of Packages
+## ...
 
 - **1** package in **cmd** directory
 
