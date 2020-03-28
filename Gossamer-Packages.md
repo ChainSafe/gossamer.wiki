@@ -14,7 +14,7 @@ Gossamer packages can be divided into 5 types:
 
 ### `cmd/gossamer`
 
-The `cmd/gossamer` package (also known as **cmd**) is used to run node implementations...
+The `cmd/gossamer` package (**`cmd`**) is used to run node implementations...
 
 ## Node Packages
 
