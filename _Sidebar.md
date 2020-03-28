@@ -17,6 +17,6 @@
 
 - **[Appendix](Appendix)**
 
-    - [Scale Examples](Scale-Examples)
+    - [SCALE Examples](SCALE-Examples)
 
 <br/>
