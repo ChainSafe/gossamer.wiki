@@ -5,7 +5,7 @@
     - [Get Started](Get-Started)
     - [Gssmr Node](Gssmr-Node)
     - [Ksmcc Node](Ksmcc-Node)
-    - [Custom Node](Custom-Node)
+    - [New Node](New-Node)
 
 - **[Build Nodes](Build-Nodes)**
 
