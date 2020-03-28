@@ -36,7 +36,7 @@ Please let us know if if there are any resources you would like to see added her
 - **[Build Nodes](Build-Nodes)**
 
     - [Gossamer Architecture](Gossamer-Architecture)
-    - [Importing a Runtime](Importing-a-Runtime)
+    - [Runtime Configuration](Runtime-Configuration)
 
 - **[Resources](Resources)**
 
