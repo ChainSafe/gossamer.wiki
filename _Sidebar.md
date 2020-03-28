@@ -9,6 +9,7 @@
 - **[Build Nodes](Build-Nodes)**
 
     - [Gossamer Framework](Gossamer-Framework)
+    - [Runtime Library](Runtime-Library)
 
 - **[Resources](Resources)**
 
@@ -18,3 +19,4 @@
 - **[Appendix](Appendix)**
 
     - [Scale Codec Examples](Scale-Codec-Examples)
+    - [Integration Tests](Integration-Tests)
