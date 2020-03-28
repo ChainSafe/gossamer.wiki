@@ -44,8 +44,9 @@ Please let us know if if there are any resources you would like to see added her
 
 - **[Appendix](Appendix)**
 
-    - [Wiki Guidelines](Wiki-Guidelines)
     - [Scale Examples](Scale-Examples)
     - [Integration Tests](Integration-Tests)
+
+- [Wiki Guidelines](Wiki-Guidelines)
 
 <br/>
