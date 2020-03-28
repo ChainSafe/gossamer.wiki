@@ -12,9 +12,7 @@ Gossamer packages can be divided into 5 types:
 
 ## Command Package
 
-The **Command Package** (also known as **`cmd`**) is located at `cmd/gossamer`.
-
-The **`cmd`** package is used to run node implementations...
+The **`cmd`** (`cmd/gossamer/.`) is used to run node implementations...
 
 ## Node Packages
 
