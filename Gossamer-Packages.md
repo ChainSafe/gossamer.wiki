@@ -12,11 +12,13 @@ Gossamer can be divided into 5 types of packages:
 
 - [Modular Packages](#Modular-Packages) - all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), etc.
 
-### CLI Packages
+### Command Package
 
-...
+the `cmd/gossamer` package used to run node implementations...
 
 ### Node Packages
+
+packages containing the default configuration parameters for each node implementation (`node/gssmr`, `node/ksmcc`)...
 
 Gossamer includes node implementations in development for Gossamer Testnet and Kusama Network.
 
@@ -25,7 +27,13 @@ Gossamer includes node implementations in development for Gossamer Testnet and K
 | `node/gssmr`      | a full node implementation and rpc server for Gossamer Testnet |
 | `node/ksmcc`      | a full node implementation and rpc server for Kusama Network |
 
+### Dot Package
+
+the `dot` package that defines the shared node implementation logic for all official node implementations within the Gossamer repository...
+
 ### Service Packages
+
+packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)...
 
 Gossamer includes node services used to build and run node implementations with a shared base protocol (currently each node implementation uses a set of shared node services that make up the base implementation for the Polkadot Host).
 
@@ -37,6 +45,8 @@ Gossamer includes node services used to build and run node implementations with 
 | `dot/state`       | storage service for chain state |
 
 ### Modular Packages
+
+all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), etc....
 
 Gossamer includes a collection of modular packages used to build and run node services and other supporting tools.
 
