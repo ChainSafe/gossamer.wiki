@@ -12,7 +12,6 @@
 
     - [Gossamer Framework](Gossamer-Framework)
     - [Import Runtime](Import-Runtime)
-    - [Custom Service](Custom-Service)
 
 - **[Resources](Resources)**
 
