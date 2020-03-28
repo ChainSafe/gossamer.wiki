@@ -1,6 +1,6 @@
 ## Gossamer Resources
 
-If you are new to Gossamer, start with [this video](https://www.youtube.com/watch?v=nYkbYhM5Yfk).
+If you are new to Gossamer, we recommend starting with [this video](https://www.youtube.com/watch?v=nYkbYhM5Yfk).
 
 #### Articles:
 
