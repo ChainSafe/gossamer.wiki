@@ -26,6 +26,10 @@
 
 - [Polkadot Wiki](https://wiki.polkadot.network/docs/en/)
 
+#### Blog Posts
+
+- [How Polkadot tackles the biggest problems facing blockchain innovators](https://medium.com/polkadot-network/how-polkadot-tackles-the-biggest-problems-facing-blockchain-innovators-1affc1309b0f)
+
 ### Substrate Resources
 
 #### Blog Posts
