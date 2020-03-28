@@ -38,7 +38,7 @@ Please let us know if if there are any resources you would like to see added her
 - **[Build Nodes](Build-Nodes)**
 
     - [Gossamer Framework](Gossamer-Framework)
-    - [Import Runtime](Import-Runtime)
+    - [Importing Runtimes](Importing-Runtimes)
 
 - **[Resources](Resources)**
 
