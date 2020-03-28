@@ -4,9 +4,9 @@ Gossamer can be divided into 5 types of packages:
 
 - [Command Package](#Command-Package) - the `cmd/gossamer` package used to run node implementations
 
-- [Config Packages](#Config-Packages) - packages containing the default configuration parameters for each node implementation (this may be removed or expanded upon in the future)
+- [Node Packages](#Node-Packages) - packages containing the default configuration parameters for each node implementation (this may be removed or expanded upon in the future)
 
-- [Node Package](#Node-Package) - the `dot` package that defines the shared node implementation logic for all official node implementations within the Gossamer repository
+- [Dot Package](#Dot-Package) - the `dot` package that defines the shared node implementation logic for all official node implementations within the Gossamer repository
 
 - [Service Packages](#Service-Packages) - the packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)
 
