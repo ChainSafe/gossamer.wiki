@@ -18,7 +18,7 @@
 
 - [Amer Ameen presents Gossamer at DOTCon](https://www.youtube.com/watch?v=nYkbYhM5Yfk)
 
-### Polkadot Resources
+### Polkadot/Substrate Resources
 
 #### Documentation
 
