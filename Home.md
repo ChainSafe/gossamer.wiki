@@ -45,7 +45,7 @@ Please let us know if if there are any resources you would like to see added her
 
 - **[Appendix](Appendix)**
 
-    - [Integration Testing](Integration-Testing)
+    - [Integration Tests](Integration-Tests)
     - [SCALE Examples](SCALE-Examples)
 
 <br/>
