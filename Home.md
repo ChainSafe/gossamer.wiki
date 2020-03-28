@@ -4,7 +4,11 @@
 </div>
 <br/>
 
-*Welcome to the **Gossamer Wiki**!*
+<br/>
+<div align="center">
+  <p><i>Welcome to the <b>Gossamer Wiki</b>!</i><p/>
+</div>
+<br/>
 
 ## What is Gossamer?
 
