@@ -14,9 +14,9 @@
 
 #### Polkadot Resources
 
-- [Polkadot Website](https://polkadot.network/)
-
 - [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
+
+- [Polkadot Website](https://polkadot.network/)
 
 - [Polkadot Wiki](https://wiki.polkadot.network/docs/en/)
 
