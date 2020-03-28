@@ -18,5 +18,5 @@
 
 - **[Appendix](Appendix)**
 
-    - [Scale Codec Examples](Scale-Codec-Examples)
     - [Integration Tests](Integration-Tests)
+    - [Scale Codec Examples](Scale-Codec-Examples)
