@@ -16,6 +16,7 @@
 
 - **[Resources](Resources)**
 
+    - [Gossamer Introduction](Gossamer-Introduction)
     - [General Resources](General-Resources)
     - [Developer Resources](Developer-Resources)
 
