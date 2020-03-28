@@ -18,6 +18,6 @@
 - **[Appendix](Appendix)**
 
     - [Integration Tests](Integration-Tests)
-    - [SCALE Examples](SCALE-Examples)
+    - [SCALE Codec](SCALE-Codec)
 
 <br/>
