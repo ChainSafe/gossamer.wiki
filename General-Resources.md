@@ -1,8 +1,8 @@
 #### Gossamer Blog Posts
 
-- [Gossamer Update #0: Introducing Gossamer](https://medium.com/chainsafe-systems/gossamer0-2ccf51ad0c91) - March 20th 2019
+- [Gossamer Update: Introducing Gossamer](https://medium.com/chainsafe-systems/gossamer0-2ccf51ad0c91) - March 20th 2019
 
-- [Gossamer Update #1: Merkle-Patricia Trie](https://medium.com/chainsafe-systems/gossamer-update-1-merkle-patricia-trie-6320588efedd) - June 5th 2019
+- [Gossamer Update: Merkle-Patricia Trie](https://medium.com/chainsafe-systems/gossamer-update-1-merkle-patricia-trie-6320588efedd) - June 5th 2019
 
 - [Towards a Better Internet: Web3, Polkadot, and Gossamer](https://medium.com/chainsafe-systems/towards-a-better-internet-web3-polkadot-and-gossamer-68eb559dd2c5) - September 25th, 2019
 
