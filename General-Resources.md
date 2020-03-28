@@ -20,9 +20,9 @@
 
 ### Polkadot and Substrate Resources
 
-- [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
+#### Documentation
 
-- [Polkadot Website](https://polkadot.network/)
+- [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
 
 - [Polkadot Wiki](https://wiki.polkadot.network/docs/en/)
 
