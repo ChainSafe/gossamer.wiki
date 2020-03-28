@@ -9,7 +9,7 @@
 - **[Build Nodes](Build-Nodes)**
 
     - [Gossamer Architecture](Gossamer-Architecture)
-    - [Import Runtime Blob](Import-Runtime-Blob)
+    - [Import Runtime](Import-Runtime)
 
 - **[Resources](Resources)**
 
