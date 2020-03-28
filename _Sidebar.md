@@ -16,12 +16,12 @@
 
 - **[Resources](Resources)**
 
-    - [Gossamer Introduction](Gossamer-Introduction)
     - [General Resources](General-Resources)
     - [Developer Resources](Developer-Resources)
 
 - **[Appendix](Appendix)**
 
+    - [Gossamer 101](Gossamer-101)
     - [Scale Codec](Scale-Codec)
     - [Integration Tests](Integration-Tests)
 
