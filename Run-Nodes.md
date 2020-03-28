@@ -2,10 +2,6 @@
 
 - [Get Started](Get-Started)
 
-#### Learn more about the configuration and command options:
-
-- [Commands](Commands)
-
 #### Learn about each node implementation and how to run it using Gossamer:
 
 - [Gossamer Node](Gossamer-Node)
