@@ -1,1 +1,3 @@
-- [Scale Codec Examples](Scale-Codec-Examples)
+- [Integration Testing](Integration-Testing)
+
+- [Scale Examples](Scale-Examples)
