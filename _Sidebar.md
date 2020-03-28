@@ -3,7 +3,7 @@
 - **[Run Nodes](Run-Nodes)**
 
     - [Get Started](Get-Started)
-    - [Commands](Commands)
+    - [Command-Line](Command-Line)
     - [Gssmr Node](Gssmr-Node)
     - [Ksmcc Node](Ksmcc-Node)
 
