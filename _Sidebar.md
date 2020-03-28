@@ -11,7 +11,7 @@
 - **[Build Nodes](Build-Nodes)**
 
     - [Gossamer Framework](Gossamer-Framework)
-    - [Importing a Runtime](Importing-a-Runtime)
+    - [Importing Runtime](Importing-Runtimes)
 
 - **[Resources](Resources)**
 
