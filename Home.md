@@ -36,6 +36,7 @@ Please let us know if if there are any resources you would like to see added her
 - **[Build Nodes](Build-Nodes)**
 
     - [Gossamer Framework](Gossamer-Framework)
+    - [Importing Runtimes](Importing-Runtimes)
 
 - **[Resources](Resources)**
 
@@ -44,4 +45,5 @@ Please let us know if if there are any resources you would like to see added her
 
 - **[Appendix](Appendix)**
 
+    - [Integration Tests](Integration-Tests)
     - [Scale Codec Examples](Scale-Codec-Examples)
