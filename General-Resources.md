@@ -20,9 +20,11 @@
 
 ### Polkadot Resources
 
-- [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
-
 - [Polkadot Website](https://polkadot.network/)
+
+***Documentation***:
+
+- [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
 
 - [Polkadot Wiki](https://wiki.polkadot.network/docs/en/)
 
