@@ -14,8 +14,7 @@
 
 #### Gossamer Videos
 
-- 
-
+- [Amer Ameen Presents Gossamer at DOTcon](https://www.youtube.com/watch?v=nYkbYhM5Yfk)
 
 #### Polkadot Resources
 
