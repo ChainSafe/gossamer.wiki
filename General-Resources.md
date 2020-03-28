@@ -18,13 +18,15 @@
 
 - [Amer Ameen presents Gossamer at DOTCon](https://www.youtube.com/watch?v=nYkbYhM5Yfk)
 
-### Polkadot/Substrate Resources
+### Polkadot Resources
 
 #### Documentation
 
 - [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
 
 - [Polkadot Wiki](https://wiki.polkadot.network/docs/en/)
+
+### Substrate Resources
 
 #### Blog Posts
 
