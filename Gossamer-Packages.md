@@ -10,11 +10,11 @@ Gossamer packages can be divided into 5 types:
 
 - [Node Packages](#Node-Packages) - packages containing the default configuration parameters for each node implementation (`node/gssmr`, `node/ksmcc`)
 
-### Command Package
+## Command Package
 
-| package           | description |
-|-                  |-            |
-| `cmd/gossamer`    | used to run node implementations |
+### `cmd`
+
+The `cmd/gossamer` is used to run node implementations.
 
 ### Dot Package
 
