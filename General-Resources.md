@@ -1,7 +1,5 @@
 ## Gossamer Resources
 
-If you are new to Gossamer, we recommend starting [here](https://www.youtube.com/watch?v=nYkbYhM5Yfk).
-
 #### Articles:
 
 - [Gossamer Update: Introducing Gossamer](https://medium.com/chainsafe-systems/gossamer0-2ccf51ad0c91) - March 20th 2019
