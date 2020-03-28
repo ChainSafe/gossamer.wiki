@@ -4,7 +4,7 @@
 
     - [Get Started](Get-Started)
     - [Gossamer Command](Gossamer-Command)
-    - [Dot Config](Dot-Config)
+    - [Node Config](Node-Config)
     - [Gssmr Node](Gssmr-Node)
     - [Ksmcc Node](Ksmcc-Node)
 
