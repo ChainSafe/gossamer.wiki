@@ -8,8 +8,8 @@
 
 - **[Build Nodes](Build-Nodes)**
 
-    - [Gossamer Framework](Gossamer-Framework)
-    - [Importing Runtimes](Importing-Runtimes)
+    - [Gossamer Architecture](Gossamer-Architecture)
+    - [Import Runtime Blob](Import-Runtime-Blob)
 
 - **[Resources](Resources)**
 
