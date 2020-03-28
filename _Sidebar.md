@@ -10,8 +10,8 @@
 
 - **[Build Nodes](Build-Nodes)**
 
-    - [Framework Overview](Framework-Overview)
-    - [Package Descriptions](Package-Descriptions)
+    - [Gossamer Framework](Gossamer-Framework)
+    - [Packages Overview](Packages-Overview)
     - [Importing Runtimes](Importing-Runtimes)
 
 - **[Resources](Resources)**
