@@ -27,11 +27,6 @@ Please let us know if if there are any resources you would like to see added her
 
 ## Table of Contents
 
-- **[Resources](Resources)**
-
-    - [General Resources](General-Resources)
-    - [Developer Resources](Developer-Resources)
-
 - **[Running Nodes](Running-Nodes)**
 
     - [Get Started](Get-Started)
@@ -41,6 +36,11 @@ Please let us know if if there are any resources you would like to see added her
 - **[Building Nodes](Building-Nodes)**
 
     - [Gossamer Framework](Gossamer-Framework)
+
+- **[Resources](Resources)**
+
+    - [General Resources](General-Resources)
+    - [Developer Resources](Developer-Resources)
 
 - **[Appendix](Appendix)**
 
