@@ -17,7 +17,6 @@
 
 - **[Appendix](Appendix)**
 
-    - [Wiki Guidelines](Wiki-Guidelines)
     - [Scale Examples](Scale-Examples)
     - [Integration Tests](Integration-Tests)
 
