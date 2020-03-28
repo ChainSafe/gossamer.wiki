@@ -8,7 +8,7 @@ Gossamer can be divided into 5 types of packages:
 
 - [Dot Package](#Dot-Package) - the `dot` package that defines the shared node implementation logic for all official node implementations within the Gossamer repository
 
-- [Service Packages](#Service-Packages) - the packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)
+- [Service Packages](#Service-Packages) - packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)
 
 - [Modular Packages](#Modular-Packages) - all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), runtime logic (`lib/runtime`), etc.
 
