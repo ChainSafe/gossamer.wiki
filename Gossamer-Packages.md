@@ -47,12 +47,7 @@ The `dot/state` package handles chain storage and node state.
 | `lib/babe`                | BABE implementation |
 | `lib/blocktree`           | blocktree implementation |
 | `lib/common`              | common types and functions |
-| `lib/common/optional`     | common types and functions |
-| `lib/common/variadic`     | common types and functions |
 | `lib/crypto`              | crypto keypair implementations |
-| `lib/crypto/ed25519`      | crypto keypair implementations |
-| `lib/crypto/secp256k1`    | crypto keypair implementations |
-| `lib/crypto/sr25519`      | crypto keypair implementations |
 | `lib/database`            | generic database using badgerDB |
 | `lib/grandpa`             | GRANDPA implementation |
 | `lib/keystore`            | library for managing keystore |
@@ -63,7 +58,7 @@ The `dot/state` package handles chain storage and node state.
 | `lib/trie`                | modified merkle-patricia trie implementation |
 | `lib/utils`               | utilities for managing directories |
 
-### Node Packages
+## Node Packages
 
 | package           | description |
 |-                  |-            |
