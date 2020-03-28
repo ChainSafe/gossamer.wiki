@@ -20,8 +20,6 @@
 
 ## Polkadot Resources
 
-- [Polkadot Website](https://polkadot.network/)
-
 #### Documentation:
 
 - [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
