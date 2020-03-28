@@ -10,26 +10,26 @@ Gossamer packages can be divided into 5 types:
 
 - [Modular Packages](#Modular-Packages) - all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), codec logic (`lib/scale`), etc.
 
-## Command Package
+### Command Package
 
 | package           | description |
 |-                  |-            |
 | `cmd/gossamer`    | used to run node implementations |
 
-## Node Packages
+### Node Packages
 
 | package           | description |
 |-                  |-            |
 | `node/gssmr`      | default configuration parameters for gssmr node |
 | `node/ksmcc`      | default configuration parameters for ksmcc node |
 
-## Dot Package
+### Dot Package
 
 | package           | description |
 |-                  |-            |
 | `dot`             | defines shared node logic for node implementations built with Gossamer |
 
-## Service Packages
+### Service Packages
 
 | package           | description |
 |-                  |-            |
@@ -38,7 +38,7 @@ Gossamer packages can be divided into 5 types:
 | `dot/rpc`         | optional RPC server for state interactions |
 | `dot/state`       | service for chain storage and node state |
 
-## Modular Packages
+### Modular Packages
 
 | package                   | description |
 |-                          |-            |
