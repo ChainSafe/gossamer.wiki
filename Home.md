@@ -30,8 +30,8 @@ Please let us know if if there are any resources you would like to see added her
 - **[Run Nodes](Run-Nodes)**
 
     - [Get Started](Get-Started)
-    - [Node Configuration](Node-Configuration)
-    - [Gossamer Commands](Gossamer-Commands)
+    - [Configuration](Configuration)
+    - [Commands](Commands)
     - [Gssmr Node](Gssmr-Node)
     - [Ksmcc Node](Ksmcc-Node)
 
