@@ -34,6 +34,10 @@
 
 ## Substrate Resources
 
+#### Documentation:
+
+- [Official Substrate Documentation](https://substrate.dev/en/)
+
 #### Articles:
 
 - [What is Substrate?](https://medium.com/paritytech/what-is-substrate-29af4231d7e0)
