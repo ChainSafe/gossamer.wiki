@@ -20,6 +20,10 @@
 
 - [Polkadot Wiki](https://wiki.polkadot.network/docs/en/)
 
+#### Substrate Blog Posts
+
+- [What is Substrate?](https://medium.com/paritytech/what-is-substrate-29af4231d7e0)
+
 #### More Resources
 
 - [Polkascan](https://polkascan.io/) - Polkadot block explorer
