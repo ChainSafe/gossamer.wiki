@@ -8,8 +8,8 @@
 
 - **[Build Nodes](Build-Nodes)**
 
-    - [Framework](Framework)
-    - [Packages](Packages)
+    - [Framework Introduction](Framework-Introduction)
+    - [List of Packages](List of Packages)
     - [Runtime Imports](Runtime-Imports)
     - [Configuration](Configuration)
 
