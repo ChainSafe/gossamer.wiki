@@ -65,7 +65,7 @@ Gossamer includes a collection of modular packages used to build and run node se
 | `lib/transaction` | library for transaction queue |
 | `lib/trie`        | modified merkle-patricia trie implementation |
 
-## Links to Packages
+## List of Packages
 
 - **1** package in **cmd** directory
 
