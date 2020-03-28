@@ -12,7 +12,7 @@ Gossamer packages can be divided into 5 types:
 
 ## Command Package
 
-The **`cmd`** (`cmd/gossamer/.`) is used to run node implementations...
+The `cmd/gossamer` package is used to run node implementations...
 
 ## Node Packages
 
