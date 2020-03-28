@@ -12,7 +12,7 @@ Gossamer packages can be divided into 5 types:
 
 ## Command Package
 
-### `cmd`
+### `cmd/gossamer`
 
 The `cmd/gossamer` is used to run node implementations.
 
@@ -26,19 +26,19 @@ The `dot` defines shared node logic for node implementations built with Gossamer
 
 Service packages define the node services being orchestrated by the `dot` package.
 
-### `core`
+### `dot/core`
 
 The `dot/core` package handles consensus and message processing.
 
-### `network`
+### `dot/network`
 
 The `dot/network` package handles peer-to-peer network interactions.
 
-### `rpc`
+### `dot/rpc`
 
 The `dot/rpc` package handles state interactions over an HTTP server.
 
-### `state`
+### `dot/state`
 
 The `dot/state` package handles chain storage and node state.
 
