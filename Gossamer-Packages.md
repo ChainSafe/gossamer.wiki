@@ -1,6 +1,20 @@
-Gossamer includes [node implementations](#node-implementations) for major networks within the Polkadot ecosystem, [node services](#node-services) that can be used to build and run node implementations, and a collection of [modular packages](#modular-packages) that can be used to build and run node services and other supporting tools.
+### Introduction
 
-### CLI Package
+Gossamer can be divided into 5 types of packages:
+
+- [Command Package](#Command-Package) - the `cmd/gossamer` package used to run node implementations
+
+- [Node Packages](#Node-Packages) - node configuration packages for each node implementation
+
+- [Dot Package](#Dot-Package) is a packages that provides the the node implementation shared among all nodes within this repository
+
+- [Service Packages](#Service-Packages) are packages that define the services of a dot node implementation
+
+- [Modular Packages](#Modular-Packages) 
+
+[node implementations](#node-implementations) for major networks within the Polkadot ecosystem, [node services](#node-services) that can be used to build and run node implementations, and a collection of [modular packages](#modular-packages) that can be used to build and run node services and other supporting tools.
+
+### CLI Packages
 
 ...
 
