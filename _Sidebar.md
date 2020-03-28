@@ -10,7 +10,7 @@
 
     - [Gossamer Framework](Gossamer-Framework)
     - [Gossamer Packages](Gossamer-Packages)
-    - [Importing Runtimes](Importing-Runtimes)
+    - [Runtime Configuration](Runtime-Configuration)
 
 - **[Resources](Resources)**
 
