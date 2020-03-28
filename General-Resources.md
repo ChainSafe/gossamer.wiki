@@ -1,6 +1,6 @@
 ### Gossamer Resources
 
-***blog posts***:
+***Blog Posts***:
 
 - [Gossamer Update: Introducing Gossamer](https://medium.com/chainsafe-systems/gossamer0-2ccf51ad0c91) - March 20th 2019
 
