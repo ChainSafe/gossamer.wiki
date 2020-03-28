@@ -8,9 +8,9 @@
 
 - **[Build Nodes](Build-Nodes)**
 
-    - [Framework](Framework)
-    - [Packages](Packages)
-    - [Runtimes](Runtimes)
+    - [Framework Architecture](Framework-Architecture)
+    - [Package-Library](Package-Library)
+    - [Importing-Runtimes](Importing-Runtimes)
 
 - **[Resources](Resources)**
 
