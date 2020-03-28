@@ -2,7 +2,7 @@
 
 ...
 
-## Gossamer Packages
+## Package Overview
 
 Gossamer packages can be divided into 5 types:
 
@@ -26,6 +26,8 @@ Gossamer packages can be divided into 5 types:
 
 ### Service Packages
 
+The `dot` directory includes implementation specific service modules. Each node implementation built with Gossamer is built using "services" (ie, `node/core`, `node/network`, `node/state`, and `node/rpc`). Each of these node "services" are built using a common interface defined by the `lib/services` module.
+
 - The **core** package (`dot/core`) handles consensus and message processing.
 
 - The **network** package (`dot/network`) handles peer-to-peer network interactions.
@@ -36,14 +38,7 @@ Gossamer packages can be divided into 5 types:
 
 ### Modular Packages
 
-The modules within the `lib` directory can be used to build services that define each node implementation.
-
-Each node implementation built with Gossamer is built using "services" (ie, `node/core`, `node/network`, `node/state`, and `node/rpc`). Each of these node "services" are built using a common interface defined by the `lib/services` module.
-
-The `lib` directory includes modular packages used to build services and other supporting tools
-
-The `dot` directory includes implementation specific service modules
-
+The `lib` directory includes modular packages used to build services and other supporting tools. The modules within the `lib` directory can be used to build services that define each node implementation.
 
 | package                   | description |
 |-                          |-            |
@@ -69,28 +64,6 @@ The `node` directory includes configuration files for each node implementation.
 |-                  |-            |
 | `node/gssmr`      | default configuration parameters for gssmr node |
 | `node/ksmcc`      | default configuration parameters for ksmcc node |
-
-
-
-
-Each service its own package within the `dot` directory:
-
-- `dot/core`
-- `dot/network`
-- `dot/state`
-- `dot/rpc`
-
-Each service uses packages within the `lib` directory. For example, the `dot/core` service uses the following `lib` packages:
-
-- `lib/babe`
-- `lib/common`
-- `lib/crypto`
-- `lib/keystore`
-- `lib/runtime`
-- `lib/scale`
-- `lib/services`
-- `lib/transaction`
-- `lib/trie`
 
 ## Node Services
 
