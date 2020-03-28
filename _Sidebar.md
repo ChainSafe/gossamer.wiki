@@ -3,8 +3,8 @@
 - **[Run Nodes](Run-Nodes)**
 
     - [Get Started](Get-Started)
-    - [Gossamer Node](Gossamer-Node)
-    - [Kusama Node](Kusama-Node)
+    - [Gssmr Node](Gssmr-Node)
+    - [Ksmcc Node](Ksmcc-Node)
 
 - **[Build Nodes](Build-Nodes)**
 
