@@ -1,6 +1,6 @@
 ## Overview
 
-Gossamer can be divided into 5 types of packages:
+Gossamer packages can be divided into 5 types of packages:
 
 - [Command Package](#Command-Package) - the `cmd/gossamer` package used to run node implementations
 
