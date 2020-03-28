@@ -18,25 +18,25 @@ The `cmd/gossamer` package is used to run node implementations.
 
 ## Dot Package
 
-### `dot`
+### dot
 
 The `dot` package defines the shared node logic for all node implementations built with Gossamer.
 
 ## Service Packages
 
-### `dot/core`
+### core
 
 The `dot/core` package handles consensus and message processing.
 
-### `dot/network`
+### network
 
 The `dot/network` package handles peer-to-peer network interactions.
 
-### `dot/rpc`
+### rpc
 
 The `dot/rpc` package handles state interactions over an HTTP server.
 
-### `dot/state`
+### state
 
 The `dot/state` package handles chain storage and node state.
 
