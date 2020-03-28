@@ -22,7 +22,7 @@
 
 - [Polkadot Website](https://polkadot.network/)
 
-#### Documentation
+#### Documentation:
 
 - [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
 
