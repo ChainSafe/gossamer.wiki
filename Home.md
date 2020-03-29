@@ -36,8 +36,8 @@ Let us know if if there are any resources you would like to see added or if you 
 - **[Build Nodes](Build-Nodes)**
 
     - [Gossamer Framework](Gossamer-Framework)
-    - [Gossamer Packages](Gossamer-Packages)
     - [Importing a Runtime](Importing-a-Runtime)
+    - [Gossamer Packages](Gossamer-Packages)
 
 - **[Resources](Resources)**
 
