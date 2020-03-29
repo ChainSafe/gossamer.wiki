@@ -50,21 +50,21 @@ The **core service** is responsible for block production and finalization (conse
 
 The **network service** is responsible for coordinating network host and peer interactions. It manages peer connections, receives and parses messages from connected peers and handles each message based on its type. If the message is a non-status message and we have confirmed the status of the connected peer, the message is sent to the **core service** to be processed.
 
-#### Host Submodule
+#### Host
 
-The **host submodule** is a wrapper for the libp2p host. This is used to abstract away the details of libp2p and to provide a simple reusable interface for other **network service** submodules.
+The **host** submodule is a wrapper for the libp2p host. This is used to abstract away the details of libp2p and to provide a simple reusable interface for other **network service** submodules.
 
-#### Status Submodule
+#### Status
 
-The **status submodule** implements the protocol for the status message exchange.
+The **status** submodule implements the protocol for the status message exchange.
 
-#### Gossip Submodule
+#### Gossip
 
-The **gossip submodule** stores information about past messages to effectively determine which messages to propagate and which to ignore.
+The **gossip** submodule stores information about past messages to effectively determine which messages to propagate and which to ignore.
 
-#### Syncer Submodule
+#### Syncer
 
-The **syncer submodule** tracks requested blocks and coordinates syncing with the **core service**.
+The **syncer** submodule tracks requested blocks and coordinates syncing with the **core service**.
 
 ### RPC Service
 
