@@ -1,4 +1,4 @@
-Gossamer is an implementation of the Polkadot Host, which describes itself as "a modular blockchain framework". The package architecture makes it possible for developers to reuse Gossamer packages to build custom node services and node implementations for blockchain protocols both within and outside the Polkadot ecosystem.
+Gossamer is an implementation of the Polkadot Host, which describes itself as "a modular blockchain framework". Gossamer implements a package architecture that makes it possible for developers to reuse Gossamer packages to build custom node services and node implementations.
 
 ## Package Types
 
