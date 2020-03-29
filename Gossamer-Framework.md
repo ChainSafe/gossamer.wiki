@@ -12,6 +12,9 @@ Gossamer is a blockchain framework used to build and run node implementations fo
 
 ![](https://i.imgur.com/HtTRN7k.png)
 
+## Node Services
+
+
 The main architecture of Gossamer is implemented inside of services. The main services are Core, Network, and State. Services adhere to an interface and we make several assumptions about their implementation.
 
 ```go=
@@ -22,37 +25,6 @@ type Service interface {
 ```
 
 Services may provide a constructor function. A service whose `Start` method has not be called, can be discarded without consequence. Any goroutines should be initiated inside of `Start` and not before. All services must be terminated by calling `Stop`. 
-
-Errors are usually propagated from the components of the service up to the service itself which may choose to log them, but should not return them.
-
-## Node Channels
-
-### Block Channels
-
-...
-
-### Message Channels
-
-Messages from the network service are sent to the core service using a message send channel (`msgSend`) and messages sent from the core service to the network service are received using a message receive channel (`msgRec`).
-
-- `coreMsgs` - messages from the core service
-- `networkMsgs` - messages from the network service
-
-within the core service:
-
-- `msgSend` - send messages to the network service
-- `msgRec` - receive messages from the network service
-
-within the network service:
-
-- `msgSend` - send messages to the core service
-- `msgRec` - receive messages from the core service
-
-### Syncer Channels
-
-...
-
-## Node Services
 
 ### Core Service
 
@@ -140,5 +112,58 @@ type NetworkApi interface {
     Status() string
 }
 ```
+## Node Channels
+
+### Block Channels
+
+...
+
+### Message Channels
+
+Messages from the network service are sent to the core service using a message send channel (`msgSend`) and messages sent from the core service to the network service are received using a message receive channel (`msgRec`).
+
+- `coreMsgs` - messages from the core service
+- `networkMsgs` - messages from the network service
+
+within the core service:
+
+- `msgSend` - send messages to the network service
+- `msgRec` - receive messages from the network service
+
+within the network service:
+
+- `msgSend` - send messages to the core service
+- `msgRec` - receive messages from the core service
+
+### Syncer Channels
+
+...
 
 This breakdown could be refined further to explicitly allow only read only methods for specific components (eg. Network only reads block state).
+
+## Node Channels
+
+### Block Channels
+
+...
+
+### Message Channels
+
+Messages from the network service are sent to the core service using a message send channel (`msgSend`) and messages sent from the core service to the network service are received using a message receive channel (`msgRec`).
+
+- `coreMsgs` - messages from the core service
+- `networkMsgs` - messages from the network service
+
+within the core service:
+
+- `msgSend` - send messages to the network service
+- `msgRec` - receive messages from the network service
+
+within the network service:
+
+- `msgSend` - send messages to the core service
+- `msgRec` - receive messages from the core service
+
+### Syncer Channels
+
+...
