@@ -2,17 +2,23 @@ Gossamer is an implementation of the Polkadot Host, which is described as "a mod
 
 ## Overview
 
-Gossamer packages can be divided into 5 types:
+Gossamer specific packages:
 
-- [Command Package](#Command-Package) - the `cmd/gossamer` package is used to run node implementations
+- **cmd** - the `cmd/gossamer` package is used to run node implementations
 
-- [Dot Package](#Dot-Package) - the `dot` package defines shared node logic for node implementations built with Gossamer (ie, `node/gssmr`, `node/ksmcc`, *your custom node*)
+Node implementation specific packages:
 
-- [Service Packages](#Service-PAckages) - packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)
+- **gssmr** - packages containing the default configuration parameters for each node implementation (`node/gssmr`, `node/ksmcc`)
 
-- [Modular Packages](#Modular-Packages) - all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), codec logic (`lib/scale`), etc.
+- **ksmcc** - packages containing the default configuration parameters for each node implementation (`node/gssmr`, `node/ksmcc`)
 
-- [Node Packages](#Node-Packages) - packages containing the default configuration parameters for each node implementation (`node/gssmr`, `node/ksmcc`)
+The remaining Gossamer packages can be divided into three types:
+
+- [Nodes](Nodes) - the `dot` package defines shared node logic for node implementations built with Gossamer (ie, `node/gssmr`, `node/ksmcc`, *your custom node*)
+
+- [Node Services](#Node-Services) - packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)
+
+- [Modules](#Modules) - all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), codec logic (`lib/scale`), etc.
 
 ### Command Package
 
