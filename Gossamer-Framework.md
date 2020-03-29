@@ -27,15 +27,19 @@ A service whose `Start` method has not been called, can be discarded without con
 
 ### Core Service
 
-The ***core service*** is responsible for coordinating the consensus and networking layers. The core service initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
+The ***core service*** is responsible for coordinating the consensus and networking layers.
+
+The core service initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
 
 ### Network Service
 
-The ***network service*** is responsible for orchestrating network host and peer interactions. The network service receives a message from a connected peer, parses the message, and then handles the message based on its type. If the message is a non-status message and we have confirmed the status of the peer, the message will be pushed to the core service to be processed.
+The ***network service*** is responsible for orchestrating network host and peer interactions.
 
-- `host` submodule
+The network service receives a message from a connected peer, parses the message, and then handles the message based on its type. If the message is a non-status message and we have confirmed the status of the peer, the message will be pushed to the core service to be processed.
 
-    - The wrapper for the libp2p host. This component is used to abstract away the details of libp2p and to provide a simple reusable interface for network submodules.
+#### `host` submodule
+
+The wrapper for the libp2p host. This component is used to abstract away the details of libp2p and to provide a simple reusable interface for network submodules.
 
 #### `status` submodule
 
@@ -51,13 +55,13 @@ In order to efficiently gossip messages a node must store information about past
 
 ### RPC Service
 
-The ***RPC Service*** is responsible for the RPC Server. The API provided over JSON-RPC relies mostly on the system state, however it also needs to interact with the keystore and be able to submit extrinsics. RPC must be made available over WS as well as HTTP to implement all required endpoints. 
+The ***RPC Service*** is responsible for the RPC Server.
+
+The API provided over JSON-RPC relies mostly on the system state, however it also needs to interact with the keystore and be able to submit extrinsics. RPC must be made available over WS as well as HTTP to implement all required endpoints. 
 
 ### State Service
 
-The ***State Service*** is the single source of truth. This tracks state that is required by multiple components of the system -- blocks, trie state, network state.
-
-To make this service usable it defines a state API. The API recognizes that some endpoints should only be available to specific services, and thus they are separated into specific interfaces.
+The ***State Service*** is the single source of truth. To make this service usable it defines a state API. The API recognizes that some endpoints should only be available to specific services, and thus they are separated into specific interfaces.
 
 Example Interface:
 
@@ -113,7 +117,6 @@ type NetworkApi interface {
 ```
 
 This breakdown could be refined further to explicitly allow only read only methods for specific components (eg. Network only reads block state).
-
 
 ## Node Channels
 
