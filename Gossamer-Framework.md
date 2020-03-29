@@ -8,13 +8,13 @@ Gossamer is a blockchain framework used to build and run node implementations fo
 
 - The ***most advanced*** use of the framework is building custom services for the base node implementation or a custom node implementation (see [Gossamer Packages](Gossamer-Packages)).
 
-## Node
+## Dot Node
 
-The **dot** node implements the protocol defined by the Polkadot Host.
+The dot node implements the protocol defined by the Polkadot Host.
 
 ## Node Services
 
-The main services that make up the **dot** node are **core**, **network**, **rpc**, and **state**. These services adhere to a common interface defined in by a **service** module.
+The main services that make up the dot node are core, network, rpc, and state. These services adhere to a common interface defined in by a service module.
 
 ```go=
 type Service interface {
