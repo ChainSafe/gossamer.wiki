@@ -52,7 +52,7 @@ The **network service** is responsible for coordinating network host and peer in
 
 #### host submodule
 
-The `host` submodule is a wrapper for the libp2p host. This is used to abstract away the details of libp2p and to provide a simple reusable interface for other network submodules.
+The `host` submodule is a wrapper for the libp2p host. This is used to abstract away the details of libp2p and to provide a simple reusable interface for other **network service** submodules.
 
 #### status submodule
 
