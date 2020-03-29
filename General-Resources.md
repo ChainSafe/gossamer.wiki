@@ -20,7 +20,7 @@
 
 ## Polkadot Resources
 
-#### documentation
+#### docs
 
 - [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
 
@@ -32,7 +32,7 @@
 
 ## Substrate Resources
 
-#### documentation
+#### docs
 
 - [Official Substrate Documentation](https://substrate.dev/en/)
 
