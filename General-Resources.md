@@ -1,5 +1,9 @@
 ## Gossamer Resources
 
+#### repo
+
+- [ChainSafe/gossamer](https://github.com/ChainSafe/gossamer)
+
 #### articles
 
 - [Gossamer Update: Introducing Gossamer](https://medium.com/chainsafe-systems/gossamer0-2ccf51ad0c91) - March 20th 2019
