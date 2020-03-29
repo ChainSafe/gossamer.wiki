@@ -3,7 +3,7 @@
 Gossamer is a blockchain framework used to build and run node implementations for different blockchain protocols within the Polkadot ecosystem.
 
 - The ***simplest*** use of the framework is using the base node implementation with a custom configuration file (see [Get Started](Get-Started) and [Configuration](Configuration)).
- It includes a
+
 - The ***more advanced*** use of the framework is using the base node implementation with a compiled runtime and custom runtime imports (see [Importing a Runtime](Importing-a-Runtime)). 
 
 - The ***most advanced*** use of the framework is building custom services for the base node implementation or building a custom node implementation (see [Gossamer Packages](Gossamer-Packages)).
@@ -12,15 +12,15 @@ Gossamer is a blockchain framework used to build and run node implementations fo
 
 ### dot
 
-The **dot** node is the base node implementation; it implements a shared blockchain protocol for all blockchain protocols within the Polkadot ecosystem. The **the **ksmcc** nodedot** node is incomplete on its own and requires a configuration file, genesis file, compiled runtime, and runtime imports.
+The **dot** node is the base node implementation; it implements a shared blockchain protocol for all blockchain protocols within the Polkadot ecosystem. The **dot** node is incomplete on its own and requires a configuration file, genesis file, compiled runtime, and runtime imports.
 
 ### gssmr
 
-The **gssmr** node is an official node implementation for the **Gossamer Testnet**; it includes the required configuration file, genesis file, compiled runtime, and runtime imports for the **dot** node.
+The **gssmr** node is an official node implementation for the **Gossamer Testnet**; it includes the required **dot** node configuration file, genesis file, compiled runtime, and runtime imports.
 
 ### ksmcc
 
-The **ksmcc** node is an official node implementation for the **Kusama Network**;  it includes the required  configuration file, genesis file, compiled runtime, and runtime imports for the **dot** node.
+The **ksmcc** node is an official node implementation for the **Kusama Network**;  it includes the required **dot** node configuration file, genesis file, compiled runtime, and runtime imports.
 
 ## Node Services
 
