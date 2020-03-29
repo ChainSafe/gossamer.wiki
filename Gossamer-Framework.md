@@ -8,7 +8,9 @@ Gossamer is a blockchain framework used to build and run node implementations fo
 
 - The ***most advanced*** use of the framework is building custom node services for the default node implementation (`dot`) or a custom node implementation (see [Gossamer Packages](Gossamer-Packages)).
 
-## Node Services
+## Architecture
+
+### Node Services
 
 The main architecture of Gossamer is implemented inside of services. The main services are Core, Network, and State. Services adhere to an interface and we make several assumptions about their implementation.
 
@@ -21,27 +23,27 @@ type Service interface {
 
 Services may provide a constructor function. A service whose `Start` method has not be called, can be discarded without consequence. Any goroutines should be initiated inside of `Start` and not before. All services must be terminated by calling `Stop`. 
 
-### Core Service
+#### Core Service
 
 The ***Core Service*** is responsible for orchestrating consensus and processing messages from peers. It exists primarily to coordinate the network and consensus layers. The core service initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
 
-### Network Service
+#### Network Service
 
 The ***Network Service*** is responsible for orchestrating network host and peer interactions. The network service receives a message from a connected peer, parses the message, and then handles the message based on its type. If the message is a non-status message and we have confirmed the status of the peer, the message will be pushed to the core service to be processed.
 
-### Host
+***`host` submodule***
 
 The wrapper for the libp2p host. This component is used to abstract away the details of libp2p and to provide a simple reusable interface for network submodules.
 
-### Status
+***`status` submodule***
 
 ...
 
-### Gossip
+***`gossip` submodule***
 
 In order to efficiently gossip messages a node must store information about past messages to effectively determine which messages to propagate and which to ignore.
 
-### Syncer
+***`syncer` submodule***
 
 ...
 
