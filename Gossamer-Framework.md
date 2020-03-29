@@ -46,75 +46,13 @@ A node service whose `Start` method has not been called, can be discarded withou
 
 The **core service** is responsible for block production and finalization (consensus) and processing messages received from the **network service**; it initializes BABE sessions and GRANDPA rounds and validates blocks and transactions before committing them to the **state service**. 
 
-```go
-type Service struct {
-	// State interfaces
-	blockState       BlockState
-	storageState     StorageState
-	transactionQueue TransactionQueue
-
-	// Current runtime and hash of the current runtime code
-	rt       *runtime.Runtime
-	codeHash common.Hash
-
-	// Current BABE session
-	bs          *babe.Session
-	isAuthority bool
-	epochNumber uint64   // epoch number of current epoch
-	firstBlock  *big.Int // block number of first block in current epoch
-
-	// Keystore
-	keys *keystore.Keystore
-
-	// Channels for inter-process communication
-	msgRec    <-chan network.Message // receive messages from network service
-	msgSend   chan<- network.Message // send messages to network service
-	blkRec    <-chan types.Block     // receive blocks from BABE session
-	epochDone <-chan struct{}        // receive from this channel when BABE epoch changes
-	babeKill  chan<- struct{}        // close this channel to kill current BABE session
-	lock      *sync.Mutex
-	closed    bool
-
-	// Block synchronization
-	blockNumOut chan<- *big.Int                      // send block numbers from peers to Syncer
-	respOut     chan<- *network.BlockResponseMessage // send incoming BlockResponseMessags to Syncer
-	syncLock    *sync.Mutex
-	syncer      *Syncer
-}
-```
+[_link to godocs_]
 
 ### Network Service
 
 The **network service** is responsible for coordinating network host and peer interactions. It manages peer connections, receives and parses messages from connected peers and handles each message based on its type. If the message is a non-status message and we have confirmed the status of the connected peer, the message is sent to the **core service** to be processed.
 
-```go
-type Service struct {
-	ctx    context.Context
-	cfg    *Config
-	host   *host
-	mdns   *mdns
-	status *status
-	gossip *gossip
-	syncer *syncer
-
-	// State interfaces
-	blockState   BlockState
-	networkState NetworkState
-
-	// Channels for inter-process communication
-	// as well as a lock for safe channel closures
-	msgRec  <-chan Message
-	msgSend chan<- Message
-	lock    sync.Mutex
-	closed  bool
-
-	// Configuration options
-	noBootstrap bool
-	noMDNS      bool
-	noStatus    bool // internal option
-	noGossip    bool // internal option
-}
-```
+[_link to godocs_]
 
 #### Host Submodule
 
@@ -171,62 +109,13 @@ type syncer struct {
 
 The **RPC service** is responsible for the RPC server. The API provided over JSON-RPC relies mostly on the system state, however it also needs to interact with the keystore and be able to submit extrinsics. RPC must be made available over WS as well as HTTP to implement all required endpoints. 
 
+[_link to godocs_]
+
 ### State Service
 
 The ***State Service*** is the single source of truth. To make this service usable it defines an API. The API recognizes that some endpoints should only be available to specific node services, and thus they are separated into specific interfaces.
 
-Example Interface:
-
-```go
-// read only
-type ROStorageApi interface {
-    ExistsStorage(key []byte) bool
-    GetStorage(key []byte) []byte
-    StorageRoot() common.Hash
-    EnumeratedTrieRoot(values [][]byte)
-    ... //child storage funcs
-}
-
-type StorageApi interface {
-    ROStorageApi
-    SetStorage(key []byte, value []byte)
-    ClearPrefix(prefix []byte)
-    ClearStorage(key []byte)
-    ... //child storage funcs
-}
-
-// read only
-type ROBlockApi interface {
-    GetHeader(hash common.Hash)
-    GetBlockData(hash common.Hash)
-    GetLatestBlock() types.BlockHeader
-    GetBlockByHash(hash common.Hash)
-    GetBlockByNumber(n *big.Int)
-}
-
-type BlockApi interface {
-    ROBlockApi
-    SetHeader(header type.BlockHeader)
-    SetBlockData(hash common.Hash, header type.BlockHeader)
-}
-
-type MessageApi interface {
-    PushMessage(msg Message)
-}
-
-type PeerApi interface {
-    GetEventStream() chan<- p2p.Event
-    Peers() []PeerInfo
-    State() NetworkState
-}
-
-type NetworkApi interface {
-    // Network
-    PeerCount() int
-    Peers() []Peer
-    Status() string
-}
-```
+[_link to godocs_]
 
 ## Node Channels
 
