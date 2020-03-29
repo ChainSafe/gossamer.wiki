@@ -25,26 +25,6 @@ Services may provide a constructor function. A service whose `Start` method has 
 
 Errors are usually propagated from the components of the service up to the service itself which may choose to log them, but should not return them.
 
-## Network Service
-
-The Network service is responsible for orchestrating the libp2p host and peer interactions. When messages are received from peers they are pushed to the message pool, conversely messages created for consensus and block production are pushed from the core service into the message pool.
-
-### Host
-
-The libp2p host. This component is used to abstract away the details of libp2p and to provide a `Send`/`OnReceive` interface.
-
-### Gossiping
-
-In order to efficiently gossip messages a node must store information about past messages to effectively determine which messages to propagate and which to ignore.
-
-### Connection Manager
-
-To facilitate the lifecycle of peers, this component is triggered by connection events from establishing new peers or dropping them.
-
-## Core Service
-
-The core service exists primarily to coordinate the network and consensus layers. The core service initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
-
 ## Node Channels
 
 ### Block Channels
@@ -76,11 +56,27 @@ within the network service:
 
 ### Core Service
 
-The ***Core Service*** is responsible for orchestrating consensus and processing messages from peers.
+The ***Core Service*** is responsible for orchestrating consensus and processing messages from peers. It exists primarily to coordinate the network and consensus layers. The core service initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
 
 ### Network Service
 
 The ***Network Service*** is responsible for orchestrating network host and peer interactions. The network service receives a message from a connected peer, parses the message, and then handles the message based on its type. If the message is a non-status message and we have confirmed the status of the peer, the message will be pushed to the core service to be processed.
+
+### Host
+
+The wrapper for the libp2p host. This component is used to abstract away the details of libp2p and to provide a simple reusable interface for network submodules.
+
+### Status
+
+...
+
+### Gossip
+
+In order to efficiently gossip messages a node must store information about past messages to effectively determine which messages to propagate and which to ignore.
+
+### Syncer
+
+...
 
 ### RPC Service
 
