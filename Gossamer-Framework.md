@@ -46,27 +46,29 @@ A node service whose `Start` method has not been called, can be discarded withou
 
 ### Core Service
 
-The ***core service*** is responsible for coordinating the consensus and networking layers. The core service initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
+The ***Core Service*** is responsible for coordinating the consensus and networking layers.
+
+The core service initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
 
 ### Network Service
 
-The ***network service*** is responsible for orchestrating network host and peer interactions.
+The ***Network Service*** is responsible for orchestrating network host and peer interactions.
 
 The network service receives a message from a connected peer, parses the message, and then handles the message based on its type. If the message is a non-status message and we have confirmed the status of the peer, the message will be pushed to the core service to be processed.
 
-#### `host` submodule
+#### host submodule
 
 The wrapper for the libp2p host. This component is used to abstract away the details of libp2p and to provide a simple reusable interface for network submodules.
 
-#### `status` submodule
+#### status submodule
 
 ...
 
-#### `gossip` submodule
+#### gossip submodule
 
 In order to efficiently gossip messages a node must store information about past messages to effectively determine which messages to propagate and which to ignore.
 
-#### `syncer` submodule
+#### syncer submodule
 
 ...
 
