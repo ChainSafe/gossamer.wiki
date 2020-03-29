@@ -18,15 +18,15 @@ The **dot** node is the base node implementation; the **dot** node implements a 
 
 ### gssmr
 
-The **gssmr** node is a node implementation for the **Gossamer Testnet** - a custom configuration file, genesis file, compiled runtime, and runtime imports used with the base node implementation.
+The **gssmr** node is a node implementation for the Gossamer Testnet - a custom configuration file, genesis file, compiled runtime, and runtime imports used with the base node implementation.
 
 ### ksmcc
 
-The **ksmcc** node is a node implementation for the **Kusama Network** - a custom configuration file, genesis file, compiled runtime, and runtime imports used with the base node implementation.
+The **ksmcc** node is a node implementation for the Kusama Network - a custom configuration file, genesis file, compiled runtime, and runtime imports used with the base node implementation.
 
 ## Node Services
 
-The node services that make up the base node implementation include the following:
+The **node services** that make up the base node implementation include the following:
 
 - [Core Service](#Core-Service)
 - [Network Service](#Network-Service)
@@ -42,7 +42,7 @@ type Service interface {
 }
 ```
 
-A node service whose `Start` method has not been called, can be discarded without consequence. Goroutines should be started inside of `Start`. All node services can be terminated by calling `Stop`. 
+A node service whose `Start` method has not been called, can be discarded without consequence. All goroutines should be started inside of `Start`. All node services can be terminated by calling `Stop`. 
 
 ### Core Service
 
@@ -56,7 +56,7 @@ The **Network Service** is responsible for coordinating network host and peer in
 
 The **Network Service** receives a message from a connected peer, parses the message, and then handles the message based on its type. If the message is a non-status message and we have confirmed the status of the peer, the message will be pushed to the **Core Service** to be processed.
 
-#### `host` submodule
+#### host submodule
 
 The `host` submodule is a wrapper for the libp2p host. This is used to abstract away the details of libp2p and to provide a simple reusable interface for other network submodules.
 
@@ -70,11 +70,11 @@ The `gossip` submodule stores information about past messages to effectively det
 
 #### syncer submodule
 
-The `syncer` tracks requested blocks using the `syncer` submodule from the **Core Service**.
+The `syncer` submodule tracks requested blocks using the `syncer` submodule from the **Core Service**.
 
 ### RPC Service
 
-The ***RPC Service*** is responsible for the RPC Server.
+The **RPC Service** is responsible for the RPC Server.
 
 The API provided over JSON-RPC relies mostly on the system state, however it also needs to interact with the keystore and be able to submit extrinsics. RPC must be made available over WS as well as HTTP to implement all required endpoints. 
 
