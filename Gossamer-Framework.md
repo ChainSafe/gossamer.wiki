@@ -33,7 +33,7 @@ The **node services** that make up the base node implementation include the foll
 
 Each node service adheres to a common interface:
 
-```go
+```go=
 type Service interface {
 	Start() error
 	Stop() error
