@@ -64,19 +64,15 @@ The `gossip` submodule stores information about past messages to effectively det
 
 #### syncer submodule
 
-The `syncer` submodule tracks requested blocks and coordinates syncing with the **Core Service**.
+The `syncer` submodule tracks requested blocks and coordinates syncing with the **core service**.
 
 ### RPC Service
 
-The **RPC Service** is responsible for the RPC Server.
-
-The API provided over JSON-RPC relies mostly on the system state, however it also needs to interact with the keystore and be able to submit extrinsics. RPC must be made available over WS as well as HTTP to implement all required endpoints. 
+The **RPC service** is responsible for the RPC server. The API provided over JSON-RPC relies mostly on the system state, however it also needs to interact with the keystore and be able to submit extrinsics. RPC must be made available over WS as well as HTTP to implement all required endpoints. 
 
 ### State Service
 
-The ***State Service*** is the single source of truth.
-
-To make this service usable it defines an API. The API recognizes that some endpoints should only be available to specific node services, and thus they are separated into specific interfaces.
+The ***State Service*** is the single source of truth. To make this service usable it defines an API. The API recognizes that some endpoints should only be available to specific node services, and thus they are separated into specific interfaces.
 
 Example Interface:
 
