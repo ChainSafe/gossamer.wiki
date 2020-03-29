@@ -16,9 +16,9 @@ The **dot** node is the base node implementation.
 
 ### node implementations
 
-The **gssmr** node is the node configuration for the Gossamer Testnet.
+The **gssmr** node uses the base node implementation with a configuration for the Gossamer Testnet.
 
-The **ksmcc** node is the node configuration for the Kusama Network.
+The **ksmcc** node uses the base node implementation with a configuration for the Kusama Network.
 
 ## Node Services
 
