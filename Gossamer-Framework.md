@@ -4,7 +4,7 @@ _Gossamer is a blockchain framework used to build and run node implementations f
 
 1. The simplest use of the framework is using the default node implementation (`dot`) and making adjustments to the configuration file (see [Get Started](Get-Started) and [Configuration](Configuration)).
 
-2. The more advanced use of the framework is using the default node implementation (`dot`) with a custom runtime and a runtime imports file (see [Importing a Runtime](Importing-a-Runtime). 
+2. The more advanced use of the framework is using the default node implementation (`dot`) with a custom runtime and a runtime configuration file (see [Importing a Runtime](Importing-a-Runtime). 
 
 3. The most advanced use of the framework is building your own node implementation or customizing the default node implementation (`dot`) using custom modules.
 
