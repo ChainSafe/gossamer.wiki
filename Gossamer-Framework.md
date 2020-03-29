@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 Gossamer is a blockchain framework used to build and run node implementations for different blockchain protocols within the Polkadot ecosystem.
 
@@ -7,8 +7,6 @@ Gossamer is a blockchain framework used to build and run node implementations fo
 - The ***more advanced*** use of the framework is using the default node implementation (`dot`) with a custom runtime and a list of runtime imports (see [Importing a Runtime](Importing-a-Runtime)). 
 
 - The ***most advanced*** use of the framework is building custom node services for the default node implementation (`dot`) or a custom node implementation (see [Gossamer Packages](Gossamer-Packages)).
-
-# Architecture
 
 ## Node Services
 
@@ -31,9 +29,9 @@ The ***Core Service*** is responsible for orchestrating consensus and processing
 
 The ***Network Service*** is responsible for orchestrating network host and peer interactions. The network service receives a message from a connected peer, parses the message, and then handles the message based on its type. If the message is a non-status message and we have confirmed the status of the peer, the message will be pushed to the core service to be processed.
 
-#### `host` submodule
+- `host` submodule
 
-The wrapper for the libp2p host. This component is used to abstract away the details of libp2p and to provide a simple reusable interface for network submodules.
+    - The wrapper for the libp2p host. This component is used to abstract away the details of libp2p and to provide a simple reusable interface for network submodules.
 
 #### `status` submodule
 
@@ -111,6 +109,7 @@ type NetworkApi interface {
 ```
 
 This breakdown could be refined further to explicitly allow only read only methods for specific components (eg. Network only reads block state).
+
 
 ## Node Channels
 
