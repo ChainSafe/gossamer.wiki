@@ -54,8 +54,7 @@ The **network service** is responsible for coordinating network host and peer in
 
 The **host** submodule is a wrapper for the libp2p host. This is used to abstract away the details of libp2p and to provide a simple reusable interface for other **network service** submodules.
 
-```
-// host wraps libp2p host with network host configuration and services
+```go
 type host struct {
 	ctx        context.Context
 	h          libp2phost.Host
@@ -69,8 +68,7 @@ type host struct {
 
 The **status** submodule implements the protocol for the status message exchange.
 
-```go=
-// status submodule
+```go
 type status struct {
 	host          *host
 	hostMessage   *StatusMessage
@@ -83,8 +81,7 @@ type status struct {
 
 The **gossip** submodule stores information about past messages to effectively determine which messages to propagate and which to ignore.
 
-```go=
-// gossip submodule
+```go
 type gossip struct {
 	host    *host
 	hasSeen *sync.Map
@@ -95,18 +92,15 @@ type gossip struct {
 
 The **syncer** submodule tracks requested blocks and coordinates syncing with the **core service**.
 
-```go=
-// syncer submodule
+```go
 type syncer struct {
 	host              *host
 	blockState        BlockState
-	requestedBlockIDs *sync.Map // track requested block id messages
-
-	// Chain synchronization channel; send block numbers into this channel when a status message is received with
-	// a higher block number than ours
-	syncChan chan<- *big.Int
+	requestedBlockIDs *sync.Map       // track requested block id messages
+	syncChan          chan<- *big.Int // chain synchronization channel
 }
 ```
+
 ### RPC Service
 
 The **RPC service** is responsible for the RPC server. The API provided over JSON-RPC relies mostly on the system state, however it also needs to interact with the keystore and be able to submit extrinsics. RPC must be made available over WS as well as HTTP to implement all required endpoints. 
@@ -117,8 +111,8 @@ The ***State Service*** is the single source of truth. To make this service usab
 
 Example Interface:
 
-```go=
-// Read only
+```go
+// read only
 type ROStorageApi interface {
     ExistsStorage(key []byte) bool
     GetStorage(key []byte) []byte
@@ -135,7 +129,7 @@ type StorageApi interface {
     ... //child storage funcs
 }
 
-// Read only
+// read only
 type ROBlockApi interface {
     GetHeader(hash common.Hash)
     GetBlockData(hash common.Hash)
