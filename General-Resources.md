@@ -1,6 +1,6 @@
 ## Gossamer Resources
 
-#### articles:
+#### articles
 
 - [Gossamer Update: Introducing Gossamer](https://medium.com/chainsafe-systems/gossamer0-2ccf51ad0c91) - March 20th 2019
 
@@ -14,35 +14,35 @@
 
 - [The Future of Polkadot in Golang: Gossamer](https://medium.com/chainsafe-systems/the-future-of-polkadot-in-golang-gossamer-3345f0d6143d) - February 24th 2020
 
-#### videos:
+#### videos
 
 - [Amer Ameen presents Gossamer at DOTCon](https://www.youtube.com/watch?v=nYkbYhM5Yfk)
 
 ## Polkadot Resources
 
-#### documentation:
+#### documentation
 
 - [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
 
 - [Polkadot Wiki](https://wiki.polkadot.network/docs/en/)
 
-#### articles:
+#### articles
 
 - [How Polkadot tackles the biggest problems facing blockchain innovators](https://medium.com/polkadot-network/how-polkadot-tackles-the-biggest-problems-facing-blockchain-innovators-1affc1309b0f)
 
 ## Substrate Resources
 
-#### documentation:
+#### documentation
 
 - [Official Substrate Documentation](https://substrate.dev/en/)
 
-#### articles:
+#### articles
 
 - [What is Substrate?](https://medium.com/paritytech/what-is-substrate-29af4231d7e0)
 
 - [A brief summary of everything Substrate and Polkadot](https://medium.com/polkadot-network/a-brief-summary-of-everything-substrate-and-polkadot-f1f21071499d)
 
-#### videos:
+#### videos
 
 - [Gavin Wood on Substrate at Event Horizon 2018](https://www.youtube.com/watch?v=iUMZyL5kTwc&feature=youtu.be)
 
