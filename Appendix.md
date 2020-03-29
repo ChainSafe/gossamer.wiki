@@ -1,3 +1,3 @@
 - [Integration Tests](Integration-Tests)
 
-- [Scale Examples](Scale-Examples)
+- [SCALE Examples](SCALE-Examples)
