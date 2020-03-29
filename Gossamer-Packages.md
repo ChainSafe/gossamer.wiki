@@ -22,13 +22,13 @@ The remaining Gossamer packages can be divided into three types:
 
     - packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)
 
-- **core**
+    - **core**
 
-- **network**
+    - **network**
 
-- **rpc**
+    - **rpc**
 
-- **state**
+    - **state**
 
 - [Modules](#Modules)
 
