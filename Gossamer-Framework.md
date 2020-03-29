@@ -23,7 +23,7 @@ type Service interface {
 }
 ```
 
-A service whose `Start` method has not been called, can be discarded without consequence. Any goroutines should be started inside of `Start` and not before. All services can be terminated by calling `Stop`. 
+A service whose `Start` method has not been called, can be discarded without consequence. Any goroutines should be started inside of `Start`. All services can be terminated by calling `Stop`. 
 
 ### Core Service
 
