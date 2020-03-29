@@ -103,9 +103,13 @@ type syncer struct {
 
 The **state service** is the source of truth for all chain and node state.
 
+_work in progress_
+
 ### RPC Service
 
 The **RPC service** is an implementation of the RPC server.
+
+_work in progress_
 
 ## Node Channels
 
