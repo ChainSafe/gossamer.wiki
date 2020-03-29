@@ -46,9 +46,75 @@ A node service whose `Start` method has not been called, can be discarded withou
 
 The **core service** is responsible for block production and finalization (consensus) and processing messages received from the **network service**; it initializes BABE sessions and GRANDPA rounds and validates blocks and transactions before committing them to the **state service**. 
 
+```go
+type Service struct {
+	// State interfaces
+	blockState       BlockState
+	storageState     StorageState
+	transactionQueue TransactionQueue
+
+	// Current runtime and hash of the current runtime code
+	rt       *runtime.Runtime
+	codeHash common.Hash
+
+	// Current BABE session
+	bs          *babe.Session
+	isAuthority bool
+	epochNumber uint64   // epoch number of current epoch
+	firstBlock  *big.Int // block number of first block in current epoch
+
+	// Keystore
+	keys *keystore.Keystore
+
+	// Channels for inter-process communication
+	msgRec    <-chan network.Message // receive messages from network service
+	msgSend   chan<- network.Message // send messages to network service
+	blkRec    <-chan types.Block     // receive blocks from BABE session
+	epochDone <-chan struct{}        // receive from this channel when BABE epoch changes
+	babeKill  chan<- struct{}        // close this channel to kill current BABE session
+	lock      *sync.Mutex
+	closed    bool
+
+	// Block synchronization
+	blockNumOut chan<- *big.Int                      // send block numbers from peers to Syncer
+	respOut     chan<- *network.BlockResponseMessage // send incoming BlockResponseMessags to Syncer
+	syncLock    *sync.Mutex
+	syncer      *Syncer
+}
+```
+
 ### Network Service
 
 The **network service** is responsible for coordinating network host and peer interactions. It manages peer connections, receives and parses messages from connected peers and handles each message based on its type. If the message is a non-status message and we have confirmed the status of the connected peer, the message is sent to the **core service** to be processed.
+
+```go
+type Service struct {
+	ctx    context.Context
+	cfg    *Config
+	host   *host
+	mdns   *mdns
+	status *status
+	gossip *gossip
+	syncer *syncer
+
+	// State interfaces
+	blockState   BlockState
+	networkState NetworkState
+
+	// Channels for inter-process communication
+	// as well as a lock for safe channel closures
+	msgRec  <-chan Message
+	msgSend chan<- Message
+	lock    sync.Mutex
+	closed  bool
+
+	// Configuration options
+	noBootstrap bool
+	noMDNS      bool
+	noStatus    bool // internal option
+	noGossip    bool // internal option
+}
+```
 
 #### Host Submodule
 
