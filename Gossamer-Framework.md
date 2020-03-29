@@ -18,7 +18,7 @@ The **dot** node is the base node implementation.
 
 The **gssmr** node uses the base node implementation (the *dot* node) with a configuration file, a genesis file, a compiled runtime, and runtime imports for the Gossamer Testnet.
 
-The **gssmr** node uses the base node implementation (the *dot* node) with a configuration file, a genesis file, a compiled runtime, and runtime imports for the Kusama Network.
+The **ksmcc** node uses the base node implementation (the *dot* node) with a configuration file, a genesis file, a compiled runtime, and runtime imports for the Kusama Network.
 
 ## Node Services
 
