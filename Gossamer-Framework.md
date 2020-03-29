@@ -10,11 +10,11 @@ Gossamer is a blockchain framework used to build and run node implementations fo
 
 ## Dot Node
 
-...
+The ***dot*** package defines the base node implementation for all official node implementations within the Gossamer repository.
 
 ## Node Services
 
-The main services that make up the ***dot*** node implementation are ***core***, ***network***, ***rpc***, and ***state***. These services adhere to a common interface defined in the `lib/service` package.
+The main services that make up the ***dot*** node are ***core***, ***network***, ***rpc***, and ***state***. These services adhere to a common interface defined in the `lib/service` package.
 
 ```go=
 type Service interface {
