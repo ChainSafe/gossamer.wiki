@@ -22,7 +22,7 @@ The **ksmcc** node is a node implementation for the Kusama Network.
 
 ## Node Services
 
-The main services that make up the dot node are core service, network service, rpc service, and state service. These services adhere to a common interface defined in by the service package.
+The services that make up the **dot** node are **core service**, **network service**, **rpc service**, and **state service**. These services adhere to a common **service** interface.
 
 ```go=
 type Service interface {
