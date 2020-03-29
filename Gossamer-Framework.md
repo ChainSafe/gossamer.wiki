@@ -16,11 +16,11 @@ The **dot** node is the base node implementation; it implements a shared blockch
 
 ### gssmr
 
-The **gssmr** node is an official node implementation for the **Gossamer Testnet**; it includes a configuration file, genesis file, compiled runtime, and runtime imports required for the **dot** node.
+The **gssmr** node is an official node implementation for the **Gossamer Testnet**; it includes the required configuration file, genesis file, compiled runtime, and runtime imports for the **dot** node.
 
 ### ksmcc
 
-The **ksmcc** node is an official node implementation for the **Kusama Network**;  it includes a configuration file, genesis file, compiled runtime, and runtime imports required for the **dot** node.
+The **ksmcc** node is an official node implementation for the **Kusama Network**;  it includes the required  configuration file, genesis file, compiled runtime, and runtime imports for the **dot** node.
 
 ## Node Services
 
