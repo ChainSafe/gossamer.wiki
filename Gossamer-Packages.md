@@ -1,3 +1,5 @@
+## Package Overview
+
 Gossamer packages can be divided into 5 types:
 
 - [Command Package](#Command-Package) - the `cmd/gossamer` package is used to run node implementations
@@ -20,6 +22,8 @@ Gossamer packages can be divided into 5 types:
 
 ### Service Packages
 
+The `dot` directory includes implementation specific service modules. Each node implementation built with Gossamer is built using "services" (ie, `node/core`, `node/network`, `node/state`, and `node/rpc`). Each of these node "services" are built using a common interface defined by the `lib/services` module.
+
 - The **core** package (`dot/core`) handles consensus and message processing.
 
 - The **network** package (`dot/network`) handles peer-to-peer network interactions.
@@ -29,6 +33,8 @@ Gossamer packages can be divided into 5 types:
 - The **state** package (`dot/state`) handles chain storage and node state.
 
 ### Modular Packages
+
+The `lib` directory includes modular packages used to build services and other supporting tools. The modules within the `lib` directory can be used to build services that define each node implementation.
 
 | package                   | description |
 |-                          |-            |
@@ -47,6 +53,8 @@ Gossamer packages can be divided into 5 types:
 | `lib/utils`               | utilities for managing directories |
 
 ### Node Packages
+
+The `node` directory includes configuration files for each node implementation.
 
 | package           | description |
 |-                  |-            |
