@@ -54,18 +54,59 @@ The **network service** is responsible for coordinating network host and peer in
 
 The **host** submodule is a wrapper for the libp2p host. This is used to abstract away the details of libp2p and to provide a simple reusable interface for other **network service** submodules.
 
+```
+// host wraps libp2p host with network host configuration and services
+type host struct {
+	ctx        context.Context
+	h          libp2phost.Host
+	dht        *kaddht.IpfsDHT
+	bootnodes  []peer.AddrInfo
+	protocolID protocol.ID
+}
+```
+
 #### Status
 
 The **status** submodule implements the protocol for the status message exchange.
+
+```go=
+// status submodule
+type status struct {
+	host          *host
+	hostMessage   *StatusMessage
+	peerConfirmed *sync.Map // map of peer.ID to time.Time
+	peerMessage   *sync.Map // map of peer.ID to *StatusMessage
+}
+```
 
 #### Gossip
 
 The **gossip** submodule stores information about past messages to effectively determine which messages to propagate and which to ignore.
 
+```go=
+// gossip submodule
+type gossip struct {
+	host    *host
+	hasSeen *sync.Map
+}
+```
+
 #### Syncer
 
 The **syncer** submodule tracks requested blocks and coordinates syncing with the **core service**.
 
+```go=
+// syncer submodule
+type syncer struct {
+	host              *host
+	blockState        BlockState
+	requestedBlockIDs *sync.Map // track requested block id messages
+
+	// Chain synchronization channel; send block numbers into this channel when a status message is received with
+	// a higher block number than ours
+	syncChan chan<- *big.Int
+}
+```
 ### RPC Service
 
 The **RPC service** is responsible for the RPC server. The API provided over JSON-RPC relies mostly on the system state, however it also needs to interact with the keystore and be able to submit extrinsics. RPC must be made available over WS as well as HTTP to implement all required endpoints. 
