@@ -46,13 +46,9 @@ A node service whose `Start` method has not been called, can be discarded withou
 
 The **core service** is responsible for block production and finalization (consensus) and processing messages received from the **network service**; it initializes BABE sessions and GRANDPA rounds and validates blocks and transactions before committing them to the **state service**. 
 
-[_link to godocs_]
-
 ### Network Service
 
 The **network service** is responsible for coordinating network host and peer interactions. It manages peer connections, receives and parses messages from connected peers and handles each message based on its type. If the message is a non-status message and we have confirmed the status of the connected peer, the message is sent to the **core service** to be processed.
-
-[_link to godocs_]
 
 #### Host Submodule
 
@@ -109,13 +105,9 @@ type syncer struct {
 
 The **RPC service** is responsible for the RPC server. The API provided over JSON-RPC relies mostly on the system state, however it also needs to interact with the keystore and be able to submit extrinsics. RPC must be made available over WS as well as HTTP to implement all required endpoints. 
 
-[_link to godocs_]
-
 ### State Service
 
 The ***State Service*** is the single source of truth. To make this service usable it defines an API. The API recognizes that some endpoints should only be available to specific node services, and thus they are separated into specific interfaces.
-
-[_link to godocs_]
 
 ## Node Channels
 
