@@ -46,31 +46,31 @@ A node service whose `Start` method has not been called, can be discarded withou
 
 ### Core Service
 
-The ***Core Service*** is responsible for coordinating the consensus and networking layers.
+The **Core Service** is responsible for the consensus layer and processing network messages.
 
-The core service initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
+The **Core Service** initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
 
 ### Network Service
 
-The ***Network Service*** is responsible for orchestrating network host and peer interactions.
+The **Network Service** is responsible for coordinating network host and peer interactions.
 
-The network service receives a message from a connected peer, parses the message, and then handles the message based on its type. If the message is a non-status message and we have confirmed the status of the peer, the message will be pushed to the core service to be processed.
+The **Network Service** receives a message from a connected peer, parses the message, and then handles the message based on its type. If the message is a non-status message and we have confirmed the status of the peer, the message will be pushed to the **Core Service** to be processed.
 
-#### host submodule
+#### `host` submodule
 
-The wrapper for the libp2p host. This component is used to abstract away the details of libp2p and to provide a simple reusable interface for network submodules.
+The `host` submodule is a wrapper for the libp2p host. This is used to abstract away the details of libp2p and to provide a simple reusable interface for other network submodules.
 
 #### status submodule
 
-...
+The `status` submodule implements the protocol for the status message exchange.
 
 #### gossip submodule
 
-In order to efficiently gossip messages a node must store information about past messages to effectively determine which messages to propagate and which to ignore.
+The `gossip` submodule stores information about past messages to effectively determine which messages to propagate and which to ignore.
 
 #### syncer submodule
 
-...
+The `syncer` tracks requested blocks using the `syncer` submodule from the **Core Service**.
 
 ### RPC Service
 
@@ -80,7 +80,9 @@ The API provided over JSON-RPC relies mostly on the system state, however it als
 
 ### State Service
 
-The ***State Service*** is the single source of truth. To make this service usable it defines a state API. The API recognizes that some endpoints should only be available to specific services, and thus they are separated into specific interfaces.
+The ***State Service*** is the single source of truth.
+
+To make this service usable it defines an API. The API recognizes that some endpoints should only be available to specific node services, and thus they are separated into specific interfaces.
 
 Example Interface:
 
@@ -135,13 +137,13 @@ type NetworkApi interface {
 }
 ```
 
-This breakdown could be refined further to explicitly allow only read only methods for specific components (eg. Network only reads block state).
-
 ## Node Channels
+
+_work in progress_
 
 ### Block Channels
 
-...
+_work in progress_
 
 ### Message Channels
 
@@ -162,4 +164,4 @@ within the network service:
 
 ### Syncer Channels
 
-...
+_work in progress_
