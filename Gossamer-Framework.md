@@ -27,7 +27,7 @@ A service whose `Start` method has not been called, can be discarded without con
 
 ### Core Service
 
-The ***core service*** is responsible for orchestrating consensus and processing messages from peers. It exists primarily to coordinate the network and consensus layers. The core service initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
+The ***core service*** is responsible for orchestrating the consensus network layers and processing messages received from the network service. The core service initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
 
 ### Network Service
 
