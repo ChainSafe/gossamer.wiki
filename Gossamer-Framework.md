@@ -48,9 +48,7 @@ The **core service** is responsible for block production and finalization (conse
 
 ### Network Service
 
-The **network service** is responsible for coordinating network host and peer interactions.
-
-The **network service** connects to peers, receives network messages from connected peers, parses the messages, and handles each message based on its type. If the message is a non-status message and we have confirmed the status of the peer, the message will be sent to the **core service** to be processed.
+The **network service** is responsible for coordinating network host and peer interactions. The **network service** connects to peers, receives network messages from connected peers, parses the messages, and handles each message based on its type. If the message is a non-status message and we have confirmed the status of the peer, the message will be sent to the **core service** to be processed.
 
 #### host submodule
 
