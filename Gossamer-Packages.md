@@ -8,13 +8,15 @@ Gossamer specific packages:
 
 Node implementation specific packages:
 
-- **gssmr** - packages containing the default configuration parameters for each node implementation (`node/gssmr`, `node/ksmcc`)
+- **gssmr** - the `node/gssmr` package containing the default configuration parameters for the **gssmr** node implementation
 
-- **ksmcc** - packages containing the default configuration parameters for each node implementation (`node/gssmr`, `node/ksmcc`)
+- **ksmcc** - the `node/ksmcc` package containing the default configuration parameters for the **ksmcc** node implementation
 
 The remaining Gossamer packages can be divided into three types:
 
-- [Nodes](Nodes) - the `dot` package defines shared node logic for node implementations built with Gossamer (ie, `node/gssmr`, `node/ksmcc`, *your custom node*)
+- [Nodes](Nodes)
+
+    - **dot** - the `dot` package defines shared node logic for node implementations built with Gossamer (ie, `node/gssmr`, `node/ksmcc`, *your custom node*)
 
 - [Node Services](#Node-Services) - packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)
 
