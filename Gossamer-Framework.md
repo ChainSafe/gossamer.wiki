@@ -86,7 +86,7 @@ The ***Network Service*** is responsible for orchestrating network host and peer
 
 The ***RPC Service*** is responsible for the RPC Server. The API provided over JSON-RPC relies mostly on the system state, however it also needs to interact with the keystore and be able to submit extrinsics. RPC must be made available over WS as well as HTTP to implement all required endpoints. 
 
-## State Service
+### State Service
 
 The ***State Service*** is the single source of truth. This tracks state that is required by multiple components of the system -- blocks, trie state, network state.
 
