@@ -14,7 +14,7 @@ Gossamer is a blockchain framework used to build and run node implementations fo
 
 The **dot** node implements the protocol defined by the [Polkadot Host](https://github.com/w3f/polkadot-spec) and is used as the foundation for all node implementations within the Gossamer repository.
 
-### Official Ipmlementations
+### Node Ipmlementations
 
 The **gssmr** node uses the 
 
