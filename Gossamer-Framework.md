@@ -10,11 +10,11 @@ Gossamer is a blockchain framework used to build and run node implementations fo
 
 ## Node Implementations
 
-### base node implementation
+### base implementation
 
 The **dot** node implementation is the base node implementation.
 
-### official node implementations
+### official implementations
 
 The **gssmr** node implementation is the official Gossamer node implementation for the Gossamer Testnet. The **gssmr** node implementation is defined by a configuration file, genesis file, and compiled runtime that can be used with the shared base node implementation (the **dot** node).
 
