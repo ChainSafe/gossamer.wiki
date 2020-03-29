@@ -27,6 +27,8 @@ Let us know if if there are any resources you would like to see added or if you 
 
 ## Table of Contents
 
+- **Home**
+
 - **[Run Nodes](Run-Nodes)**
 
     - [Get Started](Get-Started)
