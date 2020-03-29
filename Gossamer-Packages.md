@@ -22,6 +22,14 @@ The remaining Gossamer packages can be divided into three types:
 
     - packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)
 
+- **core**
+
+- **network**
+
+- **rpc**
+
+- **state**
+
 - [Modules](#Modules)
 
     - all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), codec logic (`lib/scale`), etc.
