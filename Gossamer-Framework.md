@@ -103,7 +103,7 @@ type syncer struct {
 
 ### RPC Service
 
-The **RPC service** is responsible for the RPC server. The API provided over JSON-RPC relies mostly on the system state, however it also needs to interact with the keystore and be able to submit extrinsics. RPC must be made available over WS as well as HTTP to implement all required endpoints. 
+The **RPC service** is an implementation of the RPC server.
 
 ### State Service
 
