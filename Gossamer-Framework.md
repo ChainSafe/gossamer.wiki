@@ -10,15 +10,13 @@ Gossamer is a blockchain framework used to build and run node implementations fo
 
 ## Nodes
 
-### dot
+### base implementation
 
 The **dot** node is the base node implementation; the **dot** node implements a shared base protocol for all blockchains within the Polkadot ecosystem. The **dot** node is incomplete on its own and requires a configuration file, genesis file, compiled runtime, and runtime imports.
 
-### gssmr
+### official implementation
 
 The **gssmr** node is an official node implementation for the **Gossamer Testnet**; the **gssmr** node includes the required **dot** node configuration file, genesis file, compiled runtime, and runtime imports.
-
-### ksmcc
 
 The **ksmcc** node is an official node implementation for the **Kusama Network**; the **ksmcc** node includes the required **dot** node configuration file, genesis file, compiled runtime, and runtime imports.
 
