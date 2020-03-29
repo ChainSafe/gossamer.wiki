@@ -14,28 +14,22 @@ Gossamer is a blockchain framework used to build and run node implementations fo
 
 The **dot** node is the base node implementation; the **dot** node implements a shared base protocol for all blockchains within the Polkadot ecosystem. As the base node implementation, the **dot** node is not complete without a configuration file, genesis file, compiled runtime, and runtime imports.
 
-[_work in progress_]
-
 ### gssmr
 
 The **gssmr** node is a node implementation for the **Gossamer Testnet** - a custom configuration file, genesis file, compiled runtime, and runtime imports used with the base node implementation.
-
-[_work in progress_]
 
 ### ksmcc
 
 The **ksmcc** node is a node implementation for the **Kusama Network** - a custom configuration file, genesis file, compiled runtime, and runtime imports used with the base node implementation.
 
-[_work in progress_]
-
 ## Node Services
 
 The node services that make up the **dot** node implementation include the following:
 
-- **core** service
-- **network** service
-- **rpc** service
-- **state** service
+- [Core Service](#Core-Service)
+- [Network Service](#Network-Service)
+- [RPC Service](#RPC-Service)
+- [State Service](#State-Service)
 
 Each node service adheres to a common interface:
 
@@ -46,13 +40,11 @@ type Service interface {
 }
 ```
 
-A service whose `Start` method has not been called, can be discarded without consequence. Any goroutines should be started inside of `Start`. All services can be terminated by calling `Stop`. 
+A node service whose `Start` method has not been called, can be discarded without consequence. Goroutines should be started inside of `Start`. All node services can be terminated by calling `Stop`. 
 
 ### Core Service
 
-The ***core service*** is responsible for coordinating the consensus and networking layers.
-
-The core service initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
+The ***core service*** is responsible for coordinating the consensus and networking layers. The core service initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
 
 ### Network Service
 
