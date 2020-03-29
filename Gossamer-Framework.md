@@ -10,11 +10,11 @@ Gossamer is a blockchain framework used to build and run node implementations fo
 
 ## Node
 
-The ***dot*** node implements the protocol defined by the Polkadot Host.
+The `dot` node implements the protocol defined by the Polkadot Host.
 
 ## Node Services
 
-The main services that make up the ***dot*** node are ***core***, ***network***, ***rpc***, and ***state***. These services adhere to a common interface defined in the `lib/service` package.
+The main services that make up the `dot` node are `core`, `network`, `rpc`, and `state`. These services adhere to a common interface defined in by the `service` package.
 
 ```go=
 type Service interface {
@@ -27,11 +27,11 @@ A service whose `Start` method has not been called, can be discarded without con
 
 ### Core Service
 
-The ***Core Service*** is responsible for orchestrating consensus and processing messages from peers. It exists primarily to coordinate the network and consensus layers. The core service initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
+The ***core service*** is responsible for orchestrating consensus and processing messages from peers. It exists primarily to coordinate the network and consensus layers. The core service initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
 
 ### Network Service
 
-The ***Network Service*** is responsible for orchestrating network host and peer interactions. The network service receives a message from a connected peer, parses the message, and then handles the message based on its type. If the message is a non-status message and we have confirmed the status of the peer, the message will be pushed to the core service to be processed.
+The ***network service*** is responsible for orchestrating network host and peer interactions. The network service receives a message from a connected peer, parses the message, and then handles the message based on its type. If the message is a non-status message and we have confirmed the status of the peer, the message will be pushed to the core service to be processed.
 
 - `host` submodule
 
