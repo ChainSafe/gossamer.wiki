@@ -16,9 +16,9 @@ The **dot** node implements the protocol defined by the [Polkadot Host](https://
 
 ### Node Ipmlementations
 
-The **gssmr** node is the official Gossamer node implementation for the Gossamer Testnet.
+The **gssmr** node is a node implementation for the Gossamer Testnet.
 
-The **ksmcc** node is the official Gossamer node implementation for the Kusama Network.
+The **ksmcc** node is a node implementation for the Kusama Network.
 
 ## Node Services
 
