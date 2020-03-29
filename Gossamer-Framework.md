@@ -64,7 +64,7 @@ The `gossip` submodule stores information about past messages to effectively det
 
 #### syncer submodule
 
-The `syncer` submodule tracks requested blocks using the `syncer` submodule from the **Core Service**.
+The `syncer` submodule tracks requested blocks and coordinates syncing with the **Core Service**.
 
 ### RPC Service
 
