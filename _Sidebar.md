@@ -10,7 +10,7 @@
 
     - [Gossamer Framework](Gossamer-Framework)
     - [Gossamer Packages](Gossamer-Packages)
-    - [Custom Runtime](Custom-Runtime)
+    - [Custom Runtimes](Custom-Runtimes)
 
 - **[Resources](Resources)**
 
