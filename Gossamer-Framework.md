@@ -44,9 +44,7 @@ A node service whose `Start` method has not been called, can be discarded withou
 
 ### Core Service
 
-The **Core Service** is responsible for the consensus layer and processing network messages.
-
-The **Core Service** initializes BABE sessions and GRANDPA rounds. Sub-processes produce and validate blocks which are added to the current state. 
+The **core service** is responsible for the consensus layer and processing network messages, initializes BABE sessions and GRANDPA rounds, and validates blocks and transactions before they are added to the state. 
 
 ### Network Service
 
