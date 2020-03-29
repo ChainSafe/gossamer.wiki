@@ -12,7 +12,7 @@ Gossamer is a blockchain framework used to build and run node implementations fo
 
 ### base implementation
 
-The **dot** node is the base node implementation; the **dot** node implements a shared base protocol for all blockchains within the Polkadot ecosystem. The base node implementation is incomplete on its own and requires a configuration file, genesis file, compiled runtime, and runtime imports.
+The **dot** node is the base node implementation; the **dot** node implements a shared base protocol for all blockchains within the Polkadot ecosystem. As the base node implementation, the **dot** node is incomplete on its own and requires a configuration file, genesis file, compiled runtime, and runtime imports.
 
 ### official implementations
 
