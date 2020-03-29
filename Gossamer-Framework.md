@@ -107,7 +107,7 @@ The **RPC service** is responsible for the RPC server. The API provided over JSO
 
 ### State Service
 
-The ***State Service*** is the single source of truth. To make this service usable it defines an API. The API recognizes that some endpoints should only be available to specific node services, and thus they are separated into specific interfaces.
+The **state service** is the source of truth for all chain and node state.
 
 ## Node Channels
 
