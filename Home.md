@@ -23,7 +23,7 @@ Gossamer includes official node implementations for major blockchains within the
 
 - If you are looking to build a node with Gossamer, check out [Gossamer Framework](Gossamer-Framework) to learn how Gossamer can be used to build and run custom node implementations.
 
-Let us know if if there are any resources you would like to see added here or if you have any feedback on how we can improve our documentation. Also, contributions are welcome! If you would like to contribute, please follow our [Wiki Guidelines](Wiki-Guidelines).
+Let us know if if there are any resources you would like to see added or if you have any feedback on how we can improve our documentation. Also, contributions are welcome! If you would like to contribute, please follow our [Wiki Guidelines](Wiki-Guidelines).
 
 ## Table of Contents
 
