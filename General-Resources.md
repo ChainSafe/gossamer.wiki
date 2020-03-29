@@ -1,9 +1,5 @@
 ## Gossamer Resources
 
-#### repository
-
-- [ChainSafe/gossamer](https://github.com/ChainSafe/gossamer)
-
 #### articles
 
 - [Gossamer Update: Introducing Gossamer](https://medium.com/chainsafe-systems/gossamer0-2ccf51ad0c91) - March 20th 2019
@@ -24,7 +20,7 @@
 
 ## Polkadot Resources
 
-#### documentation
+#### docs
 
 - [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
 
@@ -36,7 +32,7 @@
 
 ## Substrate Resources
 
-#### documentation
+#### docs
 
 - [Official Substrate Documentation](https://substrate.dev/en/)
 
