@@ -34,7 +34,7 @@
 
 #### docs
 
-- [Official Substrate Documentation](https://substrate.dev/en/)
+- [Substrate Documentation](https://substrate.dev/en/)
 
 #### articles
 
