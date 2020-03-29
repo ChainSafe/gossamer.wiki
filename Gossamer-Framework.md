@@ -24,7 +24,7 @@ The **ksmcc** node is a node implementation for the **Kusama Network**; it provi
 
 ## Node Services
 
-The services that make up the **dot** node implementation include the following:
+The node services that make up the **dot** node implementation include the following:
 
 - **core service**
 - **network service**
