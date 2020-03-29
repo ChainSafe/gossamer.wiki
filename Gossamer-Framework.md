@@ -26,8 +26,8 @@ The **node services** that make up the base node implementation include the foll
 
 - [Core Service](#Core-Service)
 - [Network Service](#Network-Service)
-- [RPC Service](#RPC-Service)
 - [State Service](#State-Service)
+- [RPC Service](#RPC-Service)
 
 Each node service adheres to a common interface:
 
@@ -99,13 +99,13 @@ type syncer struct {
 }
 ```
 
-### RPC Service
-
-The **RPC service** is an implementation of the RPC server.
-
 ### State Service
 
 The **state service** is the source of truth for all chain and node state.
+
+### RPC Service
+
+The **RPC service** is an implementation of the RPC server.
 
 ## Node Channels
 
