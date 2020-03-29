@@ -10,7 +10,7 @@ Gossamer is a blockchain framework used to build and run node implementations fo
 
 ## Node Services
 
-The main architecture of Gossamer is implemented inside of services. The main services are Core, Network, and State. Services adhere to an interface and we make several assumptions about their implementation.
+The main services that make up the default node implementation (`dot`) are `dot/core`, `dot/network`, `dot/rpc`, and `dot/state`. These services adhere to a common interface defined in the `lib/service` package.
 
 ```go=
 type Service interface {
@@ -19,7 +19,7 @@ type Service interface {
 }
 ```
 
-Services may provide a constructor function. A service whose `Start` method has not be called, can be discarded without consequence. Any goroutines should be initiated inside of `Start` and not before. All services must be terminated by calling `Stop`. 
+A service whose `Start` method has not been called, can be discarded without consequence. Any goroutines should be started inside of `Start` and not before. All services can be terminated by calling `Stop`. 
 
 ### Core Service
 
