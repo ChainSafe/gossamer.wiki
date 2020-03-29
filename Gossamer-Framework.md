@@ -14,7 +14,7 @@ The dot node implements the protocol defined by the Polkadot Host.
 
 ## Node Services
 
-The main services that make up the dot node are core service, network service, rpc service, and state service. These services adhere to a common interface defined in by a service module.
+The main services that make up the dot node are core service, network service, rpc service, and state service. These services adhere to a common interface defined in by the service package.
 
 ```go=
 type Service interface {
