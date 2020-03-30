@@ -1,12 +1,30 @@
 Gossamer is an implementation of the Polkadot Host, which is a ***"a modular blockchain framework"***; it was designed with a package architecture that makes it possible for developers to reuse Gossamer packages to build and run custom node services and node implementations.
 
+The packages within the Gossamer repository can be categorized into **four package types**:
+
+- [CLI Packages](#CLI-Packages) - command-line packages for running nodes and other services
+
+- [Node Packages](#Node-Packages) - node implementation packages (base node implementations)
+
+- [Config Packages](#Config-Packages) - default configuration values for individual node implementations
+
+- [Service Packages](#Service-Packages) - node service packages associated with a base node implementation
+
+- [Library Packages](#Library-Packages) - modular packages used to build nodes and node services
+
 ## CLI Packages
 
 #### `cmd/gossaamer`
 
 - the **gossamer** package is used to run nodes within the Gossamer repository
 
-## Static Packages
+### Node Packages
+
+#### `dot`
+
+- the **dot** package is the base node implementation for all nodes operating within the Polkadot ecosystem
+
+### Config Packages
 
 The following packages are static packages specific to individual node implementations:
 
@@ -17,22 +35,6 @@ The following packages are static packages specific to individual node implement
 #### `node/ksmcc`
 
 - the **ksmcc** package includes the default configuration parameters for the **ksmcc** node implementation
-
-## Modular Packages
-
-The remaining packages within the Gossamer repository can be used to build and run custom node services and custom node implementations, which can be categorized into **four package types**:
-
-- [Node Packages](#Node-Packages) - node implementation packages (base node implementations)
-
-- [Service Packages](#Service-Packages) - node service packages associated with a base node implementation
-
-- [Library Packages](#Library-Packages) - modular packages used to build nodes and node services
-
-### Node Packages
-
-#### `dot`
-
-- the **dot** package is the base node implementation for all nodes operating within the Polkadot ecosystem
 
 ### Service Packages
 
