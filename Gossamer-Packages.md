@@ -14,7 +14,7 @@ All other packages within the Gossamer repository can be used to build custom no
 
 - [Node Packages](#Node-Packages)
 
-- [Node Service Packages](#Node-Service-Packages)
+- [Service Packages](#Service-Packages)
 
 - [Library Packages](#Library-Packages)
 
@@ -22,7 +22,7 @@ All other packages within the Gossamer repository can be used to build custom no
 
 - **dot** - a base node implementation for all node implementations within the Polkadot ecosystem
 
-## Node Service Packages
+## Service Packages
 
 - **dot/core** - handles consensus and message processing.
 
