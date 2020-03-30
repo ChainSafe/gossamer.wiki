@@ -12,6 +12,10 @@ The **gssmr** node is an official node implementation for the ***Gossamer Testne
 
 The **ksmcc** node is an official node implementation for the ***Kusama Network*** - a configuration file, genesis file, compiled runtime, and runtime imports used with the host node implementation.
 
+### Custom Node Implementations
+
+See [Gossamer Framework](Gossamer-Framework) to learn how you can build custom node implementations with Gossamer.
+
 ## Node Services
 
 The **node services** that make up the host node implementation:
