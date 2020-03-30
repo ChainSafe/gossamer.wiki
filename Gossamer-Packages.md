@@ -6,7 +6,7 @@ The following packages are specific to Gossamer or individual node implementatio
 
 #### `cmd/gossamer`
 
-- the **cmd** package is used to run node implementations
+- the **gossamer** package is used to run node implementations
 
 #### `node/gssmr`
 
