@@ -16,7 +16,7 @@ The remaining packages can be divided into three modular package types:
 
 - [Node Services](#Node-Services)
 
-- [Library Modules](#Library-Modules)
+- [Node Library](#Node-Library)
 
 ## Base Nodes
 
@@ -36,7 +36,7 @@ The `dot` directory includes implementation specific service modules. Each node 
 
 - packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)
 
-## Library Modules
+## Node Library
 
 - all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), codec logic (`lib/scale`), etc.
 
