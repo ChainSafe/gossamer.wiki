@@ -12,24 +12,19 @@ Node implementation specific packages:
 
 - **ksmcc** - the `node/ksmcc` package containing the default configuration parameters for the **ksmcc** node implementation
 
-The remaining Gossamer packages are modular and can be divided into three package types:
+The remaining packages can be divided into three package types:
 
 - [Base Nodes](#Base-Nodes)
 
 - [Node Services](#Node-Services)
 
-- [Node Modules](#Node-Modules)
+- [Lib Modules](#Lib-Modules)
 
+## Base Nodes
 
-### Command Package
+- **dot** - the `dot` package defines shared node logic for node implementations built with Gossamer (ie, `node/gssmr`, `node/ksmcc`, *your custom node*)
 
-- The **cmd** package (`cmd/gossamer`) is used to run node implementations.
-
-### Dot Package
-
-- The **dot** package (`dot`) defines the shared node logic for all node implementations built with Gossamer.
-
-### Service Packages
+## Node Services
 
 The `dot` directory includes implementation specific service modules. Each node implementation built with Gossamer is built using "services" (ie, `node/core`, `node/network`, `node/state`, and `node/rpc`). Each of these node "services" are built using a common interface defined by the `lib/services` module.
 
@@ -41,7 +36,11 @@ The `dot` directory includes implementation specific service modules. Each node 
 
 - The **state** package (`dot/state`) handles chain storage and node state.
 
-### Modular Packages
+- packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)
+
+## Lib Modules
+
+- all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), codec logic (`lib/scale`), etc.
 
 The `lib` directory includes modular packages used to build services and other supporting tools. The modules within the `lib` directory can be used to build services that define each node implementation.
 
