@@ -37,7 +37,7 @@ Let us know if if there are any resources you would like to see added or if you 
 
     - [Gossamer Framework](Gossamer-Framework)
     - [Importing a Runtime (STF)](Importing-a-Runtime-(STF))
-    - [Host Node Architecture](Host-Node-Architecture)
+    - [Gossamer Architecture](Gossamer-Architecture)
     - [Gossamer Packages](Gossamer-Packages)
 
 - **[Resources](Resources)**
