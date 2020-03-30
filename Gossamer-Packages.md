@@ -24,6 +24,12 @@ The remaining packages within the Gossamer repository can be used to build and r
 
 - [Library Packages](#Library-Packages) - modular packages used to build nodes and node services
 
+### CLI Packages
+
+#### `gossaamer`
+
+- the **gossamer** package is used to run node implementations within the Gossamer repository
+
 ### Node Packages
 
 #### `dot`
