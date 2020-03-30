@@ -1,6 +1,6 @@
 Gossamer is an implementation of the Polkadot Host, which is described as "a modular blockchain framework"; Gossamer is designed with a package architecture that makes it possible for developers to reuse Gossamer packages to build custom node services and node implementations.
 
-## Overview
+## Internal Packages
 
 The following packages are specific to Gossamer or individual node implementations:
 
@@ -16,6 +16,8 @@ The following packages are specific to Gossamer or individual node implementatio
 
 - the **ksmcc** package includes the default configuration parameters for the **ksmcc** node implementation
 
+## Modular Packages
+
 The remaining packages within the Gossamer repository can be used to build custom node services and custom node implementations, which can be categorized into **three package types**:
 
 - [Node Packages](#Node-Packages)
@@ -24,13 +26,13 @@ The remaining packages within the Gossamer repository can be used to build custo
 
 - [Library Packages](#Library-Packages)
 
-## Node Packages
+### Node Packages
 
 #### `dot`
 
 - the **dot** package is the base node implementation for all nodes operating within the Polkadot ecosystem
 
-## Service Packages
+### Service Packages
 
 #### `dot/core`
 
@@ -48,7 +50,7 @@ The remaining packages within the Gossamer repository can be used to build custo
 
 - the **state** package is the **rpc service**, handles chain storage and node state.
 
-## Library Packages
+### Library Packages
 
 #### `lib/babe`
 
