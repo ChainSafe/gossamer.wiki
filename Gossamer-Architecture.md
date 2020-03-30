@@ -113,8 +113,6 @@ _work in progress_
 
 ### Message Channels
 
-Messages from the network service are sent to the core service using a message send channel (`msgSend`) and messages sent from the core service to the network service are received using a message receive channel (`msgRec`).
-
 - `coreMsgs` - messages from the core service
 - `networkMsgs` - messages from the network service
 
