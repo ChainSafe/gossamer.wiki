@@ -20,7 +20,7 @@ All other packages within the Gossamer repository can be used to build custom no
 
 ## Node Packages
 
-- **dot** - defines shared node logic for node implementations built with Gossamer
+- **dot** - defines shared node logic for node implementations built within the Polkadot ecosystem
 
 ## Node Service Packages
 
