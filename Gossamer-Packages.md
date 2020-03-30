@@ -10,7 +10,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
     - `dot/.` - _node implementation packages (base node implementations)_
 
-- **[Service Packages](#Service-Packages)**
+- **[Node Service Packages](#Node-Service-Packages)**
 
     - `dot/...` - _node service packages associated with a base node implementation_
 
