@@ -14,8 +14,6 @@ The remaining packages can be divided into **three package types**:
 
 - [Base Nodes](#Base-Nodes)
 
-- [Official Node](#Official-Nodes)
-
 - [Node Services](#Node-Services)
 
 - [Node Library](#Node-Library)
