@@ -10,8 +10,6 @@ The following packages are specific to Gossamer and official node implementation
 
 - **node/ksmcc** - includes the default configuration parameters for the **ksmcc** node implementation
 
-- **tests** - a collection of integration tests
-
 The remaining packages can be used to build custom node services and node implementations and can be categorized into **three package types**:
 
 - [Node Packages](#Node-Packages)
