@@ -10,7 +10,7 @@
 
     - [Gossamer Framework](Gossamer-Framework)
     - [Importing a Runtime (STF)](Importing-a-Runtime-(STF))
-    - [Dot Node Architecture](Dot-Node-Architecture)
+    - [Gossamer Architecture](Gossamer-Architecture)
     - [Gossamer Packages](Gossamer-Packages)
 
 - **[Resources](Resources)**
