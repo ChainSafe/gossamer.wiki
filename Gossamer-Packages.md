@@ -20,7 +20,7 @@ All other packages within the Gossamer repository can be used to build custom no
 
 ## Node Packages
 
-- **dot** - the base node implementations shared by all node implementations within the Polkadot ecosystem
+- **dot** - a base node implementation that implements the base protocol for all node implementations operating within the Polkadot ecosystem
 
 ## Node Service Packages
 
