@@ -10,7 +10,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - [Service Packages](#Service-Packages) - node service packages associated with a base node implementation
 
-- [Library Packages](#Library-Packages) - modular packages used to build nodes and node services
+- [Library Packages](#Library-Packages) - packages used to build node services and other supporting tools
 
 ## CLI Packages
 
