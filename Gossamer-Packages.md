@@ -36,7 +36,7 @@ The remaining packages within the Gossamer repository can be used to build custo
 
 #### `dot/core`
 
-- the **core** package is the **core service, which handles consensus and message processing
+- the **core** package is the **core service**, which handles consensus and message processing
 
 #### `dot/network`
 
@@ -48,7 +48,7 @@ The remaining packages within the Gossamer repository can be used to build custo
 
 #### `dot/state`
 
-- the **state** package is the **rpc service**, handles chain storage and node state.
+- the **state** package is the **state service**, handles chain storage and node state.
 
 ### Library Packages
 
