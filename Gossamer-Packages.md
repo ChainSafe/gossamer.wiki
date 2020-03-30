@@ -20,7 +20,7 @@ All other packages within the Gossamer repository can be used to build custom no
 
 ## Node Packages
 
-- **dot** - the `dot` package defines shared node logic for node implementations built with Gossamer (ie, `node/gssmr`, `node/ksmcc`, *your custom node*)
+- **dot** - defines shared node logic for node implementations built with Gossamer
 
 ## Service Packages
 
