@@ -4,15 +4,15 @@ Gossamer is an implementation of the Polkadot Host, which is described as "a mod
 
 The following packages are specific to Gossamer or individual node implementations:
 
-### `cmd/gossamer`
+#### `cmd/gossamer`
 
 - the **cmd** package is used to run node implementations
 
-### `node/gssmr`
+#### `node/gssmr`
 
 - the **gssmr** package includes the default configuration parameters for the **gssmr** node implementation
 
-### `node/ksmcc`
+#### `node/ksmcc`
 
 - the **ksmcc** package includes the default configuration parameters for the **ksmcc** node implementation
 
@@ -26,25 +26,25 @@ All other packages within the Gossamer repository can be used to build custom no
 
 ## Node Packages
 
-### `dot`
+#### `dot`
 
 - the **dot** package is the base node implementation for all nodes operating within the Polkadot ecosystem
 
 ## Service Packages
 
-### `dot/core`
+#### `dot/core`
 
 - the **core** package is the **core service, which handles consensus and message processing
 
-### `dot/network`
+#### `dot/network`
 
 - the **network** package is the **network service**, which handles peer-to-peer network interactions
 
-### `dot/rpc`
+#### `dot/rpc`
 
 - the **rpc** package is the **rpc service**, handles state interactions over an HTTP server
 
-### `dot/state`
+#### `dot/state`
 
 - the **state** package is the **rpc service**, handles chain storage and node state.
 
