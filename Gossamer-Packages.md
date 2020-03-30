@@ -18,7 +18,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
     - `lib/...` - _modular packages used to build nodes and other supporting tools_
 
-- **[Node Packages](#Node-Packages)**
+- **[Official Node Packages](#Official-Node-Packages)**
 
     - `node/...` - _default configuration values for individual node implementations_
 
@@ -106,7 +106,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - utilities for managing directories
 
-## Node Packages
+## Official Node Packages
 
 #### `node/gssmr`
 
