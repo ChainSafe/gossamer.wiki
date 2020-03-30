@@ -50,28 +50,54 @@ The remaining packages within the Gossamer repository can be used to build custo
 
 ## Library Packages
 
-- **lib/babe** - BABE implementation
+#### `lib/babe`
 
-- **lib/blocktree** - blocktree implementation
+- BABE implementation
 
-- **lib/common** - common types and functions
+#### `lib/blocktree`
 
-- **lib/crypto** - crypto keypair implementations
+- blocktree implementation
 
-- **lib/database** - generic database using badgerDB
+#### `lib/common`
 
-- **lib/grandpa** - GRANDPA implementation
+- common types and functions
 
-- **lib/keystore** - library for managing keystore
+#### `lib/crypto`
 
-- **lib/runtime** - WASM runtime integration using Wasmer
+- crypto keypair implementations
 
-- **lib/scale** - SCALE encoding and decoding
+#### `lib/database`
 
-- **lib/services** - common interface for node services
+- generic database using badgerDB
 
-- **lib/transaction** - library for transaction queue
+#### `lib/grandpa`
 
-- **lib/trie** - modified merkle-patricia trie implementation
+- GRANDPA implementation
 
-- **lib/utils** - utilities for managing directories
+#### `lib/keystore`
+
+- library for managing keystore
+
+#### `lib/runtime`
+
+- WASM runtime integration using Wasmer
+
+#### `lib/scale`
+
+- SCALE encoding and decoding
+
+#### `lib/services`
+
+- common interface for node services
+
+#### `lib/transaction`
+
+- library for transaction queue
+
+#### `lib/trie`
+
+- modified merkle-patricia trie implementation
+
+#### `lib/utils`
+
+- utilities for managing directories
