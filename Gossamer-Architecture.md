@@ -1,3 +1,5 @@
+_work in progress_
+
 ## Overview
 
 - [Nodes](#Nodes)
@@ -5,8 +7,6 @@
 - [Node Services](#Node-Services)
 
 - [Channels](#Channels)
-
-_work in progress_
 
 ## Nodes
 
