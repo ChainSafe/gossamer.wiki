@@ -21,7 +21,7 @@ The **node services** that make up the **dot** node:
 - [State Service](#State-Service)
 - [RPC Service](#RPC-Service)
 
-Each node service adheres to a common interface:
+Each **node service** adheres to a common interface:
 
 ```go=
 type Service interface {
@@ -30,7 +30,7 @@ type Service interface {
 }
 ```
 
-A node service whose `Start` method has not been called, can be discarded without consequence. All goroutines should start inside `Start`. All node services should terminate by calling `Stop`. 
+A **node service** whose `Start` method has not been called, can be discarded without consequence. All goroutines should start inside `Start`. All node services should terminate by calling `Stop`. 
 
 ### Core Service
 
