@@ -1,4 +1,4 @@
-Gossamer includes a base node implementation that implements the base protocol for the Polkadot ecosystem, which allows new node implementations to be built with as little effort as possible.
+Gossamer includes a **base node implementation** that implements the base protocol for the Polkadot ecosystem, which allows new node implementations to be built with as little effort as possible.
 
 ### base node implementation
 
