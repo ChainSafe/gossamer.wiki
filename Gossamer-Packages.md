@@ -12,7 +12,7 @@ Node implementation specific packages:
 
 - **ksmcc** - the `node/ksmcc` package containing the default configuration parameters for the **ksmcc** node implementation
 
-The remaining Gossamer packages can be divided into three types:
+The remaining Gossamer packages are modular and can be divided into three package types:
 
 - [Nodes](Nodes)
 
@@ -30,7 +30,7 @@ The remaining Gossamer packages can be divided into three types:
 
     - **state**
 
-- [Modules](#Modules)
+- [Service-Modules](#Service-Modules)
 
     - all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), codec logic (`lib/scale`), etc.
 
