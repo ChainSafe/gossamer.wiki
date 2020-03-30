@@ -24,7 +24,9 @@ All other packages within the Gossamer repository can be used to build custom no
 
 ## Service Packages
 
-- **dot/core** - handles consensus and message processing.
+- **dot/core**
+
+    - the core node service for the dot node implementation, handles consensus and message processing
 
 - **dot/network** - handles peer-to-peer network interactions.
 
