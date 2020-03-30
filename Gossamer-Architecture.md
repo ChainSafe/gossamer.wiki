@@ -1,5 +1,3 @@
-_work in progress_
-
 ## Overview
 
 - [Nodes](#Nodes)
