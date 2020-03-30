@@ -1,6 +1,6 @@
 Gossamer includes a **base node implementation** that implements the base protocol for the Polkadot ecosystem, which allows new node implementations to be built with as little effort as possible. All node implementations within the Gossamer repository are built with the **base node implementation**.
 
-### base node implementation
+### dot node implementation
 
 The **dot** node is the base node implementation; the **dot** node implements a shared base protocol for all blockchains within the Polkadot ecosystem. As the base node implementation, the **dot** node is not complete without a configuration file, genesis file, compiled runtime, and runtime imports.
 
