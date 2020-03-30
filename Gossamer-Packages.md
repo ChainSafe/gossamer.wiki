@@ -26,19 +26,27 @@ All other packages within the Gossamer repository can be used to build custom no
 
 ## Node Packages
 
-- **dot** - a base node implementation for all nodes operating within the Polkadot ecosystem
+- **`dot`**
+
+    - a base node implementation for all nodes operating within the Polkadot ecosystem
 
 ## Service Packages
 
-- **dot/core**
+- **`dot/core`**
 
     - the core node service for the dot node implementation, handles consensus and message processing
 
-- **dot/network** - handles peer-to-peer network interactions.
+- **`dot/network`**
 
-- **dot/rpc** - handles state interactions over an HTTP server.
+    - handles peer-to-peer network interactions.
 
-- **dot/state** - handles chain storage and node state.
+- **`dot/rpc`**
+
+    - handles state interactions over an HTTP server.
+
+- **`dot/state`**
+
+    - handles chain storage and node state.
 
 ## Library Packages
 
