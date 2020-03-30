@@ -34,7 +34,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - the **dot** package is the base node implementation for nodes within the Polkadot ecosystem
 
-### Node Service Packages
+## Node Service Packages
 
 #### `dot/core`
 
