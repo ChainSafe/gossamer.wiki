@@ -8,11 +8,11 @@ The following packages are specific to Gossamer or individual node implementatio
 
 - used to run node implementations
 
-- **`node/gssmr`**
+### `node/gssmr`
 
     - includes the default configuration parameters for the **gssmr** node implementation
 
-- **`node/ksmcc`**
+### `node/ksmcc`
 
     - includes the default configuration parameters for the **ksmcc** node implementation
 
@@ -26,25 +26,25 @@ All other packages within the Gossamer repository can be used to build custom no
 
 ## Node Packages
 
-- **`dot`**
+### `dot`
 
     - a base node implementation for all nodes operating within the Polkadot ecosystem
 
 ## Service Packages
 
-- **`dot/core`**
+### `dot/core`
 
     - the core node service for the dot node implementation, handles consensus and message processing
 
-- **`dot/network`**
+### `dot/network`
 
     - handles peer-to-peer network interactions.
 
-- **`dot/rpc`**
+### `dot/rpc`
 
     - handles state interactions over an HTTP server.
 
-- **`dot/state`**
+### `dot/state`
 
     - handles chain storage and node state.
 
