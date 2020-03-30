@@ -14,7 +14,7 @@ Node implementation specific packages:
 
 The remaining Gossamer packages are modular and can be divided into three package types:
 
-- [Base Nodes](Base Nodes)
+- [Base Nodes](#Base-Nodes)
 
     - **dot** - the `dot` package defines shared node logic for node implementations built with Gossamer (ie, `node/gssmr`, `node/ksmcc`, *your custom node*)
 
@@ -30,7 +30,7 @@ The remaining Gossamer packages are modular and can be divided into three packag
 
     - **state**
 
-- [Gossamer Modules](#Gossamer-Modules)
+- [Node Modules](#Node-Modules)
 
     - all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), codec logic (`lib/scale`), etc.
 
