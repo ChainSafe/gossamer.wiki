@@ -16,7 +16,7 @@ All other packages within the Gossamer repository can be used to build custom no
 
 - [Service Packages](#Service-Packages)
 
-- [Library-Packages](#Library-Packages)
+- [Library Packages](#Library-Packages)
 
 ## Node Packages
 
