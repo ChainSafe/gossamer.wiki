@@ -24,8 +24,6 @@ The remaining packages can be divided into three **modular package types**:
 
 ## Node Services
 
-The `dot` directory includes implementation specific service modules. Each node implementation built with Gossamer is built using "services" (ie, `node/core`, `node/network`, `node/state`, and `node/rpc`). Each of these node "services" are built using a common interface defined by the `lib/services` module.
-
 - The **core** package (`dot/core`) handles consensus and message processing.
 
 - The **network** package (`dot/network`) handles peer-to-peer network interactions.
@@ -34,13 +32,9 @@ The `dot` directory includes implementation specific service modules. Each node 
 
 - The **state** package (`dot/state`) handles chain storage and node state.
 
-- packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)
-
 ## Node Library
 
 - all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), codec logic (`lib/scale`), etc.
-
-The `lib` directory includes modular packages used to build services and other supporting tools. The modules within the `lib` directory can be used to build services that define each node implementation.
 
 | package                   | description |
 |-                          |-            |
@@ -57,12 +51,3 @@ The `lib` directory includes modular packages used to build services and other s
 | `lib/transaction`         | library for transaction queue |
 | `lib/trie`                | modified merkle-patricia trie implementation |
 | `lib/utils`               | utilities for managing directories |
-
-### Node Packages
-
-The `node` directory includes configuration files for each node implementation.
-
-| package           | description |
-|-                  |-            |
-| `node/gssmr`      | default configuration parameters for gssmr node |
-| `node/ksmcc`      | default configuration parameters for ksmcc node |
