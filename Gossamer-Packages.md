@@ -6,15 +6,15 @@ The following packages are specific to Gossamer or individual node implementatio
 
 ### `cmd/gossamer`
 
-- used to run node implementations
+the **cmd** package is used to run node implementations
 
 ### `node/gssmr`
 
-    - includes the default configuration parameters for the **gssmr** node implementation
+the **gssmr** package includes the default configuration parameters for the **gssmr** node implementation
 
 ### `node/ksmcc`
 
-    - includes the default configuration parameters for the **ksmcc** node implementation
+the **ksmcc** package includes the default configuration parameters for the **ksmcc** node implementation
 
 All other packages within the Gossamer repository can be used to build custom node services and custom node implementations, which can be categorized into **three package types**:
 
