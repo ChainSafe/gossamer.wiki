@@ -22,13 +22,13 @@ The packages within the Gossamer repository can be categorized into **five packa
 
     - `node/...` - _default configuration values for individual node implementations_
 
-### Command Packages
+## Command Packages
 
 #### `cmd/gossaamer`
 
 - the **gossamer** package is used to run nodes within the Gossamer repository
 
-### Base Node Package
+## Base Node Package
 
 #### `dot`
 
@@ -106,7 +106,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - utilities for managing directories
 
-### Node Packages
+## Node Packages
 
 #### `node/gssmr`
 
