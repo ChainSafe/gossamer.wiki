@@ -2,7 +2,7 @@ Gossamer is a ***"a modular blockchain framework"*** used to build and run node 
 
 Gossamer includes a **host node implementation**, which acts as the base node implementation from which all other node implementations are built.
 
-- The ***simplest*** use of the framework is using the **host node implementation** with a custom configuration file (see [Get Started](Get-Started) and [Configuration](Configuration)).
+- ***simplest*** - use the **host node implementation** with a custom configuration file (see [Get Started](Get-Started) and [Configuration](Configuration)).
 
 - The ***more advanced*** use of the framework is using **host node implementation** with a compiled runtime and custom runtime imports (see [Importing a Runtime (STF)](Importing-a-Runtime-(STF))). 
 
