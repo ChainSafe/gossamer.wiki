@@ -22,7 +22,6 @@ The packages within the Gossamer repository can be categorized into **five packa
 
     - `node/...` - _default configuration values for individual node implementations_
 
-
 ## CLI Packages
 
 #### `cmd/gossaamer`
