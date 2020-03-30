@@ -16,7 +16,7 @@ The following packages are specific to Gossamer or individual node implementatio
 
 - the **ksmcc** package includes the default configuration parameters for the **ksmcc** node implementation
 
-All other packages within the Gossamer repository can be used to build custom node services and custom node implementations, which can be categorized into **three package types**:
+The remaining packages within the Gossamer repository can be used to build custom node services and custom node implementations, which can be categorized into **three package types**:
 
 - [Node Packages](#Node-Packages)
 
