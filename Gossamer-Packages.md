@@ -10,7 +10,7 @@ Gossamer specific packages:
 
 - **ksmcc** - the `node/ksmcc` package containing the default configuration parameters for the **ksmcc** node implementation
 
-The remaining packages can be divided into **three package types**:
+The remaining packages fall within three categories:
 
 - [Base Nodes](#Base-Nodes)
 
