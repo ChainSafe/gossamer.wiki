@@ -12,7 +12,7 @@ The following packages are specific to Gossamer and official node implementation
 
 - **dot** - defines shared node logic for node implementations built with Gossamer
 
-All other packages within the Gossamer repository can be used to build custom node services and custom node implementations, which can be categorized into **three package types**:
+All other packages within the Gossamer repository can be used to build custom node services and custom node implementations, which can be categorized into **two package types**:
 
 - [Service Packages](#Service-Packages)
 
