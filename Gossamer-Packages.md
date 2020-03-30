@@ -10,7 +10,7 @@ The following packages are specific to Gossamer and official gossamer node imple
 
 - **node/ksmcc** - includes the default configuration parameters for the **ksmcc** node implementation
 
-The remaining packages can be used to build custom node services and node implementations and can be categorized into **three package types**:
+All other packages within the Gossamer repository can be used to build custom node services and node implementations. We can be categorize the remaining packages into **three package types**:
 
 - [Node Packages](#Node-Packages)
 
