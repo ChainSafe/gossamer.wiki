@@ -14,7 +14,7 @@ The **ksmcc** node is an official node implementation for the ***Kusama Network*
 
 ### Custom Node Implementations
 
-Check out [Gossamer Framework](Gossamer-Framework) to learn how to build custom node implementations.
+Check out [Gossamer Framework](Gossamer-Framework) for information about custom node implementations.
 
 ## Node Services
 
