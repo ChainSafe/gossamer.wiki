@@ -10,19 +10,19 @@ Gossamer specific packages:
 
 - **ksmcc** - the `node/ksmcc` package containing the default configuration parameters for the **ksmcc** node implementation
 
-The remaining packages fall within three categories:
+The remaining packages can be used to build custom node services and node implementations and can be categorized into **three package types**:
 
-- [Base Nodes](#Base-Nodes)
+- [Node Packages](#Node-Packages)
 
-- [Node Services](#Node-Services)
+- [Service Packages](#Service-Packages)
 
-- [Node Library](#Node-Library)
+- [Library-Packages](#Library-Packages)
 
-## Base Nodes
+## Node Packages
 
 - **dot** - the `dot` package defines shared node logic for node implementations built with Gossamer (ie, `node/gssmr`, `node/ksmcc`, *your custom node*)
 
-## Node Services
+## Service Packages
 
 - The **core** package (`dot/core`) handles consensus and message processing.
 
@@ -32,7 +32,7 @@ The remaining packages fall within three categories:
 
 - The **state** package (`dot/state`) handles chain storage and node state.
 
-## Node Library
+## Library Packages
 
 - all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), codec logic (`lib/scale`), etc.
 
