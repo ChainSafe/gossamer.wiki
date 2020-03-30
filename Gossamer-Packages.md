@@ -24,13 +24,13 @@ All other packages within the Gossamer repository can be used to build custom no
 
 ## Service Packages
 
-- The **core** package (`dot/core`) handles consensus and message processing.
+- **dot/core** - handles consensus and message processing.
 
-- The **network** package (`dot/network`) handles peer-to-peer network interactions.
+- **dot/network** - handles peer-to-peer network interactions.
 
-- The **rpc** package (`dot/rpc`) handles state interactions over an HTTP server.
+- **dot/rpc** - handles state interactions over an HTTP server.
 
-- The **state** package (`dot/state`) handles chain storage and node state.
+- **dot/state** - handles chain storage and node state.
 
 ## Library Packages
 
