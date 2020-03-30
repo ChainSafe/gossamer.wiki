@@ -16,7 +16,7 @@ The following packages are static packages specific to individual node implement
 
 The remaining packages within the Gossamer repository can be used to build and run custom node services and custom node implementations, which can be categorized into **four package types**:
 
-- [CLI Packages](#CLI-Packages) - command-line tools for running nodes and other services
+- [Command Packages](#Command-Packages) - command-line tools for running nodes and other services
 
 - [Node Packages](#Node-Packages) - node implementation packages (base node implementations)
 
@@ -24,7 +24,7 @@ The remaining packages within the Gossamer repository can be used to build and r
 
 - [Library Packages](#Library-Packages) - modular packages used to build nodes and node services
 
-### CLI Packages
+### Command Packages
 
 #### `gossaamer`
 
