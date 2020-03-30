@@ -49,5 +49,5 @@ initialize kusama node:
 
 start kusama node:
 ```
-./bin/gossamer --node lsmcc --key alice
+./bin/gossamer --node ksmcc --key alice
 ```
