@@ -109,8 +109,6 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 ## Node Packages
 
-The following packages are static packages specific to individual node implementations:
-
 #### `node/gssmr`
 
 - the **gssmr** package includes the default configuration parameters for the **gssmr** node implementation
