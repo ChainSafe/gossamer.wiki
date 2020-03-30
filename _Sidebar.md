@@ -10,7 +10,7 @@
 
     - [Gossamer Framework](Gossamer-Framework)
     - [Importing a Runtime (STF)](Importing-a-Runtime-(STF))
-    - [Polkadot Node Implementation](Polkadot-Node-Implementation)
+    - [Base Node Implementation](Base-Node-Implementation)
     - [Gossamer Packages](Gossamer-Packages)
 
 - **[Resources](Resources)**
