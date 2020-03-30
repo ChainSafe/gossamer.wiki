@@ -16,23 +16,10 @@ The remaining Gossamer packages are modular and can be divided into three packag
 
 - [Base Nodes](#Base-Nodes)
 
-    - **dot** - the `dot` package defines shared node logic for node implementations built with Gossamer (ie, `node/gssmr`, `node/ksmcc`, *your custom node*)
-
 - [Node Services](#Node-Services)
-
-    - packages that define the node services being orchestrated by the `dot` package (`dot/core`, `dot/network`, `dot/rpc`, `dot/state`)
-
-    - **core**
-
-    - **network**
-
-    - **rpc**
-
-    - **state**
 
 - [Node Modules](#Node-Modules)
 
-    - all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), codec logic (`lib/scale`), etc.
 
 ### Command Package
 
