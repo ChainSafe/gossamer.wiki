@@ -1,7 +1,5 @@
 Gossamer is a ***"a modular blockchain framework"***; it was designed with a package architecture that makes it possible for developers to reuse Gossamer packages to build and run custom node services, node implementations, and other supporting tools and services.
 
-## Packages
-
 The packages within the Gossamer repository can be categorized into **five package types**:
 
 - [CLI Packages](#CLI-Packages) - `cmd/...`
@@ -25,7 +23,7 @@ The packages within the Gossamer repository can be categorized into **five packa
     - _default configuration values for individual node implementations_
 
 
-### CLI Packages
+## CLI Packages
 
 #### `cmd/gossaamer`
 
@@ -37,7 +35,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - the **dot** package is the base node implementation for all nodes operating within the Polkadot ecosystem
 
-### Service Packages
+## Service Packages
 
 #### `dot/core`
 
@@ -55,7 +53,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - the **state** package is the **state service**, which handles chain storage and node state
 
-### Library Packages
+## Library Packages
 
 #### `lib/babe`
 
@@ -109,7 +107,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - utilities for managing directories
 
-### Node Packages
+## Node Packages
 
 #### `node/gssmr`
 
