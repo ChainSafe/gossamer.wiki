@@ -22,19 +22,19 @@ The packages within the Gossamer repository can be categorized into **five packa
 
     - `node/...` - _default configuration values for individual node implementations_
 
-## Command Packages
+### Command Packages
 
 #### `cmd/gossaamer`
 
 - the **gossamer** package is used to run nodes within the Gossamer repository
 
-## Base Node Package
+### Base Node Package
 
 #### `dot`
 
 - the **dot** package is the base node implementation for nodes within the Polkadot ecosystem
 
-## Service Packages
+### Node Service Packages
 
 #### `dot/core`
 
@@ -106,7 +106,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - utilities for managing directories
 
-## Node Packages
+### Node Packages
 
 #### `node/gssmr`
 
