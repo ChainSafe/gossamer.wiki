@@ -34,20 +34,28 @@ All other packages within the Gossamer repository can be used to build custom no
 
 ## Library Packages
 
-- all other packages used to build node services and other supporting tools, including consensus logic (`lib/babe`, `lib/grandpa`), codec logic (`lib/scale`), etc.
+- **lib/babe** - BABE implementation
 
-| package                   | description |
-|-                          |-            |
-| `lib/babe`                | BABE implementation |
-| `lib/blocktree`           | blocktree implementation |
-| `lib/common`              | common types and functions |
-| `lib/crypto`              | crypto keypair implementations |
-| `lib/database`            | generic database using badgerDB |
-| `lib/grandpa`             | GRANDPA implementation |
-| `lib/keystore`            | library for managing keystore |
-| `lib/runtime`             | WASM runtime integration using Wasmer |
-| `lib/scale`               | SCALE encoding and decoding |
-| `lib/services`            | common interface for node services |
-| `lib/transaction`         | library for transaction queue |
-| `lib/trie`                | modified merkle-patricia trie implementation |
-| `lib/utils`               | utilities for managing directories |
+- **lib/blocktree** - blocktree implementation
+
+- **lib/common** - common types and functions
+
+- **lib/crypto** - crypto keypair implementations
+
+- **lib/database - generic database using badgerDB
+
+- **lib/grandpa** - GRANDPA implementation
+
+- **lib/keystore** - library for managing keystore
+
+- **lib/runtime** - WASM runtime integration using Wasmer
+
+- **lib/scale** - SCALE encoding and decoding
+
+- **lib/services** - common interface for node services
+
+- **lib/transaction** - library for transaction queue
+
+- **lib/trie** - modified merkle-patricia trie implementation
+
+- **lib/utils** - utilities for managing directories
