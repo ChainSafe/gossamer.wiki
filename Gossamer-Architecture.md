@@ -6,6 +6,8 @@
 
 - [Channels](#Channels)
 
+_work in progress_
+
 ## Nodes
 
 Gossamer includes a base node implementation that implements the base protocol for the Polkadot ecosystem, which allows new node implementations to be built with as little effort as possible.
