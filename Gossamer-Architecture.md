@@ -18,7 +18,7 @@ See [Gossamer Framework](Gossamer-Framework) for more information about building
 
 ## Node Services
 
-The **node services** that make up the host node implementation:
+The **node services** that make up the **host node implementation**:
 
 - [Core Service](#Core-Service)
 - [Network Service](#Network-Service)
