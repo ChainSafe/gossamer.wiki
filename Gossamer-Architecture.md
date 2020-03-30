@@ -14,7 +14,7 @@ The **ksmcc** node is an official node implementation for the ***Kusama Network*
 
 ## Node Services
 
-The **node services** that make up the **dot** node (aka, the **host node implementation**):
+The **node services** that make up the **dot** node:
 
 - [Core Service](#Core-Service)
 - [Network Service](#Network-Service)
