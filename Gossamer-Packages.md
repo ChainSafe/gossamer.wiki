@@ -28,7 +28,7 @@ The remaining packages within the Gossamer repository can be used to build and r
 
 #### `gossaamer`
 
-- the **gossamer** package is used to run node implementations within the Gossamer repository
+- the **gossamer** package is used to run nodes within the Gossamer repository
 
 ### Node Packages
 
