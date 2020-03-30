@@ -2,7 +2,7 @@
 
 - [Node Services](#Node-Services)
 
-- [Node Channels](#Node-Channels)
+- [Channels](#Channels)
 
 <br/>
 
@@ -111,7 +111,7 @@ The **RPC service** is an implementation of the RPC server.
 
 _work in progress_
 
-## Node Channels
+## Channels
 
 _work in progress_
 
