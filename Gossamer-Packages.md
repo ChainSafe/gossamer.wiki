@@ -4,11 +4,11 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - [CLI Packages](#CLI-Packages) - _command-line packages used to run nodes and other services_
 
-- [Base Node Packages](#Base-Node-Packages) - _node implementation packages (base node implementations)_
+- [Base Packages](#Base-Packages) - _node implementation packages (base node implementations)_
 
-- [Node Config Packages](#Node-Config-Packages) - _default configuration values for individual node implementations_
+- [Node Packages](#Node-Packages) - _default configuration values for individual node implementations_
 
-- [node-Service Packages](#Node-Service-Packages) - _node service packages associated with a base node implementation_
+- [Node Service Packages](#Node-Service-Packages) - _node service packages associated with a base node implementation_
 
 - [Library Packages](#Library-Packages) - _packages used to build node services and other supporting tools_
 
