@@ -30,9 +30,9 @@ type Service interface {
 }
 ```
 
-- All goroutines should start inside `Start`.
-- All **node services** should terminate by calling `Stop`. 
-- A **node service** whose `Start` method has not been called can be discarded.
+- All goroutines should start inside `Start`
+- All services should terminate upon calling `Stop`
+- A service whose `Start` method has not been called can be discarded
 
 ### Core Service
 
