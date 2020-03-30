@@ -103,7 +103,7 @@ The **RPC service** is an implementation of the RPC server.
 
 _work in progress_
 
-## Channels
+## Node Channels
 
 _work in progress_
 
