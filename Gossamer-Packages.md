@@ -2,23 +2,23 @@ Gossamer is a ***"a modular blockchain framework"***; it was designed with a pac
 
 The packages within the Gossamer repository can be categorized into **five package types**:
 
-- [CLI Packages](#CLI-Packages)
+- **[CLI Packages](#CLI-Packages)**
 
     - `cmd/...` - _command-line packages used to run nodes and other services_
 
-- [Base Packages](#Base-Packages)
+- **[Base Packages](#Base-Packages)**
 
     - `dot/.` - _node implementation packages (base node implementations)_
 
-- [Service Packages](#Service-Packages)
+- **[Service Packages](#Service-Packages)**
 
     - `dot/...` - _node service packages associated with a base node implementation_
 
-- [Library Packages](#Library-Packages)
+- **[Library Packages](#Library-Packages)**
 
     - `lib/...` - _packages used to build node services and other supporting tools_
 
-- [Node Packages](#Node-Packages)
+- **[Node Packages](#Node-Packages)**
 
     - `node/...` - _default configuration values for individual node implementations_
 
