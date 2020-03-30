@@ -4,7 +4,7 @@ Gossamer includes a **host node implementation** that implements the base protoc
 
 #### Host Node Implementation
 
-The **dot** node is the **host node implementation**; it implements a shared base protocol for blockchains within the Polkadot ecosystem. As the base node, the **dot** node is not complete without a configuration file, genesis file, compiled runtime, and runtime imports.
+The **dot** node is the **host node implementation**; it implements a shared base protocol for blockchains within the Polkadot ecosystem. The **dot** node is not complete without a configuration file, genesis file, compiled runtime, and runtime imports.
 
 #### Official Node Implementations
 
