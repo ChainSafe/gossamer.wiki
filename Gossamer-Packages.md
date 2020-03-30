@@ -42,7 +42,7 @@ All other packages within the Gossamer repository can be used to build custom no
 
 - **lib/crypto** - crypto keypair implementations
 
-- **lib/database - generic database using badgerDB
+- **lib/database** - generic database using badgerDB
 
 - **lib/grandpa** - GRANDPA implementation
 
