@@ -6,7 +6,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
     - `cmd/...` - _command-line tools for running nodes and other services_
 
-- **[Base Node Package](#Base-Node-Package)**
+- **[Host Node Package](#Host-Node-Package)**
 
     - `dot/.` - _the base node implementation_
 
@@ -28,7 +28,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - the **gossamer** package is used to run nodes within the Gossamer repository
 
-## Base Node Package
+## Host Node Package
 
 #### `dot`
 
