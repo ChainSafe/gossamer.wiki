@@ -14,7 +14,7 @@ All other packages within the Gossamer repository can be used to build custom no
 
 - [Node Packages](#Node-Packages)
 
-- [Service Packages](#Service-Packages)
+- [Node Service Packages](#Node-Service-Packages)
 
 - [Library Packages](#Library-Packages)
 
@@ -22,7 +22,7 @@ All other packages within the Gossamer repository can be used to build custom no
 
 - **dot** - defines shared node logic for node implementations built with Gossamer
 
-## Service Packages
+## Node Service Packages
 
 - **dot/core** - handles consensus and message processing.
 
