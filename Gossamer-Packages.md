@@ -4,9 +4,9 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - [Command Packages](#Command-Packages) - _command-line packages used to run nodes and other services_
 
-- [Config Packages](#Config-Packages) - _default configuration values for individual node implementations_
-
 - [Node Packages](#Node-Packages) - _node implementation packages (base node implementations)_
+
+- [Node Config Packages](#Node-Config-Packages) - _default configuration values for individual node implementations_
 
 - [Node Service Packages](#Node-Service-Packages) - _node service packages associated with a base node implementation_
 
@@ -24,7 +24,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - the **dot** package is the base node implementation for all nodes operating within the Polkadot ecosystem
 
-## Config Packages
+## Node Config Packages
 
 The following packages are static packages specific to individual node implementations:
 
@@ -36,7 +36,7 @@ The following packages are static packages specific to individual node implement
 
 - the **ksmcc** package includes the default configuration parameters for the **ksmcc** node implementation
 
-## Service Packages
+## Node Service Packages
 
 #### `dot/core`
 
