@@ -4,13 +4,13 @@ Gossamer is an implementation of the Polkadot Host, which is described as "a mod
 
 The following packages are specific to Gossamer and official node implementations:
 
-- **cmd** - the `cmd/gossamer` package is used to run node implementations
+- **cmd/gossamer** - used to run node implementations
 
-- **gssmr** - the `node/gssmr` package containing the default configuration parameters for the **gssmr** node implementation
+- **node/gssmr** - includes the default configuration parameters for the **gssmr** node implementation
 
-- **ksmcc** - the `node/ksmcc` package containing the default configuration parameters for the **ksmcc** node implementation
+- **node/ksmcc** - includes the default configuration parameters for the **ksmcc** node implementation
 
-- **tests** - the `tests` package is a collection of integration tests
+- **tests** - a collection of integration tests
 
 The remaining packages can be used to build custom node services and node implementations and can be categorized into **three package types**:
 
