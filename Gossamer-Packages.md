@@ -18,13 +18,13 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - the **gossamer** package is used to run nodes within the Gossamer repository
 
-### Node Packages
+## Node Packages
 
 #### `dot`
 
 - the **dot** package is the base node implementation for all nodes operating within the Polkadot ecosystem
 
-### Config Packages
+## Config Packages
 
 The following packages are static packages specific to individual node implementations:
 
@@ -36,7 +36,7 @@ The following packages are static packages specific to individual node implement
 
 - the **ksmcc** package includes the default configuration parameters for the **ksmcc** node implementation
 
-### Service Packages
+## Service Packages
 
 #### `dot/core`
 
@@ -54,7 +54,7 @@ The following packages are static packages specific to individual node implement
 
 - the **state** package is the **state service**, which handles chain storage and node state
 
-### Library Packages
+## Library Packages
 
 #### `lib/babe`
 
