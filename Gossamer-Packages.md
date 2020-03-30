@@ -20,7 +20,7 @@ The following packages are specific to Gossamer or individual node implementatio
 
 The remaining packages within the Gossamer repository can be used to build custom node services and custom node implementations, which can be categorized into **three package types**:
 
-- [Node Packages](#Node-Packages) - node implementation packages (the base node implementation)
+- [Node Packages](#Node-Packages) - node implementation packages (base node implementations)
 
 - [Service Packages](#Service-Packages) - node service packages associated with a base node implementation
 
