@@ -10,7 +10,7 @@
 
     - [Gossamer Framework](Gossamer-Framework)
     - [Importing a Runtime (STF)](Importing-a-Runtime-(STF))
-    - [Host Node Architecture](Host-Node-Architecture)
+    - [Base Node Architecture](Base-Node-Architecture)
     - [Gossamer Packages](Gossamer-Packages)
 
 - **[Resources](Resources)**
