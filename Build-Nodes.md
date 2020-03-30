@@ -2,6 +2,6 @@
 
 - [Importing a Runtime (STF)](Importing-a-Runtime-(STF))
 
-- [Gossamer Architecture](Gossamer-Architecture)
+- [Base Node Implementation](Base-Node-Implementation)
 
 - [Gossamer Packages](Gossamer-Packages)
