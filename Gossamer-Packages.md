@@ -14,11 +14,11 @@ The packages within the Gossamer repository can be categorized into **five packa
 
     - `dot/...` - _the node services for the host node implementation_
 
-- **[General Library Packages](#General-Library-Packages)**
+- **[Library Packages](#Library-Packages)**
 
     - `lib/...` - _modular packages used to build nodes and other supporting tools_
 
-- **[Official Node Packages](#Official-Node-Packages)**
+- **[Node Packages](#Node-Packages)**
 
     - `node/...` - _default configuration values for individual node implementations_
 
@@ -52,7 +52,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - the **state** package is the **state service**, which handles chain storage and node state
 
-## General Library Packages
+## Library Packages
 
 #### `lib/babe`
 
@@ -106,7 +106,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - utilities for managing directories
 
-## Official Node Packages
+## Node Packages
 
 #### `node/gssmr`
 
