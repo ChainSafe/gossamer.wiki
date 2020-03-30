@@ -9,8 +9,8 @@
 - **[Build Nodes](Build-Nodes)**
 
     - [Gossamer Framework](Gossamer-Framework)
-    - [Importing a Runtime  (STF)](Importing-a-Runtime-(STF))
-    - [Gossamer Architecture](Gossamer-Architecture)
+    - [Import Runtime (STF)](Import-Runtime-(STF))
+    - [Node Architecture](Node-Architecture)
     - [Gossamer Packages](Gossamer-Packages)
 
 - **[Resources](Resources)**
