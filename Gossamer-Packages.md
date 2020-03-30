@@ -1,7 +1,5 @@
 Gossamer is an implementation of the Polkadot Host, which is a ***"a modular blockchain framework"***; it was designed with a package architecture that makes it possible for developers to reuse Gossamer packages to build custom node services and node implementations.
 
-## Internal Packages
-
 The following packages are specific to Gossamer or individual node implementations:
 
 #### `cmd/gossamer`
@@ -15,8 +13,6 @@ The following packages are specific to Gossamer or individual node implementatio
 #### `node/ksmcc`
 
 - the **ksmcc** package includes the default configuration parameters for the **ksmcc** node implementation
-
-## Modular Packages
 
 The remaining packages within the Gossamer repository can be used to build custom node services and custom node implementations, which can be categorized into **three package types**:
 
