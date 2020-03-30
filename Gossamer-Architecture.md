@@ -1,10 +1,10 @@
+## Overview
+
 - [Nodes](#Nodes)
 
 - [Node Services](#Node-Services)
 
 - [Channels](#Channels)
-
-<br/>
 
 ## Nodes
 
