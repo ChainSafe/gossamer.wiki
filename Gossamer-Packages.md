@@ -4,19 +4,19 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - **[Command Packages](#Command-Packages)**
 
-    - `cmd/...` - _command-line packages used to run nodes and other services_
+    - `cmd/...` - _command-line tools for running nodes and other services_
 
 - **[Base Node Package](#Base-Node-Package)**
 
-    - `dot/.` - _base node implementation package_
+    - `dot/.` - _the base node implementation_
 
 - **[Node Service Packages](#Node-Service-Packages)**
 
-    - `dot/...` - _node service packages for the base node implementation_
+    - `dot/...` - _the node services for the base node implementation_
 
 - **[Library Packages](#Library-Packages)**
 
-    - `lib/...` - _packages used to build node services and other supporting tools_
+    - `lib/...` - _modular packages used to build nodes and other supporting tools_
 
 - **[Node Packages](#Node-Packages)**
 
