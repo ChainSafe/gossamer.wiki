@@ -1,8 +1,8 @@
-Gossamer is a ***"a modular blockchain framework"***; it was designed with a package architecture that makes it possible for developers to reuse Gossamer packages to build and run custom node services, node implementations,. and other supporting services.
+Gossamer is a ***"a modular blockchain framework"***; it was designed with a package architecture that makes it possible for developers to reuse Gossamer packages to build and run custom node services, node implementations, and other supporting tools and services.
 
 The packages within the Gossamer repository can be categorized into **five package types**:
 
-- [CLI Packages](#CLI-Packages) - command-line packages for running nodes and other supporting services
+- [CLI Packages](#CLI-Packages) - command-line packages used to run nodes and other services
 
 - [Node Packages](#Node-Packages) - node implementation packages (base node implementations)
 
