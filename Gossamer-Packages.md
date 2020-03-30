@@ -24,7 +24,7 @@ The remaining packages within the Gossamer repository can be used to build custo
 
 - [Service Packages](#Service-Packages) - node service packages associated with a base node implementation
 
-- [Library Packages](#Library-Packages) - modules for babe, grandpa, scale, etc.
+- [Library Packages](#Library-Packages) - modules for building node services, node implementations, and other supporting tools
 
 ### Node Packages
 
