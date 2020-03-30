@@ -26,7 +26,7 @@ The remaining packages within the Gossamer repository can be used to build and r
 
 ### Command Packages
 
-#### `gossaamer`
+#### `cmd/gossaamer`
 
 - the **gossamer** package is used to run nodes within the Gossamer repository
 
