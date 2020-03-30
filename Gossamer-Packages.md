@@ -29,7 +29,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - the **gossamer** package is used to run nodes within the Gossamer repository
 
-### Base Packages
+## Base Packages
 
 #### `dot`
 
