@@ -44,11 +44,11 @@ The remaining packages within the Gossamer repository can be used to build custo
 
 #### `dot/rpc`
 
-- the **rpc** package is the **rpc service**, handles state interactions over an HTTP server
+- the **rpc** package is the **rpc service**, which handles state interactions over an HTTP server
 
 #### `dot/state`
 
-- the **state** package is the **state service**, handles chain storage and node state.
+- the **state** package is the **state service**, which handles chain storage and node state
 
 ### Library Packages
 
