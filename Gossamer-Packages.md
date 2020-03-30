@@ -14,11 +14,11 @@ The packages within the Gossamer repository can be categorized into **five packa
 
     - _default configuration values for individual node implementations_
 
-- [Node Service Packages](#Node-Service-Packages) `dot/...`
+- [Node Service Packages](#Node-Service-Packages) - `dot/...`
 
     - _node service packages associated with a base node implementation_
 
-- [Library Packages](#Library-Packages) `lib/...`
+- [Library Packages](#Library-Packages) - `lib/...`
 
     - _packages used to build node services and other supporting tools_
 
