@@ -38,19 +38,19 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 #### `dot/core`
 
-- the **core** package is the **core service**, which handles consensus and message processing
+- the **core** package implements the **core service**, which handles consensus and message processing
 
 #### `dot/network`
 
-- the **network** package is the **network service**, which handles peer-to-peer network interactions
+- the **network** package implements the **network service**, which handles peer-to-peer network interactions
 
 #### `dot/rpc`
 
-- the **rpc** package is the **rpc service**, which handles state interactions over an HTTP server
+- the **rpc** package implements the **rpc service**, which handles state interactions over an HTTP server
 
 #### `dot/state`
 
-- the **state** package is the **state service**, which handles chain storage and node state
+- the **state** package implements the **state service**, which handles chain storage and node state
 
 ## Library Packages
 
