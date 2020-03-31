@@ -8,7 +8,7 @@ Gossamer packages can be categorized into **five package types**:
 
 - **[Host Node Packages](#Host-Node-Packages)**
 
-    - `dot/...` - _the host node implementation package and node service packages_
+    - `dot/...` - _the host node package and host node service packages_
 
 - **[Node Module Packages](#Node-Module-Packages)**
 
