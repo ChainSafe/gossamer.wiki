@@ -42,6 +42,7 @@ Gossamer packages can be categorized into **five package types**:
 
     - only the **core package** writes to block state
     - only the **core package** writes to storage state
+    - the **core package** only reads from network state
 
 #### `dot/network`
 
