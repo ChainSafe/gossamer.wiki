@@ -8,11 +8,7 @@ Gossamer packages can be categorized into **five package types**:
 
 - **[Host Node Packages](#Host-Node-Packages)**
 
-    - `dot/.` - _the one and only host node implementation package_
-
-- **[Node Service Packages](#Node-Service-Packages)**
-
-    - `dot/...` - _node service packages for the host node implementation_
+    - `dot/...` - _the host node and host node service packages_
 
 - **[Library Packages](#Library-Packages)**
 
@@ -33,8 +29,6 @@ Gossamer packages can be categorized into **five package types**:
 #### `dot`
 
 - The **dot package** implements the shared base protocol for all node implementations operating within the Polkadot ecosystem. The **dot package** implements the [Host Node](Gossamer-Architecture#host-node); it is the base node implementation for all [Official Nodes](Gossamer-Architecture#official-nodes) and [Custom Nodes](Gossamer-Architecture#custom-nodes) built with Gossamer.
-
-## Node Service Packages
 
 #### `dot/core`
 
