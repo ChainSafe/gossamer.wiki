@@ -26,27 +26,27 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 #### `cmd/gossaamer`
 
-- the **gossamer package** is used to run nodes built with Gossamer
+- The **gossamer package** is used to run nodes built with Gossamer.
 
 ## Host Node Package
 
 #### `dot`
 
-- the **dot package** implements the shared base protocol for all node implementations
+- The **dot package** implements the shared base protocol for all node implementations.
 
 ## Node Service Packages
 
 #### `dot/core`
 
-- the **core package** implements the [Core Service](Gossamer-Architecture#Core-Service), which is responsible for block production and finalization (consensus) and processing messages received from the [Network Service](Gossamer-Architecture#Network-Service)
+- The **core package** implements the [Core Service](Gossamer-Architecture#Core-Service), which is responsible for block production and finalization (consensus) and processing messages received from the [Network Service](Gossamer-Architecture#Network-Service).
 
 #### `dot/network`
 
-- the **network package** implements the [Network Service](Gossamer-Architecture#Network-Service), which handles peer-to-peer network interactions
+- The **network package** implements the [Network Service](Gossamer-Architecture#Network-Service), which is responsible for coordinating network host and peer interactions. It manages peer connections, receives and parses messages from connected peers and handles each message based on its type.
 
 #### `dot/rpc`
 
-- the **rpc package** implements the [RPC Service](Gossamer-Architecture#RPC-Service), which handles state interactions over an HTTP server
+- The **rpc package** implements the [RPC Service](Gossamer-Architecture#RPC-Service), which handles state interactions over an HTTP server
 
 #### `dot/state`
 
