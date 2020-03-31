@@ -110,8 +110,8 @@ Gossamer packages can be categorized into **five package types**:
 
 #### `node/gssmr`
 
-- The **gssmr** package includes configuration defaults for the **gssmr** node implementation and represents an official node implementation for the Gossamer Testnet (see [Official Nodes](Gossamer-Architecture#official-nodes).
+- The **gssmr** package includes configuration defaults for the **gssmr** node implementation - an official node implementation for the Gossamer Testnet (see [Official Nodes](Gossamer-Architecture#official-nodes)).
 
 #### `node/ksmcc`
 
-- The **ksmcc** package includes configuration defaults for the **ksmcc** node implementation and represents an official node implementation for the Kusama Network (see [Official Nodes](Gossamer-Architecture#official-nodes).
+- The **ksmcc** package includes configuration defaults for the **ksmcc** node implementation - an official node implementation for the Kusama Network (see [Official Nodes](Gossamer-Architecture#official-nodes)).
