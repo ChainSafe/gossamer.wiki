@@ -22,8 +22,8 @@ The **node services** are the main components of the **host node**:
 
 - [Core Service](#Core-Service)
 - [Network Service](#Network-Service)
-- [State Service](#State-Service)
 - [RPC Service](#RPC-Service)
+- [State Service](#State-Service)
 
 Each **node service** adheres to a common interface:
 
@@ -97,15 +97,15 @@ type syncer struct {
 }
 ```
 
-### State Service
-
-The **state service** is the source of truth for all chain and node state.
-
-_work in progress_
-
 ### RPC Service
 
 The **RPC service** is an implementation of the RPC server.
+
+_work in progress_
+
+### State Service
+
+The **state service** is the source of truth for all chain and node state.
 
 _work in progress_
 
