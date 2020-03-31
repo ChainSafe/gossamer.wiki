@@ -38,19 +38,19 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 #### `dot/core`
 
-- The **core package** implements the [Core Service](Gossamer-Architecture#Core-Service), which is responsible for block production and finalization (consensus) and processing messages received from the [Network Service](Gossamer-Architecture#Network-Service).
+- The **core package** implements the [Core Service](Gossamer-Architecture#Core-Service) -  responsible for block production and finalization (consensus) and processing messages received from the [Network Service](Gossamer-Architecture#Network-Service).
 
 #### `dot/network`
 
-- The **network package** implements the [Network Service](Gossamer-Architecture#Network-Service), which is responsible for coordinating network host and peer interactions. It manages peer connections, receives and parses messages from connected peers and handles each message based on its type.
+- The **network package** implements the [Network Service](Gossamer-Architecture#Network-Service) - responsible for coordinating network host and peer interactions. It manages peer connections, receives and parses messages from connected peers and handles each message based on its type.
 
 #### `dot/rpc`
 
-- The **rpc package** implements the [RPC Service](Gossamer-Architecture#RPC-Service), which is an implementation of the RPC server that handles state interactions over an HTTP server.
+- The **rpc package** implements the [RPC Service](Gossamer-Architecture#RPC-Service) - an implementation of the RPC server that handles state interactions over an HTTP server.
 
 #### `dot/state`
 
-- the **state** package implements the [State Service](Gossamer-Architecture#State-Service), which handles chain storage and node state
+- The **state** package implements the [State Service](Gossamer-Architecture#State-Service) - the source of truth for all chain and node statehandles chain storage and node state.
 
 ## Library Packages
 
