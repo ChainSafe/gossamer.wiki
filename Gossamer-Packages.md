@@ -16,7 +16,7 @@ Gossamer packages can be categorized into **five package types**:
 
 - **[Library Packages](#Library-Packages)**
 
-    - `lib/...` - _modular packages used to build nodes and other services_
+    - `lib/...` - _modular packages for building nodes and other services_
 
 - **[Node Packages](#Node-Packages)**
 
