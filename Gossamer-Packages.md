@@ -10,7 +10,7 @@ Gossamer packages can be categorized into **four package types**:
 
     - `dot/...` - _the host node package and host node service packages_
 
-- **[Module Library Packages](#Module-Library-Packages)**
+- **[Node Library Packages](#Node-Library-Packages)**
 
     - `lib/...` - _modular packages for building nodes and other services_
 
@@ -46,7 +46,7 @@ Gossamer packages can be categorized into **four package types**:
 
 - The **rpc package** implements the [RPC Service](Gossamer-Architecture#RPC-Service) - an HTTP server that handles state interactions.
 
-## Module Library Packages
+## Node Library Packages
 
 #### `lib/babe`
 
