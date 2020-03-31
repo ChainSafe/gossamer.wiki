@@ -46,7 +46,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 #### `dot/rpc`
 
-- The **rpc** package implements the [RPC Service](Gossamer-Architecture#RPC-Service) - a server that handles state interactions over an HTTP server.
+- The **rpc** package implements the [RPC Service](Gossamer-Architecture#RPC-Service) - an HTTP server that handles state interactions.
 
 #### `dot/state`
 
