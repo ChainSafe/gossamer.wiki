@@ -104,7 +104,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 #### `lib/utils`
 
-- utilities for managing directories
+- utilities for managing data directories
 
 ## Node Packages
 
