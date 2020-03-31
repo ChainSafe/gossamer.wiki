@@ -6,7 +6,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
     - `cmd/...` - _commands for running nodes and other services_
 
-- **[Node Package](#Node-Package)**
+- **[Host Node Package](#Host-Node-Package)**
 
     - `dot/.` - _the host node implementation_
 
@@ -101,13 +101,3 @@ The packages within the Gossamer repository can be categorized into **five packa
 #### `lib/utils`
 
 - utilities for managing data directories
-
-## Node Packages
-
-#### `node/gssmr`
-
-- The **gssmr** package includes configuration defaults for the **gssmr** node implementation and represents an official node implementation for the **Gossamer Testnet**.
-
-#### `node/ksmcc`
-
-- the **ksmcc** package includes configuration defaults for the **ksmcc** node implementation and represents an official node implementation for the **Kusama Network**.
