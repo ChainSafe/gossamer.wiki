@@ -110,8 +110,8 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 #### `node/gssmr`
 
-- The gssmr package includes configuration defaults for the gssmr node implementation and represents an official node implementation for the Gossamer Testnet.
+- The **gssmr** package includes configuration defaults for the **gssmr** node implementation and represents an official node implementation for the **Gossamer Testnet**.
 
 #### `node/ksmcc`
 
-- The ksmcc package includes configuration defaults for the ksmcc node implementation and represents an official node implementation for the Kusama Network.
+- The **ksmcc** package includes configuration defaults for the **ksmcc** node implementation and represents an official node implementation for the **Kusama Network**.
