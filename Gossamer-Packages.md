@@ -54,7 +54,6 @@ Gossamer packages can be categorized into **five package types**:
 
 - The **state package** implements the [State Service](Gossamer-Architecture#State-Service) - the source of truth for all chain and node state that is made accessible to all node services.
 
-    - all services read from the **state package**
     - only the **core package** writes to block state
     - only the **core package** writes to storage state
     - only the **network package** writes to network state
