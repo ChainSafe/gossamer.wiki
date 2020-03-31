@@ -26,19 +26,19 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 #### `cmd/gossaamer`
 
-- the **gossamer** package is used to run nodes built with Gossamer
+- the **gossamer package** is used to run nodes built with Gossamer
 
 ## Host Node Package
 
 #### `dot`
 
-- the **dot** package is the **host node implementation**
+- the **dot package** is the **host node implementation**
 
 ## Node Service Packages
 
 #### `dot/core`
 
-- the **core** package implements the **core service**, which handles consensus and message processing
+- the **core package** implements the [Core Service](Gossamer-Architecture#Core-Service), which handles consensus and message processing
 
 #### `dot/network`
 
