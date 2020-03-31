@@ -114,4 +114,4 @@ Gossamer packages can be categorized into **five package types**:
 
 #### `node/ksmcc`
 
-- The **ksmcc** package includes configuration defaults for the "ksmcc" node implementation - an official node implementation for the Kusama Network (see [Official Nodes](Gossamer-Architecture#official-nodes)).
+- The **ksmcc package** includes configuration defaults for the "ksmcc" node implementation - an official node implementation for the Kusama Network (see [Official Nodes](Gossamer-Architecture#official-nodes)).
