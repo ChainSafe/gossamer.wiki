@@ -44,13 +44,13 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - The **network** package implements the [Network Service](Gossamer-Architecture#Network-Service) - responsible for coordinating network host and peer interactions. It manages peer connections, receives and parses messages from connected peers and handles each message based on its type.
 
-#### `dot/rpc`
-
-- The **rpc** package implements the [RPC Service](Gossamer-Architecture#RPC-Service) - an HTTP server that handles state interactions.
-
 #### `dot/state`
 
 - The **state** package implements the [State Service](Gossamer-Architecture#State-Service) - the source of truth for all chain and node state that is made accessible to all node services.
+
+#### `dot/rpc`
+
+- The **rpc** package implements the [RPC Service](Gossamer-Architecture#RPC-Service) - an HTTP server that handles state interactions.
 
 ## Library Packages
 
