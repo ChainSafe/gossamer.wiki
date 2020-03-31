@@ -4,7 +4,7 @@ Gossamer includes a base node implementation called the **host node** that imple
 
 #### Host Node
 
-The **host node** is the base node implementation. The base node implementation is not complete without a configuration file, genesis file, compiled runtime, and runtime imports.
+The base node implementation is the **host node**. The **host node** is not complete without a configuration file, genesis file, compiled runtime, and runtime imports.
 
 #### Official Nodes
 
