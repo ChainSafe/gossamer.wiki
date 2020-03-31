@@ -1,6 +1,6 @@
 ## Nodes
 
-Gossamer includes a base node implementation called the **host node** that implements the shared protocol for all blockchains within the Polkadot ecosystem, which allows node implementations to be built with little effort. All node implementations within the Gossamer repository are built from the base node implementation.
+Gossamer includes a base node implementation called the **host node** that implements the shared protocol for all blockchains within the Polkadot ecosystem, which allows new node implementations to be built with little effort. All node implementations within the Gossamer repository are built from the **host node** .
 
 #### Host Node
 
