@@ -4,7 +4,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - **[Command Packages](#Command-Packages)**
 
-    - `cmd/...` - _command-line tools for running nodes and other services_
+    - `cmd/...` - _commands for running nodes and other services_
 
 - **[Host Node Package](#Host-Node-Package)**
 
