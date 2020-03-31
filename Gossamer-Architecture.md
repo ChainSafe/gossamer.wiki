@@ -18,7 +18,7 @@ See [Gossamer Framework](Gossamer-Framework) for more information about building
 
 ## Node Services
 
-The **node services** are the components of the **host node**:
+The **node services** are the main components of the **host node**:
 
 - [Core Service](#Core-Service)
 - [Network Service](#Network-Service)
