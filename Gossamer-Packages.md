@@ -63,6 +63,7 @@ Gossamer packages can be categorized into **five package types**:
 - The **rpc package** implements the [RPC Service](Gossamer-Architecture#RPC-Service) - an HTTP server that handles state interactions.
 
     - the **rpc package** only reads from block state
+    - the **rpc package** only reads from storage state
     - the **rpc package** only reads from network state
 
 ## Library Packages
