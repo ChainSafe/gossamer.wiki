@@ -10,7 +10,7 @@ Gossamer packages can be categorized into **five package types**:
 
     - `dot/...` - _the host node and host node service packages_
 
-- **[Module Library Packages](#Module-Library-Packages)**
+- **[Node Library Packages](#Node-Library-Packages)**
 
     - `lib/...` - _modular packages for building nodes and other services_
 
