@@ -32,7 +32,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 #### `dot`
 
-- the **dot package** implements the shared protocol for node implementations within the Polkadot Ecosystem
+- the **dot package** implements the shared base protocol defined by the Polkadot Host
 
 ## Node Service Packages
 
