@@ -41,6 +41,7 @@ Gossamer packages can be categorized into **five package types**:
 - The **core package** implements the [Core Service](Gossamer-Architecture#Core-Service) -  responsible for block production and finalization (consensus) and processing messages received from the [Network Service](Gossamer-Architecture#Network-Service).
 
     - only the **core package** writes to block state
+    - only the **core package** writes to storage state
 
 #### `dot/network`
 
@@ -55,6 +56,7 @@ Gossamer packages can be categorized into **five package types**:
 
     - all services read from the **state package**
     - only the **core package** writes to block state
+    - only the **core package** writes to storage state
     - only the **network package** writes to network state
 
 #### `dot/rpc`
