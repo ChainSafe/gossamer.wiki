@@ -32,7 +32,7 @@ Gossamer packages can be categorized into **four package types**:
 
 #### `dot/core`
 
-- The **core package** implements the [Core Service](Gossamer-Architecture#Core-Service) -  responsible for block production and finalization (consensus) and processing messages received from the [Network Service](Gossamer-Architecture#Network-Service).
+- The **core package** implements the [Core Service](Gossamer-Architecture#Core-Service) -  responsible for block production and block finalization (consensus) and processing messages received from the [Network Service](Gossamer-Architecture#Network-Service).
 
 #### `dot/network`
 
