@@ -20,7 +20,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - **[Node Packages](#Node-Packages)**
 
-    - `node/...` - _default configuration values for official node implementations_
+    - `node/...` - _configuration defaults for official node implementations_
 
 ## Command Packages
 
