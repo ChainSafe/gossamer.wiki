@@ -56,55 +56,55 @@ Gossamer packages can be categorized into **five package types**:
 
 #### `lib/babe`
 
-- BABE implementation
+- the **babe package** implements BABE
 
 #### `lib/blocktree`
 
-- blocktree implementation
+- the **blocktree package** implements blocktree
 
 #### `lib/common`
 
-- common types and functions
+- the **common package** defines common types and functions
 
 #### `lib/crypto`
 
-- crypto keypair implementations
+- the **crypto package** implements crypto keypairs
 
 #### `lib/database`
 
-- generic database using badgerDB
+- the **database package** is a generic database built with badgerDB
 
 #### `lib/grandpa`
 
-- GRANDPA implementation
+- the **grandpa package** implements GRANDPA
 
 #### `lib/keystore`
 
-- library for managing keystore
+- the **keystore package** manages the keystore and includes test keyrings
 
 #### `lib/runtime`
 
-- WASM runtime integration using Wasmer
+- the **runtime package** implements the WASM runtime using Wasmer
 
 #### `lib/scale`
 
-- SCALE encoding and decoding
+- the **scale package** implements the SCALE codec
 
 #### `lib/services`
 
-- common interface for node services
+- the **services package** implements a common interface for node services
 
 #### `lib/transaction`
 
-- library for transaction queue
+- the **transaction package** is used to manage transaction queues
 
 #### `lib/trie`
 
-- modified merkle-patricia trie implementation
+- the **trie package** implements a modified merkle-patricia trie
 
 #### `lib/utils`
 
-- utilities for managing data directories
+- the **utils package** is used to manage node and test directories
 
 ## Node Packages
 
