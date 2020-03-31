@@ -6,7 +6,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
     - `cmd/...` - _commands for running nodes and other services_
 
-- **[Host Node Package](#Host-Node-Package)**
+- **[Node Package](#Node-Package)**
 
     - `dot/.` - _the host node implementation_
 
@@ -17,10 +17,6 @@ The packages within the Gossamer repository can be categorized into **five packa
 - **[Library Packages](#Library-Packages)**
 
     - `lib/...` - _modular packages used to build nodes and other services_
-
-- **[Node Packages](#Node-Packages)**
-
-    - `node/...` - _configuration defaults for official node implementations_
 
 ## Command Packages
 
