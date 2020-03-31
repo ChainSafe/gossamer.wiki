@@ -8,7 +8,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 - **[Host Node Packages](#Host-Node-Packages)**
 
-    - `dot/.` - _the host node implementation_
+    - `dot/.` - _the only host node implementation at the moment_
 
 - **[Node Service Packages](#Node-Service-Packages)**
 
