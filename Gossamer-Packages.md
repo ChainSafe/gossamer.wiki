@@ -46,7 +46,7 @@ Gossamer packages can be categorized into **four package types**:
 
 - The **rpc package** implements the [RPC Service](Gossamer-Architecture#RPC-Service) - an HTTP server that handles state interactions.
 
-## Module Library Packages
+## Modular Packages
 
 #### `lib/babe`
 
