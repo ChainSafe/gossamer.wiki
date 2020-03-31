@@ -38,11 +38,11 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 #### `dot/core`
 
-- the **core package** implements the [Core Service](Gossamer-Architecture#Core-Service), which handles consensus and message processing
+- the **core package** implements the [Core Service](Gossamer-Architecture#Core-Service), which is responsible for block production and finalization (consensus) and processing messages received from the [Network Service](Gossamer-Architecture#Network-Service).
 
 #### `dot/network`
 
-- the **network** package implements the **network service**, which handles peer-to-peer network interactions
+- the **network** package implements the [Network Service](Gossamer-Architecture#Network-Service), which handles peer-to-peer network interactions
 
 #### `dot/rpc`
 
