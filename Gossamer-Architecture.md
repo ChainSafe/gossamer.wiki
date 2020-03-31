@@ -20,10 +20,10 @@ See [Gossamer Framework](Gossamer-Framework) for more information about building
 
 The **node services** are the main components of the **host node**:
 
-- [Core Service](#Core-Service)
-- [Network Service](#Network-Service)
-- [RPC Service](#RPC-Service)
-- [State Service](#State-Service)
+- **[Core Service](#Core-Service)**
+- **[Network Service](#Network-Service)**
+- **[RPC Service](#RPC-Service)**
+- **[State Service](#State-Service)**
 
 Each **node service** adheres to a common interface:
 
