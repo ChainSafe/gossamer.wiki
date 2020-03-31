@@ -42,9 +42,15 @@ type Service interface {
 
 The **core service** is responsible for block production and finalization (consensus) and processing messages received from the **network service**; it initializes BABE sessions and GRANDPA rounds and validates blocks and transactions before committing them to the **state service**. 
 
+    - only the **core service** writes to block state
+    - only the **core service** writes to storage state
+
 ### Network Service
 
 The **network service** is responsible for coordinating network host and peer interactions. It manages peer connections, receives and parses messages from connected peers and handles each message based on its type. If the message is a non-status message and we have confirmed the status of the connected peer, the message is sent to the **core service** to be processed.
+
+    - the **network service** only reads from block state
+    - only the **network service** writes to network state
 
 #### Host Submodule
 
@@ -99,13 +105,21 @@ type syncer struct {
 
 ### RPC Service
 
-The **RPC service** is an implementation of the RPC server.
+The **rpc service** is an implementation of the RPC server.
+
+    - the **rpc service** only reads from block state
+    - the **rpc service** only reads from storage state
+    - the **rpc service** only reads from network state
 
 _work in progress_
 
 ### State Service
 
 The **state service** is the source of truth for all chain and node state.
+
+    - only the **core service** writes to block state
+    - only the **core service** writes to storage state
+    - only the **network service** writes to network state
 
 _work in progress_
 
