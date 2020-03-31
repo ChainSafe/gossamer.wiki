@@ -40,17 +40,29 @@ Gossamer packages can be categorized into **five package types**:
 
 - The **core package** implements the [Core Service](Gossamer-Architecture#Core-Service) -  responsible for block production and finalization (consensus) and processing messages received from the [Network Service](Gossamer-Architecture#Network-Service).
 
+    - only the **core package** writes to block state
+
 #### `dot/network`
 
 - The **network package** implements the [Network Service](Gossamer-Architecture#Network-Service) - responsible for coordinating network host and peer interactions. It manages peer connections, receives and parses messages from connected peers and handles each message based on its type.
+
+    - the **network package** only reads from block state
+    - only the **network package** writes to network state
 
 #### `dot/state`
 
 - The **state package** implements the [State Service](Gossamer-Architecture#State-Service) - the source of truth for all chain and node state that is made accessible to all node services.
 
+    - all node services read from the **state package**
+    - only the **core package** writes to block state
+    - only the **network package** writes to network state
+
 #### `dot/rpc`
 
 - The **rpc package** implements the [RPC Service](Gossamer-Architecture#RPC-Service) - an HTTP server that handles state interactions.
+
+    - the **rpc package** only reads from block state
+    - the **rpc package** only reads from network state
 
 ## Library Packages
 
