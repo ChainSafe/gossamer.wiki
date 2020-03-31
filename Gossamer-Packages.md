@@ -50,7 +50,7 @@ The packages within the Gossamer repository can be categorized into **five packa
 
 #### `dot/state`
 
-- The **state** package implements the [State Service](Gossamer-Architecture#State-Service) - the source of truth for all chain and node state made accessible to all node services.
+- The **state** package implements the [State Service](Gossamer-Architecture#State-Service) - the source of truth for all chain and node state that is made accessible to all node services.
 
 ## Library Packages
 
