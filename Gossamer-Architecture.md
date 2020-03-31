@@ -2,17 +2,17 @@
 
 Gossamer includes a **host node implementation** that implements the base protocol for the Polkadot ecosystem, which allows new node implementations to be built with as little effort as possible. All node implementations within the Gossamer repository are built from the **host node implementation**.
 
-#### Host Node Implementation
+#### Host Node
 
 The **dot** node is the **host node implementation**; it implements a shared base protocol for blockchains within the Polkadot ecosystem. As a base node implementation, the **dot** node is not complete without a configuration file, genesis file, compiled runtime, and runtime imports.
 
-#### Official Node Implementations
+#### Official Nodes
 
 The **gssmr** node is an official node implementation for the Gossamer Testnet - a configuration file, genesis file, compiled runtime, and runtime imports used with the **host node implementation**.
 
 The **ksmcc** node is an official node implementation for the Kusama Network - a configuration file, genesis file, compiled runtime, and runtime imports used with the **host node implementation**.
 
-#### Custom Node Implementations
+#### Custom Nodes
 
 See [Gossamer Framework](Gossamer-Framework) for more information about building custom node implementations.
 
