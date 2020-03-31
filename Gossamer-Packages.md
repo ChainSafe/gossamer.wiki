@@ -4,15 +4,15 @@ Gossamer packages can be categorized into **five package types**:
 
 - **[Command Packages](#Command-Packages)**
 
-    - `cmd/...` - _commands for running nodes and other services_
+    - `cmd/...` - _command packages for running nodes and other services_
 
 - **[Host Node Packages](#Host-Node-Packages)**
 
-    - `dot/.` - _the only host node implementation at the moment_
+    - `dot/.` - _the host node implementation package_
 
 - **[Node Service Packages](#Node-Service-Packages)**
 
-    - `dot/...` - _the node services for the host node implementation_
+    - `dot/...` - _node service packages for the host node implementation_
 
 - **[Library Packages](#Library-Packages)**
 
@@ -20,7 +20,7 @@ Gossamer packages can be categorized into **five package types**:
 
 - **[Node Packages](#Node-Packages)**
 
-    - `node/...` - _configuration defaults for official node implementations_
+    - `node/...` - _configuration packages for official node implementations_
 
 ## Command Packages
 
