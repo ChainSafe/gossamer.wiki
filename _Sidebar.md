@@ -20,6 +20,7 @@
 
 - **[Appendix](./appendix/)**
 
+    - [Integration Tests](./integration-tests/)
     - [SCALE Codec Examples](./scale-codec-examples/)
 
 - **[Wiki Guidelines](./wiki-guidelines/)**
