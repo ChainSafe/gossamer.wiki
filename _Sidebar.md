@@ -2,9 +2,9 @@
 
 - **[Run Nodes](./run-nodes/)**
 
-    - [Get Started](Get-Started)
-    - [Configuration](Configuration)
-    - [Commands](Commands)
+    - [Get Started](./get-started/)
+    - [Configuration](./configuration/)
+    - [Commands](./commands/)
 
 - **[Build Nodes](./build-nodes/)**
 
