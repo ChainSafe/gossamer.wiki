@@ -1,3 +1,7 @@
+## Web3 Resources
+
+- Web3 Foundation's [General Grants Program](https://github.com/w3f/General-Grants-Program)
+
 ## Gossamer Resources
 
 #### articles
