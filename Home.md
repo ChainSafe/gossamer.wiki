@@ -17,36 +17,36 @@ Gossamer includes official node implementations for major blockchains within the
 
 ***Gossamer Wiki*** is an evolving set of documents and resources to help you understand Gossamer, the Polkadot ecosystem, and how to build and run nodes using Gossamer. 
 
-- If you are new to Gossamer and the Polkadot ecosystem, we recommend starting with [this video](https://www.youtube.com/watch?v=nYkbYhM5Yfk) and then working your way through [General Resources](General-Resources).
+- If you are new to Gossamer and the Polkadot ecosystem, we recommend starting with [this video](https://www.youtube.com/watch?v=nYkbYhM5Yfk) and then working your way through [General Resources](./general-resources/).
 
 - If you are already familiar with Gossamer and the Polkadot ecosystem, or you just want to dive in, head over to [Get Started](Get-Started) to run your first node using Gossamer.
 
-- If you are looking to build a node with Gossamer, check out [Gossamer Framework](Gossamer-Framework) to learn how Gossamer can be used to build and run custom node implementations.
+- If you are looking to build a node with Gossamer, check out [Gossamer Framework](./gossamer-framework/) to learn how Gossamer can be used to build and run custom node implementations.
 
-Let us know if if you have any feedback on how we can improve our documentation or if there are any resources you would like to see added. Also, contributions to the wiki are welcome! If you would like to contribute, please follow our [Wiki Guidelines](Wiki-Guidelines).
+Let us know if if you have any feedback on how we can improve our documentation or if there are any resources you would like to see added. Also, contributions to the wiki are welcome! If you would like to contribute, please follow our [Wiki Guidelines](./wiki-guidelines/).
 
 ## Table of Contents
 
-- **[Run Nodes](Run-Nodes)**
+- **[Run Nodes](./run-nodes/)**
 
-    - [Get Started](Get-Started)
-    - [Configuration](Configuration)
-    - [Commands](Commands)
+    - [Get Started](./get-started/)
+    - [Configuration](./configuration/)
+    - [Commands](./commands/)
 
-- **[Build Nodes](Build-Nodes)**
+- **[Build Nodes](./build-nodes/)**
 
-    - [Gossamer Framework](Gossamer-Framework)
-    - [Importing a Runtime (STF)](Importing-a-Runtime-(STF))
-    - [Gossamer Architecture](Gossamer-Architecture)
-    - [Gossamer Packages](Gossamer-Packages)
+    - [Gossamer Framework](./gossamer-framework/)
+    - [Importing a Runtime](./importing-a-runtime/)
+    - [Gossamer Architecture](./gossamer-architecture/)
+    - [Gossamer Packages](./gossamer-packages/)
 
-- **[Resources](Resources)**
+- **[Resources](./resources/)**
 
-    - [General Resources](General-Resources)
-    - [Developer Resources](Developer-Resources)
+    - [General Resources](./general-resources/)
+    - [Developer Resources](./developer-resources/)
 
-- **[Appendix](Appendix)**
+- **[Appendix](./appendix/)**
 
-    - [SCALE Codec Examples](SCALE-Codec-Examples)
+    - [SCALE Codec Examples](./scale-codec-examples/)
 
-- **[Wiki Guidelines](Wiki-Guidelines)**
+- **[Wiki Guidelines](./wiki-guidelines/)**
