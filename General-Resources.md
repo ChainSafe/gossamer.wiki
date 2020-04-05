@@ -1,8 +1,8 @@
-## Web3 Resources
-
-- Web3 Foundation's [General Grants Program](https://github.com/w3f/General-Grants-Program)
-
 ## Gossamer Resources
+
+#### videos
+
+- [Amer Ameen presents Gossamer at DOTCon](https://www.youtube.com/watch?v=nYkbYhM5Yfk)
 
 #### articles
 
@@ -18,9 +18,11 @@
 
 - [The Future of Polkadot in Golang: Gossamer](https://medium.com/chainsafe-systems/the-future-of-polkadot-in-golang-gossamer-3345f0d6143d) - February 24th 2020
 
-#### videos
 
-- [Amer Ameen presents Gossamer at DOTCon](https://www.youtube.com/watch?v=nYkbYhM5Yfk)
+## Web3 Foundation Resources
+
+- Web3 Foundation's [General Grants Program](https://github.com/w3f/General-Grants-Program)
+
 
 ## Polkadot Resources
 
@@ -34,11 +36,18 @@
 
 - [How Polkadot tackles the biggest problems facing blockchain innovators](https://medium.com/polkadot-network/how-polkadot-tackles-the-biggest-problems-facing-blockchain-innovators-1affc1309b0f) - June 7th 2018
 
+
 ## Substrate Resources
 
 #### docs
 
 - [Substrate Documentation](https://substrate.dev/en/)
+
+#### videos
+
+- [Gavin Wood on Substrate at Event Horizon 2018](https://www.youtube.com/watch?v=iUMZyL5kTwc&feature=youtu.be)
+
+- [Rob Habermeier presents Parity Substrate](https://www.youtube.com/watch?v=q1zLHO7Lkuk&feature=youtu.be)
 
 #### articles
 
@@ -46,11 +55,6 @@
 
 - [A brief summary of everything Substrate and Polkadot](https://medium.com/polkadot-network/a-brief-summary-of-everything-substrate-and-polkadot-f1f21071499d) - March 18th 2019
 
-#### videos
-
-- [Gavin Wood on Substrate at Event Horizon 2018](https://www.youtube.com/watch?v=iUMZyL5kTwc&feature=youtu.be)
-
-- [Rob Habermeier presents Parity Substrate](https://www.youtube.com/watch?v=q1zLHO7Lkuk&feature=youtu.be)
 
 ## Additional Resources
 
