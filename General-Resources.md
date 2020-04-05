@@ -21,8 +21,13 @@
 
 ## Web3 Foundation Resources
 
+#### grants
+
 - Web3 Foundation's [General Grants Program](https://github.com/w3f/General-Grants-Program)
 
+#### articles
+
+- [Why Wy Need Web 3.0](https://medium.com/@gavofyork/why-we-need-web-3-0-5da4f2bf95ab)
 
 ## Polkadot Resources
 
