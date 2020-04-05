@@ -1,7 +1,7 @@
-- [Gossamer Framework](Gossamer-Framework)
+- [Gossamer Framework](./gossamer-framework/)
 
-- [Importing a Runtime (STF)](Importing-a-Runtime-(STF))
+- [Importing a Runtime](./importing-a-runtime/)
 
-- [Gossamer Architecture](Gossamer-Architecture)
+- [Gossamer Architecture](./gossamer-architecture/)
 
-- [Gossamer Packages](Gossamer-Packages)
+- [Gossamer Packages](./gossamer-packages/)
