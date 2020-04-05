@@ -16,7 +16,7 @@
 - **[Resources](Resources)**
 
     - [General Resources](General-Resources)
-    - [Developer Resources](Developer-Resources)
+    - [Developer Resources](./developer-resources/)
 
 - **[Appendix](Appendix)**
 
