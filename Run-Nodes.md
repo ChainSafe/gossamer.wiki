@@ -1,5 +1,5 @@
-- [Get Started](Get-Started)
+- [Get Started](./get-started/)
 
-- [Configuration](Configuration)
+- [Configuration](./configuration/)
 
-- [Commands](Commands)
+- [Commands](./commands/)
