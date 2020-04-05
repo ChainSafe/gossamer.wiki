@@ -1,4 +1,4 @@
-- [General Resources](General-Resources)
+- [General Resources](./general-resources/)
 
-- [Developer Resources](Developer-Resources)
+- [Developer Resources](./developer-Resources/)
 
