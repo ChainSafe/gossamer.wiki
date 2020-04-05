@@ -1,25 +1,25 @@
-- **[Home](Home)**
+- **[Home](./home/)**
 
-- **[Run Nodes](Run-Nodes)**
+- **[Run Nodes](./run-nodes/)**
 
     - [Get Started](Get-Started)
     - [Configuration](Configuration)
     - [Commands](Commands)
 
-- **[Build Nodes](Build-Nodes)**
+- **[Build Nodes](./build-nodes/)**
 
-    - [Gossamer Framework](Gossamer-Framework)
-    - [Importing a Runtime (STF)](Importing-a-Runtime-(STF))
-    - [Gossamer Architecture](Gossamer-Architecture)
-    - [Gossamer Packages](Gossamer-Packages)
+    - [Gossamer Framework](./gossamer-framework/)
+    - [Importing a Runtime](./importing-a-runtime/)
+    - [Gossamer Architecture](./gossamer-architecture/)
+    - [Gossamer Packages](./gossamer-packages/)
 
-- **[Resources](Resources)**
+- **[Resources](./resources/)**
 
-    - [General Resources](General-Resources)
+    - [General Resources](./general-resources/)
     - [Developer Resources](./developer-resources/)
 
-- **[Appendix](Appendix)**
+- **[Appendix](./appendix/)**
 
-    - [SCALE Codec Examples](SCALE-Codec-Examples)
+    - [SCALE Codec Examples](./scale-codec-examples/)
 
-- **[Wiki Guidelines](Wiki-Guidelines)**
+- **[Wiki Guidelines](./wiki-guidelines/)**
