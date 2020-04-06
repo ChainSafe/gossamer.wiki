@@ -15,8 +15,6 @@ Gossamer includes official node implementations for major blockchains within the
 
 ## What is Polkadot Host?
 
-Gossamer is an implementation of the [Polkadot Host](https://github.com/w3f/polkadot-spec)
-
 > Formally, Polkadot is a replicated sharded state machine designed to resolve the scalability and interoperability among blockchains. In Polkadot vocabulary, shards are called parachains and Polkadot relay chain is part of the protocol ensuring global consensus among all the parachains. The Polkadot relay chain protocol, henceforward called Polkadot protocol , can itself be considered as a replicated state machine on its own. As such, the protocol can be specified by identifying the state machine and the replication strategy.
 
 > From a more technical point of view, the Polkadot protocol has been divided into two parts, the Runtime and
