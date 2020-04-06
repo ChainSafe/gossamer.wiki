@@ -1,12 +1,3 @@
-### Substrate
-
-- [Official Substrate Documentation](https://substrate.dev/en/)
-
-### WASM
-
-- [WASM Specification](https://webassembly.github.io/spec/core/index.html)
-- [Wasm on the Blockchain: The Lesser Evil [blog post]](https://medium.com/polkadot-network/wasm-on-the-blockchain-the-lesser-evil-da8d7c6ef6bd)
-
 ### Cryptography
 
 - [blake2s](https://godoc.org/golang.org/x/crypto/blake2s) used for hashing
@@ -22,6 +13,7 @@
 
 ### Consensus
 
+- [Polkadot Wiki](https://wiki.polkadot.network/en/)
 - [Polkadot Consensus Wiki](https://wiki.polkadot.network/en/latest/polkadot/learn/consensus/)
 - [BABE Specification](https://research.web3.foundation/en/latest/polkadot/BABE/Babe/)
 - [GRANDPA Specification](https://github.com/w3f/consensus/blob/master/pdf/grandpa.pdf)
@@ -35,3 +27,8 @@
 - [Polkadot Proof-of-Concept 3: A Better Consensus Algorithm
 ](https://medium.com/polkadot-network/polkadot-proof-of-concept-3-a-better-consensus-algorithm-e81c380a2372)
 - [The State of Crypto Interoperability Explained in Pictures](https://tokeneconomy.co/the-state-of-crypto-interoperability-explained-in-pictures-654cfe4cc167)
+
+### Substrate
+
+- [Official Substrate Documentation](https://substrate.dev/en/)
+
