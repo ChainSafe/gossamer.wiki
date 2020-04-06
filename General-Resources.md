@@ -32,8 +32,6 @@
 
 #### docs
 
-- [Polkadot Wiki](https://wiki.polkadot.network/en/)
-
 - [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
 
 #### articles
