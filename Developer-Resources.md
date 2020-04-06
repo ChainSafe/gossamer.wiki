@@ -11,7 +11,12 @@
 * [Kademlia (DHT) White Paper](https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf)
 * [Kademlia Wiki Page](https://en.wikipedia.org/wiki/Kademlia)
 
-### Consensus
+### WASM
+
+- [WASM Specification](https://webassembly.github.io/spec/core/index.html)
+- [Wasm on the Blockchain: The Lesser Evil [blog post]](https://medium.com/polkadot-network/wasm-on-the-blockchain-the-lesser-evil-da8d7c6ef6bd)
+
+### Polkadot
 
 - [Polkadot Wiki](https://wiki.polkadot.network/en/)
 - [Polkadot Consensus Wiki](https://wiki.polkadot.network/en/latest/polkadot/learn/consensus/)
