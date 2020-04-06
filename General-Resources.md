@@ -66,3 +66,4 @@
 
 - [Polkadot Explorer](https://polkadot.js.org/apps/#/explorer)
 - [Polkascan](https://polkascan.io/) - Polkadot block explorer
+- [Polkadot Telemetry Service](https://telemetry.polkadot.io/#/Kusama)
