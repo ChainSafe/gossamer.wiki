@@ -1,3 +1,9 @@
+## Block Explorers
+
+- [Polkadot Explorer](https://polkadot.js.org/apps/#/explorer)
+- [Polkascan](https://polkascan.io/) - Polkadot block explorer
+- [Polkadot Telemetry Service](https://telemetry.polkadot.io/#/Kusama)
+
 ## Gossamer Resources
 
 #### videos
@@ -61,9 +67,3 @@
 - [What is Substrate?](https://medium.com/paritytech/what-is-substrate-29af4231d7e0) - July 9th 2018
 
 - [A brief summary of everything Substrate and Polkadot](https://medium.com/polkadot-network/a-brief-summary-of-everything-substrate-and-polkadot-f1f21071499d) - March 18th 2019
-
-## Additional Resources
-
-- [Polkadot Explorer](https://polkadot.js.org/apps/#/explorer)
-- [Polkascan](https://polkascan.io/) - Polkadot block explorer
-- [Polkadot Telemetry Service](https://telemetry.polkadot.io/#/Kusama)
