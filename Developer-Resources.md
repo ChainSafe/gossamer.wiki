@@ -18,6 +18,10 @@
 
 ### Polkadot
 
+- [Polkadot Host Specification](https://github.com/w3f/polkadot-spec/blob/master/polkadot-host-spec/polkadot_host_spec.pdf)
+
+...
+
 - [Polkadot Wiki](https://wiki.polkadot.network/en/)
 - [Polkadot Consensus Wiki](https://wiki.polkadot.network/en/latest/polkadot/learn/consensus/)
 - [BABE Specification](https://research.web3.foundation/en/latest/polkadot/BABE/Babe/)
