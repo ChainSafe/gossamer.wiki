@@ -18,7 +18,6 @@
 
 - [The Future of Polkadot in Golang: Gossamer](https://medium.com/chainsafe-systems/the-future-of-polkadot-in-golang-gossamer-3345f0d6143d) - February 24th 2020
 
-
 ## Web3 Foundation Resources
 
 #### docs
@@ -33,14 +32,13 @@
 
 #### docs
 
-- [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
-
 - [Polkadot Wiki](https://wiki.polkadot.network/docs/en/)
+
+- [Polkadot Paper](https://polkadot.network/PolkaDotPaper.pdf)
 
 #### articles
 
 - [How Polkadot tackles the biggest problems facing blockchain innovators](https://medium.com/polkadot-network/how-polkadot-tackles-the-biggest-problems-facing-blockchain-innovators-1affc1309b0f) - June 7th 2018
-
 
 ## Substrate Resources
 
@@ -59,7 +57,6 @@
 - [What is Substrate?](https://medium.com/paritytech/what-is-substrate-29af4231d7e0) - July 9th 2018
 
 - [A brief summary of everything Substrate and Polkadot](https://medium.com/polkadot-network/a-brief-summary-of-everything-substrate-and-polkadot-f1f21071499d) - March 18th 2019
-
 
 ## Additional Resources
 
