@@ -1,3 +1,7 @@
+### Specicication
+
+- [Polkadot Host Specification](https://github.com/w3f/polkadot-spec/blob/master/polkadot-host-spec/polkadot_host_spec.pdf)
+
 ### Cryptography
 
 - [blake2s](https://godoc.org/golang.org/x/crypto/blake2s) used for hashing
@@ -17,10 +21,6 @@
 - [Wasm on the Blockchain: The Lesser Evil [blog post]](https://medium.com/polkadot-network/wasm-on-the-blockchain-the-lesser-evil-da8d7c6ef6bd)
 
 ### Polkadot
-
-- [Polkadot Host Specification](https://github.com/w3f/polkadot-spec/blob/master/polkadot-host-spec/polkadot_host_spec.pdf)
-
-...
 
 - [Polkadot Wiki](https://wiki.polkadot.network/en/)
 - [Polkadot Consensus Wiki](https://wiki.polkadot.network/en/latest/polkadot/learn/consensus/)
