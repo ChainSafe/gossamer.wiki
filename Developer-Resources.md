@@ -1,4 +1,4 @@
-### Specicication
+### Specification
 
 - [Polkadot Host Specification](https://github.com/w3f/polkadot-spec/blob/master/polkadot-host-spec/polkadot_host_spec.pdf)
 
