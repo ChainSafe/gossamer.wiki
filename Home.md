@@ -42,7 +42,7 @@ Let us know if if you have any feedback on how we can improve our documentation 
 
 - **[Resources](./resources/)**
 
-    - [General Vocabulary](./general-vocabulary/)
+    - [General Terms](./general-terms/)
     - [General Resources](./general-resources/)
     - [Developer Resources](./developer-resources/)
 
