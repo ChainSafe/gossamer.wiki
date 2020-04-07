@@ -56,6 +56,9 @@ stable and static for the lifetime duration of the Polkadot protocol.
 #### other
 
 - [Kusama Website](https://kusama.network/)
+- [Polkadot Explorer](https://polkadot.js.org/apps/#/explorer)
+- [Polkascan](https://polkascan.io/) - Polkadot block explorer
+- [Polkadot Telemetry Service](https://telemetry.polkadot.io/#/Kusama)
 
 ## Substrate Resources
 
@@ -74,10 +77,4 @@ stable and static for the lifetime duration of the Polkadot protocol.
 - [What is Substrate?](https://medium.com/paritytech/what-is-substrate-29af4231d7e0) - July 9th 2018
 
 - [A brief summary of everything Substrate and Polkadot](https://medium.com/polkadot-network/a-brief-summary-of-everything-substrate-and-polkadot-f1f21071499d) - March 18th 2019
-
-## Block Explorers
-
-- [Polkadot Explorer](https://polkadot.js.org/apps/#/explorer)
-- [Polkascan](https://polkascan.io/) - Polkadot block explorer
-- [Polkadot Telemetry Service](https://telemetry.polkadot.io/#/Kusama)
 
