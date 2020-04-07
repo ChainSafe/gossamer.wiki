@@ -15,7 +15,7 @@
 
 - **[Resources](./resources/)**
 
-    - [General Vocabulary](./general-vocabulary/)
+    - [General Terms](./general-terms/)
     - [General Resources](./general-resources/)
     - [Developer Resources](./developer-resources/)
 
