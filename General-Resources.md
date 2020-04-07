@@ -53,9 +53,8 @@ stable and static for the lifetime duration of the Polkadot protocol.
 
 - [How Polkadot tackles the biggest problems facing blockchain innovators](https://medium.com/polkadot-network/how-polkadot-tackles-the-biggest-problems-facing-blockchain-innovators-1affc1309b0f) - June 7th 2018
 
-#### other
+#### block explorers
 
-- [Kusama Website](https://kusama.network/)
 - [Polkadot Explorer](https://polkadot.js.org/apps/#/explorer)
 - [Polkascan](https://polkascan.io/) - Polkadot block explorer
 - [Polkadot Telemetry Service](https://telemetry.polkadot.io/#/Kusama)
