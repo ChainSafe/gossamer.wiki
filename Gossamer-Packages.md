@@ -6,9 +6,9 @@ Gossamer packages can be categorized into **four package types**:
 
     - `cmd/...` - _command packages for running nodes and other services_
 
-- **[Host Node Packages](#Host-Node-Packages)**
+- **[Dot Node Packages](#Dot-Node-Packages)**
 
-    - `dot/...` - _the host node package and host node service packages_
+    - `dot/...` - _the dot node package and dot node service packages_
 
 - **[Modular Packages](#Modular-Packages)**
 
@@ -24,7 +24,7 @@ Gossamer packages can be categorized into **four package types**:
 
 - The **gossamer package** is used to run nodes built with Gossamer.
 
-## Host Node Packages
+## Dot Node Packages
 
 #### `dot`
 
