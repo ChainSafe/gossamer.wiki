@@ -8,7 +8,7 @@ Gossamer packages can be categorized into **four package types**:
 
 - **[Dot Node Packages](#Dot-Node-Packages)**
 
-    - `dot/...` - _the dot node package and dot node service and types packages_
+    - `dot/...` - _the dot node package and dot node service packages_
 
 - **[Modular Packages](#Modular-Packages)**
 
