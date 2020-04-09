@@ -46,6 +46,10 @@ Gossamer packages can be categorized into **four package types**:
 
 - The **rpc package** implements the [RPC Service](Gossamer-Architecture#RPC-Service) - an HTTP server that handles state interactions.
 
+#### `dot/types`
+
+- The **dot types package** implements the types defined by the Polkadot Host specification that make up the types used for the **dot node** implementation.
+
 ## Modular Packages
 
 #### `lib/babe`
