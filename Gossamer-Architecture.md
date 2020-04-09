@@ -1,16 +1,16 @@
 ## Nodes
 
-Gossamer includes a base node implementation called the **host node** that implements the shared base protocol for blockchain protocols within the Polkadot ecosystem. The **host node** is used as the foundation for all **official nodes** within Gossamer and all **custom nodes** built with Gossamer.
+Gossamer includes a base node implementation called the **dot node** that implements the shared base protocol for blockchain protocols within the Polkadot ecosystem. The **dot node** is used as the foundation for all **official nodes** within Gossamer and all **custom nodes** built with Gossamer.
 
-### Host Node
+### Dot Node
 
-The **host node** is the base node implementation. As the base node implementation, the **host node** is not complete without a configuration file, genesis file, compiled runtime, and runtime imports.
+The **dot node** is the base node implementation. As the base node implementation, the **dot node** is not complete without a configuration file, genesis file, compiled runtime, and runtime imports.
 
 ### Official Nodes
 
-The **gssmr node** is an official node implementation for the Gossamer Testnet - a configuration file, genesis file, compiled runtime, and runtime imports used with the **host node**.
+The **gssmr node** is an official node implementation for the Gossamer Testnet - a configuration file, genesis file, compiled runtime, and runtime imports used with the **dot node**.
 
-The **ksmcc node** is an official node implementation for the Kusama Network - a configuration file, genesis file, compiled runtime, and runtime imports used with the **host node**.
+The **ksmcc node** is an official node implementation for the Kusama Network - a configuration file, genesis file, compiled runtime, and runtime imports used with the **dot node**.
 
 ### Custom Nodes
 
@@ -18,7 +18,7 @@ See [Gossamer Framework](Gossamer-Framework) for more information about building
 
 ## Node Services
 
-The **node services** are the main components of the **host node**:
+The **node services** are the main components of the **dot node**:
 
 - **[Core Service](#Core-Service)**
 - **[Network Service](#Network-Service)**
