@@ -1,4 +1,4 @@
-### Resources
+### Overview
 Here you will find resources to help facilitate your learning about Polkadot, the Polkadot Host, and Gossamer! Don't worry if you are unfamiliar with the above [terms](./general-vocabulary/), the resources listed here assume no prior knowledge about them. That being said, it would be helpful to have a basic understanding of blockchains such as Bitcoin & Ethereum. 
 
 
