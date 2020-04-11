@@ -24,11 +24,11 @@
 
 - [Polkadot Wiki](https://wiki.polkadot.network/en/)
 - [Polkadot Consensus Wiki](https://wiki.polkadot.network/en/latest/polkadot/learn/consensus/)
-
-
 - [Polkadot Runtime Environment Specification (Section 8.2)](https://github.com/w3f/polkadot-re-spec/blob/master/polkadot_re_spec.pdf)
 - [Rust Docs: finality_grandpa](https://docs.rs/finality-grandpa/0.1.0/finality_grandpa/)
 - [paritytech/finality_grandpa](https://github.com/paritytech/finality-grandpa)
+- [The State of Crypto Interoperability Explained in Pictures](https://tokeneconomy.co/the-state-of-crypto-interoperability-explained-in-pictures-654cfe4cc167)
+- [The Path of a Parachain Block](https://medium.com/polkadot-network/the-path-of-a-parachain-block-47d05765d7a)
 
 **block production & consensus**
 - [BABE Specification](https://research.web3.foundation/en/latest/polkadot/BABE/Babe/)
@@ -39,10 +39,6 @@
 - [Polkadot Consensus Part 3: BABE](https://medium.com/polkadot-network/polkadot-consensus-part-3-babe-dcc2e0dd8878)
 - [Polkadot Consensus Part 4: Security](https://medium.com/polkadot-network/polkadot-consensus-part-4-security-eb3180b6d7e4)
 
-
-
-- [Polkadot Proof-of-Concept 3: A Better Consensus Algorithm](https://medium.com/polkadot-network/polkadot-proof-of-concept-3-a-better-consensus-algorithm-e81c380a2372)
-- [The State of Crypto Interoperability Explained in Pictures](https://tokeneconomy.co/the-state-of-crypto-interoperability-explained-in-pictures-654cfe4cc167)
 
 ### Substrate
 
