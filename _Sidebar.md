@@ -17,7 +17,7 @@
 
     - [General Vocabulary](./general-vocabulary/)
     - [General Resources](./general-resources/)
-    - [Developer Resources](./developer-resources/)
+    - [Developer Resources](./technical-resources/)
 
 - **[Appendix](./appendix/)**
 
