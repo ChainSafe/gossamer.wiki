@@ -29,6 +29,7 @@
 - [paritytech/finality_grandpa](https://github.com/paritytech/finality-grandpa)
 - [The State of Crypto Interoperability Explained in Pictures](https://tokeneconomy.co/the-state-of-crypto-interoperability-explained-in-pictures-654cfe4cc167)
 - [The Path of a Parachain Block](https://medium.com/polkadot-network/the-path-of-a-parachain-block-47d05765d7a)
+- [The Path of a Parachain Block (Video)](https://www.youtube.com/watch?v=m0vxqWwFfDs)
 
 **block production & consensus**
 - [BABE Specification](https://research.web3.foundation/en/latest/polkadot/BABE/Babe/)
