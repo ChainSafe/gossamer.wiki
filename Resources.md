@@ -14,7 +14,7 @@ The Polkadot Host plays two important roles within the Polkadot ecosystem.
 
 As mentioned above, both [Substrate](https://github.com/paritytech/substrate) & [Gossamer](https://github.com/ChainSafe/gossamer) are implementations of the Polkadot Host. 
 
-If you're interested in the nitty-gritty technical details, check out the Polkadot Host specification here.
+If you're interested in the nitty-gritty technical details, check out the [Polkadot Host specification](https://github.com/w3f/polkadot-spec/blob/master/polkadot-host-spec/polkadot_host_spec.pdf).
 
 ### Gossamer
 Gossamer is an implementation of the Polkadot Host in Go. To learn more about Gossamer, we recommend the following resources:
