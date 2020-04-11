@@ -48,7 +48,7 @@ Gossamer packages can be categorized into **four package types**:
 
 #### `dot/types`
 
-- The **types package** implements types defined by the Polkadot Host.
+- The **types package** implements types defined within the Polkadot Host specification.
 
 ## Modular Packages
 
