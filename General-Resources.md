@@ -3,6 +3,7 @@
 #### videos
 
 - [Amer Ameen presents Gossamer at DOTCon](https://www.youtube.com/watch?v=nYkbYhM5Yfk)
+- [Web3 Builders: ChainSafe - GoLang Implementation of Polkadot Host | Amer Ameen and Elizabeth Binks](https://www.youtube.com/watch?v=vqluOY-ysFI)
 
 #### articles
 
