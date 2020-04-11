@@ -9,4 +9,4 @@ the Host. The Runtime comprises most of the state transition logic for the Polka
 and expected to be upgradable as part of the state transition process. The Polkadot Host consists of parts of
 the protocol, shared mostly among peer-to-peer decentralized cryptographically-secured transaction systems,
 i.e. blockchains whose consensus system is based on the proof-of-stake. The Polkadot Host is planned to be
-stable and static for the lifetime duration of the Polkadot protocol.
+stable and static for the lifetime duration of the Polkadot protocol. Gossamer is an implementation of the Polkadot Host.
