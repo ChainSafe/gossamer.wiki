@@ -23,5 +23,5 @@ Gossamer is an implementation of the Polkadot Host in Go. To learn more about Go
 
 ### Additional Resources
 - [General Resources](./general-resources/)
-- [Developer Resources](./developer-Resources/)
+- [Technical Resources](./developer-Resources/)
 
