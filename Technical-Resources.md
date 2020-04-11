@@ -30,13 +30,16 @@
 - [The State of Crypto Interoperability Explained in Pictures](https://tokeneconomy.co/the-state-of-crypto-interoperability-explained-in-pictures-654cfe4cc167)
 
 **parachains**
+- [The Parachain (Blog Post)](https://medium.com/polkadot-network/polkadot-the-parachain-3808040a769a)
+- [Parachains on Polkadot Wiki](https://wiki.polkadot.network/docs/en/learn-parachains)
+- [Parathreads (Blog Post)](https://polkadot.network/parathreads-parathreads-pay-as-you-go-parachains/)
+- [Parathreads on Polkadot Wiki](https://wiki.polkadot.network/docs/en/learn-parathreads)
 - [The Path of a Parachain Block](https://medium.com/polkadot-network/the-path-of-a-parachain-block-47d05765d7a)
 - [The Path of a Parachain Block (Video)](https://www.youtube.com/watch?v=m0vxqWwFfDs)
 
 **block production & consensus**
 - [BABE Specification](https://research.web3.foundation/en/latest/polkadot/BABE/Babe/)
 - [GRANDPA Specification](https://github.com/w3f/consensus/blob/master/pdf/grandpa.pdf)
-
 - [Polkadot Consensus Part 1: Introduction](https://medium.com/polkadot-network/polkadot-consensus-part-1-introduction-3e3cd6237243)
 - [Polkadot Consensus Part 2: GRANDPA](https://medium.com/polkadot-network/polkadot-consensus-part-2-grandpa-fb1963ef6c70)
 - [Polkadot Consensus Part 3: BABE](https://medium.com/polkadot-network/polkadot-consensus-part-3-babe-dcc2e0dd8878)
