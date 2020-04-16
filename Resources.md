@@ -9,8 +9,8 @@ To start, it would be extremely beneficial to have an understanding of the Polka
 [_Please note: the Polkadot Host was formerly called the Polkadot Runtime Enviornment_]
 
 The Polkadot Host plays two important roles within the Polkadot ecosystem.
-- It implements the fundamental components for a blockchain, such as networking & consensus. These components are not expected to change, and as such, they host part of the blockchain that is expected to change, the Runtime. For more details, check out the section of [Polkadot Host wiki page](https://wiki.polkadot.network/docs/en/learn-polkadot-host).
-- It is a blockchain development framework. Similiar to Web Development frameworks, like React & Angular, that help developers build Web Applications, implementations of the Polkadot Host help developers build blockchains. 
+- It implements the **fundamental components for a blockchain**, such as networking & consensus. These components are not expected to change, and as such, they host part of the blockchain that is expected to change, the Runtime. For more details, check out the section of [Polkadot Host wiki page](https://wiki.polkadot.network/docs/en/learn-polkadot-host).
+- It is **a blockchain development framework**. Similiar to Web Development frameworks, like React & Angular, that help developers build Web Applications, implementations of the Polkadot Host help developers build blockchains. 
 
 As mentioned above, both [Substrate](https://github.com/paritytech/substrate) & [Gossamer](https://github.com/ChainSafe/gossamer) are implementations of the Polkadot Host. 
 
