@@ -10,6 +10,8 @@ gossamer [--global-flags] [--local-flags]
 gossamer [--local-flags] [--global-flags] 
 ```
 
+...
+
 ```
 gossamer [command] [--global-flags] [--local-flags]
 ```
