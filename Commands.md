@@ -20,11 +20,12 @@ gossamer [command] [--global-flags] [--local-flags]
 gossamer [command] [--local-flags] [--global-flags]
 ```
 
-### Invalid formats
 
 ```
 gossamer [--global-flags] [command] [--local-flags]
 ```
+
+### Invalid formats
 
 ```
 gossamer [--local-flags] [command] [--global-flags] 
