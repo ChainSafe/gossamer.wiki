@@ -26,11 +26,17 @@ gossamer [command] [--local-flags] [--global-flags]
 
 ### Invalid formats
 
+_please note the location of `[--local-flags]` in relation to `[command]`_
+
 ```
 gossamer [--local-flags] [command] [--global-flags] 
 ```
 
 ```
 gossamer [--local-flags] [--global-flags] [command] 
+```
+
+```
+gossamer [--global-flags] [--local-flags] [command] 
 ```
 
