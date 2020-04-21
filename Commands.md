@@ -13,16 +13,15 @@ gossamer [--local-flags] [--global-flags]
 ...
 
 ```
+gossamer [--global-flags] [command] [--local-flags]
+```
+
+```
 gossamer [command] [--global-flags] [--local-flags]
 ```
 
 ```
 gossamer [command] [--local-flags] [--global-flags]
-```
-
-
-```
-gossamer [--global-flags] [command] [--local-flags]
 ```
 
 ### Invalid formats
