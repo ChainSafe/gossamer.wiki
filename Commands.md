@@ -26,7 +26,7 @@ gossamer [command] [--local-flags] [--global-flags]
 
 ### Invalid formats
 
-_`[--local-flags]` must come after `[command]`_
+_please note that `[--local-flags]` must come after `[command]`_
 
 ```
 gossamer [--local-flags] [command] [--global-flags] 
