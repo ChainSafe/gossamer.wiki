@@ -3,7 +3,7 @@ Here you will find resources to help facilitate your learning about _Polkadot_, 
 
 
 ### Polkadot Network
-To start, it would be extremely beneficial to have an understanding of the Polkadot Network. To understand the motivation behind Polkadot's creation and what makes it unique, check out this great blog post: ["A brief summary of everything Substrate and Polkadot"](https://medium.com/polkadot-network/a-brief-summary-of-everything-substrate-and-polkadot-f1f21071499d). While reading this, it would be helpful to note that [Substrate](https://github.com/paritytech/substrate) & [Gossamer](https://github.com/ChainSafe/gossamer) are both implementations of the Polkadot Host. 
+To start, it would be extremely beneficial to have an understanding of the Polkadot Network. For a high-level introduction to Polkadot, check out the [light paper](https://polkadot.network/Polkadot-lightpaper.pdf). To understand the motivation behind Polkadot's creation and what makes it unique, check out this great blog post: ["A brief summary of everything Substrate and Polkadot"](https://medium.com/polkadot-network/a-brief-summary-of-everything-substrate-and-polkadot-f1f21071499d). While reading this, it would be helpful to note that [Substrate](https://github.com/paritytech/substrate) & [Gossamer](https://github.com/ChainSafe/gossamer) are both implementations of the Polkadot Host. 
 
 ### Polkadot Host
 [_Please note: the Polkadot Host was formerly called the Polkadot Runtime Enviornment_]
