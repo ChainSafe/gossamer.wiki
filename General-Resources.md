@@ -23,6 +23,7 @@
 
 #### docs
 
+- [Polkadot Lightpaper](https://polkadot.network/Polkadot-lightpaper.pdf)
 - Web3 Foundation's [General Grants Program](https://github.com/w3f/General-Grants-Program)
 
 #### articles
