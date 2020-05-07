@@ -2,7 +2,7 @@
 
 Here you will find resources to help facilitate your learning about _Polkadot_, the _Polkadot Host_ (formerly known as the _Polkadot Runtime Enviornment_), and _Gossamer_. Don't worry if you are unfamiliar with these [terms](https://github.com/ChainSafe/gossamer/wiki/Resources/), the resources listed here assume no prior knowledge about them. That being said, it would be helpful to have a basic understanding of existing blockchains such as Bitcoin & Ethereum. 
 
-## Polkadot Network
+## Polkadot
 
 To start, it would be extremely beneficial to have an understanding of the Polkadot Network. For a high-level introduction to Polkadot, check out the [lightpaper](https://polkadot.network/Polkadot-lightpaper.pdf). To understand the motivation behind Polkadot's creation and what makes it unique, check out this great blog post: ["A brief summary of everything Substrate and Polkadot"](https://medium.com/polkadot-network/a-brief-summary-of-everything-substrate-and-polkadot-f1f21071499d). While reading this, it would be helpful to note that [Substrate](https://github.com/paritytech/substrate) & [Gossamer](https://github.com/ChainSafe/gossamer) are both implementations of the Polkadot Host. 
 
