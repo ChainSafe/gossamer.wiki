@@ -44,7 +44,6 @@ Let us know if if you have any feedback on how we can improve our documentation 
 
     - [General Resources](./general-resources/)
     - [Technical Resources](./technical-resources/)
-    - [General Vocabulary](./general-vocabulary/)
 
 - **[Appendix](./appendix/)**
 
