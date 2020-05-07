@@ -25,7 +25,9 @@ Gossamer is an implementation of the Polkadot Host in Go. To learn more about Go
 - To understand the vision behind Gossamer and how it fits into the Polkadot ecosystem, please read this blog post: ["The Future of Polkadot in Golang: Gossamer"](https://medium.com/chainsafe-systems/the-future-of-polkadot-in-golang-gossamer-3345f0d6143d).
 - For a more technical explanation, we recommend watching this [video](https://medium.com/chainsafe-systems/the-future-of-polkadot-in-golang-gossamer-3345f0d6143d).
 
-## Gossamer Resources
+## List of Resources
+
+### Gossamer Resources
 
 #### videos
 
@@ -47,7 +49,7 @@ Gossamer is an implementation of the Polkadot Host in Go. To learn more about Go
 
 - [The Future of Polkadot in Golang: Gossamer](https://medium.com/chainsafe-systems/the-future-of-polkadot-in-golang-gossamer-3345f0d6143d) - February 24th 2020
 
-## Web3 Resources
+### Web3 Resources
 
 #### docs
 
@@ -59,7 +61,7 @@ Gossamer is an implementation of the Polkadot Host in Go. To learn more about Go
 
 - [Why Wy Need Web 3.0](https://medium.com/@gavofyork/why-we-need-web-3-0-5da4f2bf95ab)
 
-## Polkadot Resources
+### Polkadot Resources
 
 #### docs
 
@@ -79,7 +81,7 @@ Gossamer is an implementation of the Polkadot Host in Go. To learn more about Go
 
 - [Polkadot Telemetry Service](https://telemetry.polkadot.io/#/Kusama)
 
-## Substrate Resources
+### Substrate Resources
 
 #### docs
 
