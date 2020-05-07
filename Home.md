@@ -21,7 +21,7 @@ Gossamer includes official node implementations for major blockchains within the
 
 - If you are already familiar with Gossamer and the Polkadot ecosystem, or you just want to dive in, head over to [Get Started](Get-Started) to run your first node using Gossamer.
 
-- If you are looking to build a node with Gossamer, take a look below to learn how Gossamer can be used to build and run custom node implementations.
+- If you are looking to build a node with Gossamer, take a look at **Gossamer Framework** below to learn how Gossamer can be used to build and run custom node implementations.
 
 Let us know if if you have any feedback on how we can improve our documentation or if there are any resources you would like to see added. Also, contributions to the wiki are welcome! If you would like to contribute, please follow our [Wiki Guidelines](./wiki-guidelines/).
 
