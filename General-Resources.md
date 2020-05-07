@@ -26,7 +26,7 @@ Gossamer is an implementation of the Polkadot Host in Go. To learn more about Go
 - To understand the vision behind Gossamer and how it fits into the Polkadot ecosystem, please read this blog post: ["The Future of Polkadot in Golang: Gossamer"](https://medium.com/chainsafe-systems/the-future-of-polkadot-in-golang-gossamer-3345f0d6143d).
 - For a more technical explanation, we recommend watching this [video](https://medium.com/chainsafe-systems/the-future-of-polkadot-in-golang-gossamer-3345f0d6143d).
 
-## List of Resources
+## Additional Resources
 
 ### Gossamer Resources
 
