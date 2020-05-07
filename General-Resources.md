@@ -96,6 +96,6 @@ Gossamer is an implementation of the Polkadot Host in Go. To learn more about Go
 
 #### articles
 
-- [Why Wy Need Web 3.0](https://medium.com/@gavofyork/why-we-need-web-3-0-5da4f2bf95ab)
+- [Why Wy Need Web 3.0](https://medium.com/@gavofyork/why-we-need-web-3-0-5da4f2bf95ab) - September 12th 2018
 
 
