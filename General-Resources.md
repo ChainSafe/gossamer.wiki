@@ -88,7 +88,7 @@ Gossamer is an implementation of the Polkadot Host in Go. To learn more about Go
 
 - [A brief summary of everything Substrate and Polkadot](https://medium.com/polkadot-network/a-brief-summary-of-everything-substrate-and-polkadot-f1f21071499d) - March 18th 2019
 
-### Web3
+### Web3 Foundation
 
 #### docs
 
