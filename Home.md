@@ -43,7 +43,7 @@ Let us know if if you have any feedback on how we can improve our documentation 
 - **[Resources](./resources/)**
 
     - [General Resources](./general-resources/)
-    - [Technical Resources](./technical-resources/)
+    - [Developer Resources](./developer-resources/)
 
 - **[Appendix](./appendix/)**
 
