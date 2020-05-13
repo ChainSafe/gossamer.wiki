@@ -1,3 +1,3 @@
 - [General Resources](./general-resources/)
 
-- [Technical Resources](./technical-resources/)
+- [Developer Resources](./developer-resources/)
