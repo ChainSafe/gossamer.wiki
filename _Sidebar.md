@@ -14,8 +14,8 @@
 
 - **[Architecture](./architecture/)**
 
-    - [Gossamer Architecture](./gossamer-architecture/)
-    - [Gossamer Packages](./gossamer-packages/)
+    - [Specification](./gossamer-architecture/)
+    - [Packages](./gossamer-packages/)
 
 - **[Resources](./resources/)**
 
