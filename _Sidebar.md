@@ -8,15 +8,15 @@
 
 - **[Build Nodes](./build-nodes/)**
 
-    - [Framework](./gossamer-framework/)
+    - [Gossamer Framework](./gossamer-framework/)
     - [Importing a Runtime](./importing-a-runtime/)
-    - [Building Services](./building-node-services/)
-    - [Building a Node](./building-a-base-node/)
+    - [Building Node Services](./building-node-services/)
+    - [Building Custom Nodes](./building-custom-nodes/)
 
 - **[Architecture](./architecture/)**
 
-    - [Architecture](./gossamer-architecture/)
-    - [Packages](./gossamer-packages/)
+    - [Gossamer Architecture](./gossamer-architecture/)
+    - [Gossamer Packages](./gossamer-packages/)
 
 - **[Resources](./resources/)**
 
