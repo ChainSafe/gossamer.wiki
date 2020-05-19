@@ -9,9 +9,9 @@
 - **[Build Nodes](./build-nodes/)**
 
     - [Gossamer Framework](./gossamer-framework/)
-    - [Import Custom Runtime](./importing-a-runtime/)
-    - [Build Custom Services](./building-node-services/)
-    - [Build Custom Base Node](./building-node-services/)
+    - [Import Runtime](./importing-a-runtime/)
+    - [Build Services](./building-node-services/)
+    - [Build Base Node](./building-node-services/)
 
 - **[Architecture](./architecture/)**
 
