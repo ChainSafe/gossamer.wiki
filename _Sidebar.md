@@ -10,7 +10,7 @@
 
     - [Framework Overview](./gossamer-framework/)
     - [Importing a Runtime](./importing-a-runtime/)
-    - [Customizing Services](./customizing-services/)
+    - [Customize a Service](./customize-a-service/)
 
 - **[Architecture](./architecture/)**
 
