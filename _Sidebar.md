@@ -11,16 +11,13 @@
     - [Gossamer Framework](./gossamer-framework/)
     - [Importing a Runtime](./importing-a-runtime/)
     - [Building Node Services](./building-node-services/)
-
-- **[Architecture](./architecture/)**
-
     - [Gossamer Architecture](./gossamer-architecture/)
-    - [Gossamer Packages](./gossamer-packages/)
 
 - **[Resources](./resources/)**
 
     - [General Resources](./general-resources/)
     - [Developer Resources](./developer-resources/)
+    - [Gossamer Packages](./gossamer-packages/)
 
 - **[Appendix](./appendix/)**
 
