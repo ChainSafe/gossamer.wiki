@@ -11,7 +11,6 @@
     - [Framework Overview](./gossamer-framework/)
     - [Importing a Runtime](./importing-a-runtime/)
     - [Build Node Services](./build-node-services/)
-    - [Build Base Nodes](./build-base-nodes/)
 
 - **[Architecture](./architecture/)**
 
