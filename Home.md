@@ -55,3 +55,5 @@ Let us know if if you have any feedback on how we can improve our documentation 
     - [SCALE Codec Examples](./scale-codec-examples/)
 
 - **[Wiki Guidelines](./wiki-guidelines/)**
+
+<br/>
