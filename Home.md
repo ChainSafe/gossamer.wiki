@@ -37,7 +37,7 @@ Let us know if if you have any feedback on how we can improve our documentation 
 
     - [Gossamer Framework](./gossamer-framework/)
     - [Importing a Runtime](./importing-a-runtime/)
-    - [Build Node Services](./build-node-services/)
+    - [Building Node Services](./building-node-services/)
     - [Gossamer Architecture](./gossamer-architecture/)
     - [Gossamer Packages](./gossamer-packages/)
 
