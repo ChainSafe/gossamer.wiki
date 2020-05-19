@@ -28,3 +28,5 @@
     - [SCALE Examples](./scale-codec-examples/)
 
 - **[Wiki Guidelines](./wiki-guidelines/)**
+
+<br/>
