@@ -11,7 +11,7 @@
     - [Gossamer Framework](./gossamer-framework/)
     - [Custom Runtime](./importing-a-runtime/)
     - [Custom Services](./building-node-services/)
-    - [Custom Base Node](./building-node-services/)
+    - [Custom Protocol](./building-node-services/)
 
 - **[Architecture](./architecture/)**
 
