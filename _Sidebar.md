@@ -10,8 +10,8 @@
 
     - [Framework Overview](./gossamer-framework/)
     - [Import a Runtime](./importing-a-runtime/)
-    - [Build Node Services](./build-node-services/)
-    - [Build a Base Node](./build-a-base-node/)
+    - [Custom Node Services](./custom-node-services/)
+    - [Custom Base Nodes](./custom-base-nodes/)
 
 - **[Architecture](./architecture/)**
 
