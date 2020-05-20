@@ -47,7 +47,6 @@ Also, we recommend that you review [Gossamer Architecture](./gossamer-architectu
 
 - **[Build Nodes](./build-nodes/)**
 
-    - [Gossamer Framework](./gossamer-framework/)
     - [Importing a Runtime](./importing-a-runtime/)
     - [Building Node Services](./building-node-services/)
 
