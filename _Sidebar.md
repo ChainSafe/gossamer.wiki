@@ -3,11 +3,11 @@
 - **[Run Nodes](./run-nodes/)**
 
     - [Get Started](./get-started/)
-    - [Configuration](./configuration/)
     - [Commands](./commands/)
 
 - **[Build Nodes](./build-nodes/)**
 
+    - [Node Configuration](./node-configuration/)
     - [Importing a Runtime](./importing-a-runtime/)
     - [Building Node Services](./building-node-services/)
 
