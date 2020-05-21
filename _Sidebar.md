@@ -8,7 +8,7 @@
 - **[Build Nodes](./build-nodes/)**
 
     - [Configuration](./configuration/)
-    - [Runtime Imports](./runtime-imports/)
+    - [Import Runtime](./import-runtime/)
     - [Node Services](./node-services/)
 
 - **[Architecture](./architecture/)**
