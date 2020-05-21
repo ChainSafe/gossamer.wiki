@@ -44,7 +44,7 @@
 - [Polkadot Consensus Part 2: GRANDPA](https://medium.com/polkadot-network/polkadot-consensus-part-2-grandpa-fb1963ef6c70)
 - [Polkadot Consensus Part 3: BABE](https://medium.com/polkadot-network/polkadot-consensus-part-3-babe-dcc2e0dd8878)
 - [Polkadot Consensus Part 4: Security](https://medium.com/polkadot-network/polkadot-consensus-part-4-security-eb3180b6d7e4)
-
+- [Staking Diagram](https://matrix-client.matrix.org/_matrix/media/r0/download/web3.foundation/cREGRimorZepfWQKbsFLklRa)
 
 ### Substrate
 
