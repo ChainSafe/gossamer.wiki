@@ -1,10 +1,5 @@
 - **[Home](./home/)**
 
-- **[Resources](./resources/)**
-
-    - [General Resources](./general-resources/)
-    - [Developer Resources](./developer-resources/)
-
 - **[Run Nodes](./run-nodes/)**
 
     - [Get Started](./get-started/)
@@ -21,11 +16,16 @@
     - [Gossamer Architecture](./gossamer-architecture/)
     - [Gossamer Packages](./gossamer-packages/)
 
+
+- **[Resources](./resources/)**
+
+    - [General Resources](./general-resources/)
+    - [Developer Resources](./developer-resources/)
+    - [Wiki Guidelines](./wiki-guidelines/)
+
 - **[Appendix](./appendix/)**
 
     - [Integration Tests](./integration-tests/)
     - [SCALE Examples](./scale-codec-examples/)
-
-- **[Wiki Guidelines](./wiki-guidelines/)**
 
 <br/>
