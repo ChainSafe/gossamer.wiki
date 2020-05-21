@@ -1,4 +1,4 @@
-- [Gossamer Framework](./gossamer-framework/)
+- [Configuration](./configuration/)
 
 - [Importing a Runtime](./importing-a-runtime/)
 
