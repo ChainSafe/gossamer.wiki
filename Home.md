@@ -48,7 +48,7 @@ Also, we recommend that you review [Gossamer Architecture](./gossamer-architectu
 
     - [Configuration](./configuration/)
     - [Importing a Runtime](./importing-a-runtime/)
-    - [Custom Services](./custom-services/)
+    - [Building Services](./building-services/)
 
 - **[Architecture](./architecture/)**
 
