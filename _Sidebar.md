@@ -21,11 +21,12 @@
 
     - [General Resources](./general-resources/)
     - [Developer Resources](./developer-resources/)
-    - [Wiki Guidelines](./wiki-guidelines/)
 
 - **[Appendix](./appendix/)**
 
     - [Integration Tests](./integration-tests/)
     - [SCALE Examples](./scale-codec-examples/)
+
+- **[Wiki Guidelines](./wiki-guidelines/)**
 
 <br/>
