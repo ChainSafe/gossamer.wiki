@@ -7,7 +7,7 @@
 
 - **[Build Nodes](./build-nodes/)**
 
-    - [Configuration](./configuration/)
+    - [Configuring a Node](./configuring-a-node/)
     - [Importing a Runtime](./importing-a-runtime/)
     - [Custom Services](./custom-services/)
 
