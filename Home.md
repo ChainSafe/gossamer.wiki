@@ -35,8 +35,6 @@ Gossamer is a ***modular blockchain framework*** used to build and run node impl
 
 - The ***most advanced***  way to use the framework is building custom node services or a custom base node implementation (see [Build Node Services](./build-node-services/)).
 
-Also, we recommend that you review [Gossamer Architecture](./gossamer-architecture/) and [Gossamer Packages](./gossamer-packages/) and introduce yourself to the core developer team if you are using or planning to use the Gossamer framework as a ***more advanced*** or ***most advanced*** user.
-
 ## Table of Contents
 
 - **[Run Nodes](./run-nodes/)**
