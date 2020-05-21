@@ -9,7 +9,7 @@
 
     - [Configuration](./configuration/)
     - [Importing a Runtime](./importing-a-runtime/)
-    - [Build Node Services](./build-node-services/)
+    - [Building Services](./building-services/)
 
 - **[Architecture](./architecture/)**
 
