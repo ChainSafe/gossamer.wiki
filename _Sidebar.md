@@ -15,7 +15,7 @@
 
     - [Host Implementation](./host-implementation/)
     - [Package Architecture](./package-architecture/)
-    - [Integration Tests](./Integration Tests/)
+    - [Integration Tests](./integration-tests/)
 
 - **[Resources](./resources/)**
 
