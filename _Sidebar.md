@@ -15,7 +15,7 @@
 
     - [Gossamer Architecture](./gossamer-architecture/)
     - [Gossamer Packages](./gossamer-packages/)
-    - [Integration Tests](./integration-tests/)
+    - [Integration Test Framework](./integration-tests/)
 
 - **[Resources](./resources/)**
 
