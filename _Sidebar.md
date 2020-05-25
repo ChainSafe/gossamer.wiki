@@ -13,7 +13,7 @@
 
 - **[Architecture](./architecture/)**
 
-    - [Gossamer Architecture](./gossamer-architecture/)
+    - [Architecture](./architecture-spec/)
     - [Package Overview](./package-overview/)
     - [Integration Tests](./integration-tests/)
 
