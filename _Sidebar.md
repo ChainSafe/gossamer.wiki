@@ -15,7 +15,7 @@
 
     - [Implementation](./implementation/)
     - [Package Overview](./package-overview/)
-    - [Integration Tests](./integration-tests/)
+    - [Test Framework](./test-framework/)
 
 - **[Resources](./resources/)**
 
