@@ -65,8 +65,7 @@ _work in progress_
 
 - **[Appendix](./appendix/)**
 
-    - [SCALE Codec Examples](./scale-codec-examples/)
+    - [SCALE Examples](./scale-codec-examples/)
 
 - **[Wiki Guidelines](./wiki-guidelines/)**
-
 <br/>
