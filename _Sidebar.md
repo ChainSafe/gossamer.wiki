@@ -13,7 +13,7 @@
 
 - **[Architecture](./architecture/)**
 
-    - [Architecture](./architecture-spec/)
+    - [Specification WIP](./specification-wip/)
     - [Package Overview](./package-overview/)
     - [Integration Tests](./integration-tests/)
 
