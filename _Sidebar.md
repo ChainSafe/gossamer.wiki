@@ -14,7 +14,7 @@
 - **[Architecture](./architecture/)**
 
     - [Gossamer Architecture](./gossamer-architecture/)
-    - [List of Packages](./list-of-packages/)
+    - [Gossamer Packages](./gossamer-packages/)
     - [Integration Tests](./integration-tests/)
 
 - **[Resources](./resources/)**
