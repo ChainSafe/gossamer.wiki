@@ -13,7 +13,7 @@
 
 - **[Architecture](./architecture/)**
 
-    - [Implementation](./implementation/)
+    - [Dot Implementation](./dot-implementation/)
     - [Gossamer Packages](./gossamer-packages/)
     - [Integration Tests](./integration-tests/)
 
