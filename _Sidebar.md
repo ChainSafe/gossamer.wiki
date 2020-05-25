@@ -11,16 +11,16 @@
     - [Import Runtime](./import-runtime/)
     - [Build Services](./build-services/)
 
-- **[Resources](./resources/)**
-
-    - [General Resources](./general-resources/)
-    - [Developer Resources](./developer-resources/)
-
 - **[Architecture](./architecture/)**
 
     - [Implementation](./implementation/)
     - [Package Overview](./package-overview/)
     - [Test Framework](./test-framework/)
+
+- **[Resources](./resources/)**
+
+    - [General Resources](./general-resources/)
+    - [Developer Resources](./developer-resources/)
 
 - **[Appendix](./appendix/)**
 
