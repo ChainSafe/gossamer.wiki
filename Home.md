@@ -55,7 +55,7 @@ _work in progress_
 - **[Architecture](./architecture/)**
 
     - [Implementation](./implementation/)
-    - [Packages Overview](./packages-overview/)
+    - [Package Overview](./package-overview/)
     - [Test Framework](./test-framework/)
 
 - **[Resources](./resources/)**
