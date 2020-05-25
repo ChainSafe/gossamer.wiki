@@ -37,6 +37,8 @@ Gossamer is a ***modular blockchain framework*** used to build and run node impl
 
 - The ***most advanced***  way to use the framework is building custom node services or a custom base node implementation (see [Building Services](./building-services/)).
 
+_work in progress_
+
 ## Table of Contents
 
 - **[Run Nodes](./run-nodes/)**
@@ -54,6 +56,7 @@ Gossamer is a ***modular blockchain framework*** used to build and run node impl
 
     - [Gossamer Architecture](./gossamer-architecture/)
     - [Gossamer Packages](./gossamer-packages/)
+    - [Integration Tests](./integration-tests/)
 
 - **[Resources](./resources/)**
 
@@ -62,7 +65,6 @@ Gossamer is a ***modular blockchain framework*** used to build and run node impl
 
 - **[Appendix](./appendix/)**
 
-    - [Integration Tests](./integration-tests/)
     - [SCALE Codec Examples](./scale-codec-examples/)
 
 - **[Wiki Guidelines](./wiki-guidelines/)**
