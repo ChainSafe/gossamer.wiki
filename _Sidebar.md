@@ -19,7 +19,7 @@
 
 - **[Resources](./resources/)**
 
-    - [General Introduction](./general-introduction/)
+    - [Resource Overview](./resources-overview/)
     - [General Resources](./general-resources/)
     - [Developer Resources](./developer-resources/)
 
