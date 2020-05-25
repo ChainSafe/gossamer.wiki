@@ -55,7 +55,7 @@ _work in progress_
 - **[Architecture](./architecture/)**
 
     - [Gossamer Architecture](./gossamer-architecture/)
-    - [Gossamer Packages](./gossamer-packages/)
+    - [Gossamer API / Packages](./gossamer-packages/)
     - [Gossamer Test Framework](./gossamer-test-framework-)
 
 - **[Resources](./resources/)**
