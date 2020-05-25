@@ -33,9 +33,9 @@ Gossamer is a ***modular blockchain framework*** used to build and run node impl
 
 - The ***simplest*** way to use the framework is using the base node implementation with a custom configuration file (see [Configuration](./configuration/)).
 
-- The ***more advanced***  way to use the framework is using the base node implementation with a compiled runtime and custom runtime imports (see [Importing a Runtime](./importing-a-runtime/)). 
+- The ***more advanced***  way to use the framework is using the base node implementation with a compiled runtime and custom runtime imports (see [Import Runtime](./import-runtime/)). 
 
-- The ***most advanced***  way to use the framework is building custom node services or a custom base node implementation (see [Building Services](./building-services/)).
+- The ***most advanced***  way to use the framework is building custom node services or a custom base node implementation (see [Build Services](./build-services/)).
 
 _work in progress_
 
@@ -49,14 +49,14 @@ _work in progress_
 - **[Build Nodes](./build-nodes/)**
 
     - [Configuration](./configuration/)
-    - [Importing a Runtime](./importing-a-runtime/)
-    - [Building Services](./building-services/)
+    - [Import Runtime](./import-runtime/)
+    - [Build Services](./build-services/)
 
 - **[Architecture](./architecture/)**
 
-    - [Gossamer Architecture](./gossamer-architecture/)
-    - [Gossamer Packages](./gossamer-packages/)
-    - [Gossamer Test Framework](./gossamer-test-framework/)
+    - [Implementation](./implementation/)
+    - [Packages Overview](./packages-overview/)
+    - [Test Framework](./test-framework/)
 
 - **[Resources](./resources/)**
 
