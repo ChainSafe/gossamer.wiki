@@ -15,7 +15,7 @@
 
     - [Host Implementation](./host-implementation/)
     - [Gossamer Packages](./gossamer-packages/)
-    - [Regression Tests](./integration-tests/)
+    - [Integration Tests](./integration-tests/)
 
 - **[Resources](./resources/)**
 
