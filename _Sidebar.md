@@ -15,6 +15,7 @@
 
     - [Gossamer Architecture](./gossamer-architecture/)
     - [Gossamer Packages](./gossamer-packages/)
+    - [Gossamer Test Framework](./gossamer-test-framework/)
 
 - **[Resources](./resources/)**
 
@@ -23,7 +24,6 @@
 
 - **[Appendix](./appendix/)**
 
-    - [Integration Tests](./integration-tests/)
     - [SCALE Examples](./scale-codec-examples/)
 
 - **[Wiki Guidelines](./wiki-guidelines/)**
