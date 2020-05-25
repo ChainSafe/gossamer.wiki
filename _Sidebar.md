@@ -15,7 +15,6 @@
 
     - [Host Implementation](./host-implementation/)
     - [Gossamer Packages](./gossamer-packages/)
-    - [Integration Tests](./integration-tests/)
 
 - **[Resources](./resources/)**
 
@@ -24,6 +23,7 @@
 
 - **[Appendix](./appendix/)**
 
+    - [Integration Tests](./integration-tests/)
     - [SCALE Examples](./scale-codec-examples/)
 
 - **[Wiki Guidelines](./wiki-guidelines/)**
