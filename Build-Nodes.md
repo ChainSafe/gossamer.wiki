@@ -1,6 +1,6 @@
 - [Configuration](./configuration/)
 
-- [Importing a Runtime](./importing-a-runtime/)
+- [Import Runtime](./import-runtime/)
 
-- [Building Services](./building-services/)
+- [Build Services](./build-services/)
 
