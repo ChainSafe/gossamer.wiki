@@ -14,7 +14,7 @@
 - **[Architecture](./architecture/)**
 
     - [Host Implementation](./host-implementation/)
-    - [Package Architecture](./package-architecture/)
+    - [Gossamer Packages](./gossamer-packages/)
     - [Integration Tests](./integration-tests/)
 
 - **[Resources](./resources/)**
