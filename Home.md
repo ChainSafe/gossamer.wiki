@@ -56,7 +56,7 @@ _work in progress_
 
     - [Gossamer Architecture](./gossamer-architecture/)
     - [Gossamer Packages](./gossamer-packages/)
-    - [Integration Tests](./integration-tests/)
+    - [Gossamer Test Framework](./gossamer-test-framework-)
 
 - **[Resources](./resources/)**
 
