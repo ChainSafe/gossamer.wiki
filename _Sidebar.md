@@ -14,7 +14,7 @@
 - **[Architecture](./architecture/)**
 
     - [Implementation](./implementation/)
-    - [Package Overview](./package-overview/)
+    - [Package Structure](./package-structure/)
     - [Test Framework](./test-framework/)
 
 - **[Resources](./resources/)**
