@@ -13,7 +13,7 @@
 
 - **[Host Node](./host-node/)**
 
-    - [Architecture](./architecture/)
+    - [Host Architecture](./host-architecture/)
     - [Package Overview](./package-overview/)
     - [Integration Tests](./integration-tests/)
 
