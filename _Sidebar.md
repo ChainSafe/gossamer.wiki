@@ -14,7 +14,7 @@
 - **[Architecture](./architecture/)**
 
     - [Host Architecture](./host-architecture/)
-    - [Modular Packages](./modular-packages/)
+    - [Package Overview](./package-overview/)
     - [Integration Tests](./integration-tests/)
 
 - **[Resources](./resources/)**
