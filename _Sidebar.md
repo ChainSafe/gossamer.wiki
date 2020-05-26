@@ -11,10 +11,10 @@
     - [Import Runtime](./import-runtime/)
     - [Build Services](./build-services/)
 
-- **[Architecture](./architecture/)**
+- **[Host Node](./host-node/)**
 
-    - [Implementation](./implementation/)
-    - [Package Overview](./package-overview/)
+    - [Architecture](./architecture/)
+    - [Host Framework](./host-framework/)
     - [Test Framework](./test-framework/)
 
 - **[Resources](./resources/)**
