@@ -44,9 +44,9 @@ Let us know if if you have any feedback on how we can improve our documentation 
 
 - **[Architecture](./architecture/)**
 
-    - [Node Architecture](./node-architecture/)
+    - [Implementation](./implementation/)
     - [Package Library](./package-library/)
-    - [Integration Tests](./integration-tests/)
+    - [Test Framework](./test-framework/)
 
 - **[Resources](./resources/)**
 
