@@ -11,7 +11,7 @@
     - [Importing a Runtime](./importing-a-runtime/)
     - [Building Services](./building-services/)
 
-- **[Architecture](./architecture/)**
+- **[Implementation](./implementation/)**
 
     - [Node Architecture](./node-architecture/)
     - [Package Overview](./package-overview/)
