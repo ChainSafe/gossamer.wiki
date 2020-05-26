@@ -41,6 +41,7 @@ _work in progress_
 
 ## Table of Contents
 
+
 - **[Run Nodes](./run-nodes/)**
 
     - [Get Started](./get-started/)
@@ -49,14 +50,14 @@ _work in progress_
 - **[Build Nodes](./build-nodes/)**
 
     - [Configuration](./configuration/)
-    - [Import Runtime](./import-runtime/)
-    - [Build Services](./build-services/)
+    - [Importing a Runtime](./importing-a-runtime/)
+    - [Building Services](./building-services/)
 
-- **[Architecture](./architecture/)**
+- **[Host Node](./host-node/)**
 
-    - [Implementation](./implementation/)
+    - [Architecture](./architecture/)
     - [Package Overview](./package-overview/)
-    - [Test Framework](./test-framework/)
+    - [Integration Tests](./integration-tests/)
 
 - **[Resources](./resources/)**
 
@@ -68,4 +69,5 @@ _work in progress_
     - [SCALE Examples](./scale-codec-examples/)
 
 - **[Wiki Guidelines](./wiki-guidelines/)**
+
 <br/>
