@@ -15,7 +15,7 @@
 
     - [Architecture](./architecture/)
     - [Host Packages](./host-packages/)
-    - [Test Framework](./test-framework/)
+    - [Integration Tests](./integration-tests/)
 
 - **[Resources](./resources/)**
 
