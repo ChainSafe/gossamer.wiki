@@ -15,7 +15,7 @@
 
     - [Node Architecture](./node-architecture/)
     - [Package Library](./package-library/)
-    - [Integration Tests](./integration-tests/)
+    - [Test Framework](./test-framework/)
 
 - **[Resources](./resources/)**
 
