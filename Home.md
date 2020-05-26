@@ -45,7 +45,7 @@ Let us know if if you have any feedback on how we can improve our documentation 
 - **[Architecture](./architecture/)**
 
     - [Host Architecture](./host-architecture/)
-    - [Modular Packages](./modular-packages/)
+    - [Package Overview](./package-overview/)
     - [Integration Tests](./integration-tests/)
 
 - **[Resources](./resources/)**
