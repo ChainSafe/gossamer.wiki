@@ -44,8 +44,8 @@ Let us know if if you have any feedback on how we can improve our documentation 
 
 - **[Architecture](./architecture/)**
 
-    - [Host Architecture](./host-architecture/)
-    - [Package Overview](./package-overview/)
+    - [Node Architecture](./node-architecture/)
+    - [Package Library](./package-library/)
     - [Integration Tests](./integration-tests/)
 
 - **[Resources](./resources/)**
