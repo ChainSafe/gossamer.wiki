@@ -40,12 +40,12 @@ Let us know if if you have any feedback on how we can improve our documentation 
 
     - [Configuration](./configuration/)
     - [Importing a Runtime](./importing-a-runtime/)
-    - [Building Services](./building-services/)
+    - [Custom Services](./custom-services/)
 
-- **[Host Node](./host-node/)**
+- **[Architecture](./architecture/)**
 
-    - [Architecture](./architecture/)
-    - [Package Overview](./package-overview/)
+    - [Host Architecture](./host-architecture/)
+    - [Modular Packages](./modular-packages/)
     - [Integration Tests](./integration-tests/)
 
 - **[Resources](./resources/)**
