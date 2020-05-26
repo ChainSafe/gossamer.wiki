@@ -14,7 +14,7 @@
 - **[Host Node](./host-node/)**
 
     - [Architecture](./architecture/)
-    - [Host Packages](./host-packages/)
+    - [Package Library](./package-library/)
     - [Integration Tests](./integration-tests/)
 
 - **[Resources](./resources/)**
