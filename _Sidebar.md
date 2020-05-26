@@ -13,7 +13,7 @@
 
 - **[Architecture](./architecture/)**
 
-    - [Node Architecture](./node-architecture/)
+    - [Implementation](./implementation/)
     - [Package Library](./package-library/)
     - [Test Framework](./test-framework/)
 
