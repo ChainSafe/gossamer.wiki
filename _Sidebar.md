@@ -3,7 +3,7 @@
 - **[Run Nodes](./run-nodes/)**
 
     - [Get Started](./get-started/)
-    - [Commands](./commands/)
+    - [All Commands](./all-commands/)
 
 - **[Build Nodes](./build-nodes/)**
 
