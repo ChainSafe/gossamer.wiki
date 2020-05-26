@@ -8,8 +8,8 @@
 - **[Build Nodes](./build-nodes/)**
 
     - [Node Configuration](./node-configuration/)
-    - [Importing a Runtime](./importing-a-runtime/)
-    - [Build Custom Nodes](./build-custom-nodes/)
+    - [Runtime Configuration](./runtime-configuration/)
+    - [Custom Node Services](./custom-node-services/)
 
 - **[Architecture](./architecture/)**
 
