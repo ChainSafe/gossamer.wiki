@@ -2,21 +2,25 @@ Gossamer is a ***modular blockchain framework***; it was designed with a package
 
 Gossamer packages can be categorized into **four package types**:
 
-- **[Cfg Packages](#Cfg-Packages)**
+- **[cfg packages](#cfg-packages)**
 
     - `cfg/...` - _configuration packages for official node implementations_
 
-- **[Cmd Packages](#Cmd-Packages)**
+- **[cmd packages](#cmd-packages)**
 
     - `cmd/...` - _command packages for running nodes and other services_
 
-- **[Dot Packages](#Dot-Packages)**
+- **[dot packages](#dot-packages)**
 
     - `dot/...` - _the dot node package and dot node service packages_
 
-- **[Lib Packages](#Lib-Packages)**
+- **[lib packages](#lib-packages)**
 
     - `lib/...` - _modular packages for building nodes and other services_
+
+- **[tests packages](#tests-packages)**
+
+    - `tests/...` - _test packages for test framework (ie, integration tests)_
 
 ## Cfg Packages
 
