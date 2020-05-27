@@ -13,7 +13,7 @@
 
 - **[Implementation](./implementation/)**
 
-    - [Host Architecture](./host-architecture/)
+    - [Dot Architecture](./dot-architecture/)
     - [Package Library](./package-library/)
     - [Test Framework](./test-framework/)
 
