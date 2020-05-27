@@ -1,6 +1,6 @@
 Gossamer is a ***modular blockchain framework***; it was designed with a package architecture that makes it possible for developers to reuse Gossamer packages to build and run custom node services, node implementations, and other supporting tools and services.
 
-Gossamer packages can be categorized into **four package types**:
+Gossamer packages can be categorized into **five package types**:
 
 - **[cfg packages](#cfg-packages)**
 
@@ -117,3 +117,7 @@ Gossamer packages can be categorized into **four package types**:
 #### `lib/utils`
 
 - the **utils package** is used to manage node and test directories
+
+## test packages
+
+_work in progress_
