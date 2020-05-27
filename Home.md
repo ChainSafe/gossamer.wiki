@@ -4,7 +4,7 @@
 </div>
 <div align="center">
   <p><i>Welcome to <b>Gossamer Docs</b>!</i></p>
-  <p><i>See https://ChainSafe.github.io/gossamer/ for the latest version.</i></p>
+  <p><i>See [ChainSafe.github.io/gossamer/](https://ChainSafe.github.io/gossamer/) for the latest version.</i></p>
 </div>
 <br/>
 
