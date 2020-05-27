@@ -28,8 +28,6 @@ Gossamer includes official node implementations for major blockchains within the
 
   - The ***most advanced***  way to use the framework is building custom node services or a custom base node implementation (see [Custom Services](./custom-services/)).
 
-#### Contributing
-
 Let us know if if you have any feedback on how we can improve our documentation or if there are any resources you would like to see added. Also, contributions are welcome! If you would like to contribute, please read [Code of Conduct](https://github.com/ChainSafe/gossamer/blob/development/.github/CODE_OF_CONDUCT.md) and [Contributing Guidelines](https://github.com/ChainSafe/gossamer/blob/development/.github/CONTRIBUTING.md).
 
 ## Table of Contents
