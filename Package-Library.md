@@ -14,9 +14,9 @@ Gossamer packages can be categorized into **four package types**:
 
     - `lib/...` - _modular packages for building nodes and other services_
 
-- **[Official Node Packages](#Official-Node-Packages)**
+- **[Config Packages](#Config-Packages)**
 
-    - `node/...` - _configuration packages for official node implementations_
+    - `config/...` - _configuration packages for official node implementations_
 
 ## Cmd Packages
 
