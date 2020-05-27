@@ -1,3 +1,5 @@
+## Nodes
+
 Gossamer includes a base node implementation called the **dot node** that implements a shared base protocol for all blockchain protocols within the Polkadot ecosystem. The **dot node** is used as the foundation for all **official nodes** within Gossamer and all **custom nodes** built with Gossamer.
 
 ### Dot Node
