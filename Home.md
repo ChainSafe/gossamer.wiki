@@ -5,7 +5,6 @@
 <div align="center">
   <p><i>Welcome to <b>Gossamer Docs</b>!</i></p>
   <p><i><a href="https://ChainSafe.github.io/gossamer/">Official Docs (ChainSafe.github.io/gossamer)</a></i></p>
-  <p><i><a href="https://pkg.go.dev/github.com/ChainSafe/gossamer">Go Docs (pkg.go.dev/ChainSafe/gossamer)</a></i></p>
 </div>
 <br/>
 
