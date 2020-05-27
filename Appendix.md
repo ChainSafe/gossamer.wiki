@@ -1,1 +1,1 @@
-- [SCALE Examples](./scale-codec-examples/)
+- [SCALE Codec Examples](./scale-codec-examples/)
