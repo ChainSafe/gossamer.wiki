@@ -3,7 +3,8 @@
   <img alt="Gossamer logo" src="https://github.com/ChainSafe/gossamer/blob/development/docs/assets/gossamer_logo.png" width="500" />
 </div>
 <div align="center">
-  <p><i>Welcome to <b>Gossamer Wiki</b>!</i></p>
+  <p><i>Welcome to <b>Gossamer Docs</b>!</i></p>
+  <p><i>See https://ChainSafe.github.io/gossamer/ for the latest version.</i></p>
 </div>
 <br/>
 
