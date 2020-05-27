@@ -15,7 +15,7 @@
 
     - [Package Library](./package-library/)
     - [Host Architecture](./host-architecture/)
-    - [Test Framework](./test-framework/)
+    - [Integration Tests](./integration-tests/)
 
 - **[Resources](./resources/)**
 
