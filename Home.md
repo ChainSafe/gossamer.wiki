@@ -4,7 +4,8 @@
 </div>
 <div align="center">
   <p><i>Welcome to <b>Gossamer Docs</b>!</i></p>
-  <p><i><a href="https://ChainSafe.github.io/gossamer/">ChainSafe.github.io/gossamer</a></i></p>
+  <p><i><a href="https://ChainSafe.github.io/gossamer/">ChainSafe.github.io/gossamer</a></i> (published)</p>
+  <p><i><a href="https://pkg.go.dev/github.com/ChainSafe/gossamer">pkg.go.dev/ChainSafe/gossamer</a></i> (godocs)</p>
 </div>
 <br/>
 
