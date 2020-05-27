@@ -10,7 +10,7 @@ Gossamer packages can be categorized into **four package types**:
 
     - `dot/...` - _the dot node package and dot node service packages_
 
-- **[Modular Packages](#Modular-Packages)**
+- **[Lib Packages](#Lib-Packages)**
 
     - `lib/...` - _modular packages for building nodes and other services_
 
@@ -50,7 +50,7 @@ Gossamer packages can be categorized into **four package types**:
 
 - The **types package** implements types defined within the Polkadot Host specification.
 
-## Modular Packages
+## Lib Packages
 
 #### `lib/babe`
 
