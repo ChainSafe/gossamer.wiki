@@ -1,6 +1,6 @@
 Gossamer is a ***modular blockchain framework***; it was designed with a package architecture that makes it possible for developers to reuse Gossamer packages to build and run custom node services, node implementations, and other supporting tools and services.
 
-For more information about each package, see [gossamer godocs](https://pkg.go.dev/github.com/ChainSafe/gossamer).
+This document provides a brief overview of the Gossamer package library. Developers will find more detailed information about each package at [pkg.go.dev](https://pkg.go.dev/github.com/ChainSafe/gossamer).
 
 Gossamer packages can be categorized into **five package types**:
 
