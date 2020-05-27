@@ -1,4 +1,4 @@
-- [Architecture](./architecture/)
+- [Dot Architecture](./dot-architecture/)
 
 - [Package Library](./package-library/)
 
