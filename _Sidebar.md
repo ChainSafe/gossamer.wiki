@@ -11,9 +11,9 @@
     - [Importing a Runtime](./importing-a-runtime/)
     - [Custom Services](./custom-services/)
 
-- **[Architecture](./architecture/)**
+- **[Implementation](./implementation/)**
 
-    - [Implementation](./implementation/)
+    - [Architecture](./architecture/)
     - [Package Library](./package-library/)
     - [Test Framework](./test-framework/)
 
