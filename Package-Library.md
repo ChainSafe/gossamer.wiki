@@ -2,6 +2,10 @@ Gossamer is a ***modular blockchain framework***; it was designed with a package
 
 Gossamer packages can be categorized into **four package types**:
 
+- **[Cfg Packages](#Cfg-Packages)**
+
+    - `cfg/...` - _configuration packages for official node implementations_
+
 - **[Cmd Packages](#Cmd-Packages)**
 
     - `cmd/...` - _command packages for running nodes and other services_
@@ -14,9 +18,15 @@ Gossamer packages can be categorized into **four package types**:
 
     - `lib/...` - _modular packages for building nodes and other services_
 
-- **[Cfg Packages](#Cfg-Packages)**
+## Cfg Packages
 
-    - `cfg/...` - _configuration packages for official node implementations_
+#### `cfg/gssmr`
+
+- The **gssmr package** includes configuration defaults for the ***gssmr node*** implementation - an official node implementation for the Gossamer Testnet (see [Official Nodes](Gossamer-Architecture#official-nodes)).
+
+#### `cfg/ksmcc`
+
+- The **ksmcc package** includes configuration defaults for the ***ksmcc node*** implementation - an official node implementation for the Kusama Network (see [Official Nodes](Gossamer-Architecture#official-nodes)).
 
 ## Cmd Packages
 
@@ -103,13 +113,3 @@ Gossamer packages can be categorized into **four package types**:
 #### `lib/utils`
 
 - the **utils package** is used to manage node and test directories
-
-## Cfg Packages
-
-#### `cfg/gssmr`
-
-- The **gssmr package** includes configuration defaults for the ***gssmr node*** implementation - an official node implementation for the Gossamer Testnet (see [Official Nodes](Gossamer-Architecture#official-nodes)).
-
-#### `cfg/ksmcc`
-
-- The **ksmcc package** includes configuration defaults for the ***ksmcc node*** implementation - an official node implementation for the Kusama Network (see [Official Nodes](Gossamer-Architecture#official-nodes)).
