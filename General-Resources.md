@@ -1,4 +1,4 @@
-## Overview
+## Introduction
 
 Here you will find resources to help facilitate your learning about _Polkadot_, the _Polkadot Host_ (formerly known as the _Polkadot Runtime Enviornment_), and _Gossamer_. Don't worry if you are unfamiliar with these [terms](https://github.com/ChainSafe/gossamer/wiki/Resources/), the resources listed here assume no prior knowledge about them. That being said, it would be helpful to have a basic understanding of existing blockchains such as Bitcoin & Ethereum. 
 
