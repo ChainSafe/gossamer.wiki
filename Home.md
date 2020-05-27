@@ -24,7 +24,7 @@ Gossamer includes official node implementations for major blockchains within the
 
 ## Framework
 
-Gossamer is a ***modular blockchain framework***; it was designed with a package architecture that makes it possible for developers to reuse Gossamer packages to build and run custom node services, node implementations, and other supporting tools and services.
+Gossamer is a ***modular blockchain framework***; developers can use Gossamer to build and run custom node services, node implementations, and other supporting tools and services.
 
 - The ***simplest*** way to use the framework is using the base node implementation with a custom configuration file (see [Configuration](./configuration/)).
 
