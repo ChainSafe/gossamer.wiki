@@ -14,7 +14,7 @@
 
 Gossamer includes official node implementations for major blockchains within the Polkadot ecosystem and makes building node implementations for other blockchains trivial; blockchains built with [Substrate](https://github.com/paritytech/substrate) can plug their compiled runtime into Gossamer to create a node implementation in Go.
 
-***Gossamer Wiki*** is an evolving set of documents and resources to help you understand Gossamer, the Polkadot ecosystem, and how to build and run nodes using Gossamer. 
+***Gossamer Docs*** is an evolving set of documents and resources to help you understand Gossamer, the Polkadot ecosystem, and how to build and run nodes using Gossamer. 
 
 - If you are new to Gossamer and the Polkadot ecosystem, we recommend starting with [this video](https://www.youtube.com/watch?v=nYkbYhM5Yfk) and then working your way through [General Resources](./general-resources/).
 
@@ -28,7 +28,7 @@ Gossamer includes official node implementations for major blockchains within the
 
   - The ***most advanced***  way to use the framework is building custom node services or a custom base node implementation (see [Custom Services](./custom-services/)).
 
-Let us know if if you have any feedback on how we can improve our documentation or if there are any resources you would like to see added. Also, contributions to the wiki are welcome! If you would like to contribute, please read [Code of Conduct](https://github.com/ChainSafe/gossamer/blob/development/.github/CODE_OF_CONDUCT.md) and [Contributing Guidelines](https://github.com/ChainSafe/gossamer/blob/development/.github/CONTRIBUTING.md).
+Let us know if if you have any feedback on how we can improve our documentation or if there are any resources you would like to see added. Also, contributions are welcome! If you would like to contribute, please read [Code of Conduct](https://github.com/ChainSafe/gossamer/blob/development/.github/CODE_OF_CONDUCT.md) and [Contributing Guidelines](https://github.com/ChainSafe/gossamer/blob/development/.github/CONTRIBUTING.md).
 
 ## Table of Contents
 
