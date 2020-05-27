@@ -14,9 +14,9 @@ Gossamer packages can be categorized into **four package types**:
 
     - `lib/...` - _modular packages for building nodes and other services_
 
-- **[Config Packages](#Config-Packages)**
+- **[Cfg Packages](#Cfg-Packages)**
 
-    - `config/...` - _configuration packages for official node implementations_
+    - `cfg/...` - _configuration packages for official node implementations_
 
 ## Cmd Packages
 
@@ -104,12 +104,12 @@ Gossamer packages can be categorized into **four package types**:
 
 - the **utils package** is used to manage node and test directories
 
-## Official Node Packages
+## Cfg Packages
 
-#### `node/gssmr`
+#### `cfg/gssmr`
 
 - The **gssmr package** includes configuration defaults for the ***gssmr node*** implementation - an official node implementation for the Gossamer Testnet (see [Official Nodes](Gossamer-Architecture#official-nodes)).
 
-#### `node/ksmcc`
+#### `cfg/ksmcc`
 
 - The **ksmcc package** includes configuration defaults for the ***ksmcc node*** implementation - an official node implementation for the Kusama Network (see [Official Nodes](Gossamer-Architecture#official-nodes)).
