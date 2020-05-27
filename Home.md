@@ -23,7 +23,7 @@ Gossamer includes official node implementations for major blockchains within the
 
   - The ***simplest*** way to use the framework is using the base node implementation with a custom configuration file (see [Configuration](./configuration/)).
 
-  - The ***more advanced***  way to use the framework is using the base node implementation with a compiled runtime and custom runtime imports (see [Importing a Runtime](./importing-a-runtime/)). 
+  - The ***more advanced***  way to use the framework is using the base node implementation with a compiled runtime and custom runtime imports (see [Import a Runtime](./import-a-runtime/)). 
 
   - The ***most advanced***  way to use the framework is building custom node services or a custom base node implementation (see [Custom Services](./custom-services/)).
 
@@ -39,12 +39,12 @@ Let us know if if you have any feedback on how we can improve our documentation 
 - **[Build Nodes](./build-nodes/)**
 
     - [Configuration](./configuration/)
-    - [Importing a Runtime](./importing-a-runtime/)
+    - [Import a Runtime](./import-a-runtime/)
     - [Custom Services](./custom-services/)
 
-- **[Architecture](./architecture/)**
+- **[Implementation](./implementation/)**
 
-    - [Implementation](./implementation/)
+    - [Dot Architecture](./dot-architecture/)
     - [Package Library](./package-library/)
     - [Test Framework](./test-framework/)
 
