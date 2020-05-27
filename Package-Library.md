@@ -18,11 +18,11 @@ Gossamer packages can be categorized into **four package types**:
 
     - `lib/...` - _modular packages for building nodes and other services_
 
-- **[tests packages](#tests-packages)**
+- **[test packages](#test-packages)**
 
     - `tests/...` - _test packages for test framework (ie, integration tests)_
 
-## Cfg Packages
+## cfg packages
 
 #### `cfg/gssmr`
 
@@ -32,13 +32,13 @@ Gossamer packages can be categorized into **four package types**:
 
 - The **ksmcc package** includes configuration defaults for the ***ksmcc node*** implementation - an official node implementation for the Kusama Network (see [Official Nodes](Gossamer-Architecture#official-nodes)).
 
-## Cmd Packages
+## cmd packages
 
 #### `cmd/gossaamer`
 
 - The **gossamer package** is used to run nodes built with Gossamer.
 
-## Dot Packages
+## dot packages
 
 #### `dot`
 
@@ -64,7 +64,7 @@ Gossamer packages can be categorized into **four package types**:
 
 - The **types package** implements types defined within the Polkadot Host specification.
 
-## Lib Packages
+## lib packages
 
 #### `lib/babe`
 
