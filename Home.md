@@ -47,7 +47,7 @@ Gossamer is a ***modular blockchain framework*** used to build and run node impl
 
 - **[Implementation](./implementation/)**
 
-    - [Dot Architecture](./dot-architecture/)
+    - [Host Architecture](./host-architecture/)
     - [Package Library](./package-library/)
     - [Test Framework](./test-framework/)
 
