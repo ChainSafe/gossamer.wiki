@@ -2,8 +2,6 @@ Gossamer is a ***modular blockchain framework***; it was designed with a package
 
 This document provides an overview of the packages within the Gossamer framework - more detailed information about each package can be found at [pkg.go.dev/ChainSafe/gossamer](https://pkg.go.dev/github.com/ChainSafe/gossamer).
 
-## Package Types
-
 Gossamer packages can be categorized into **five package types**:
 
 - **[cfg packages](#cfg-packages)**
