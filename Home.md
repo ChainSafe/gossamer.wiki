@@ -1,6 +1,6 @@
 <br/>
 <div align="center">
-  <img alt="Gossamer logo" src="https://github.com/ChainSafe/gossamer/blob/development/docs/assets/gossamer_logo.png" width="500" />
+  <img alt="Gossamer logo" src="https://github.com/ChainSafe/gossamer/blob/development/docs/assets/img/gossamer_banner.png" width="500" />
 </div>
 <div align="center">
   <p><i>Welcome to <b>Gossamer Docs</b>!</i></p>
